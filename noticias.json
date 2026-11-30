@@ -1,6 +1,10 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Comuna Ña Plácida consolida su autogobierno con la Empresa Comunal  Multiservicios Urdaneta Karibe",
+      "link": "https://www.comunas.gob.ve/2026/11/30/comuna-na-placida-consolida-su-autogobierno-con-la-empresa-comunal-multiservicios-urdaneta-karibe/"
+    },
+    {
       "titulo": "Escuela Decolonial Comuna o Nada",
       "link": "https://www.comunas.gob.ve/decolonial/"
     },
@@ -15,10 +19,6 @@
     {
       "titulo": "Comunas en Red Digital",
       "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
-    },
-    {
-      "titulo": "Poder Popular Organizado impulsa la eficiencia territorial durante el 1er Encuentro Nacional de Coordinadores y Coordinadoras Estadales de Safonapp",
-      "link": "https://www.comunas.gob.ve/2026/11/27/poder-popular-organizado-impulsa-la-eficiencia-territorial-durante-el-1er-encuentro-nacional-de-coordinadores-y-coordinadoras-estadales-de-safonapp/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,6 +45,14 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Venezuela publica su plan de estabilización macroeconómica y recuperación financiera",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-publica-su-plan-de-estabilizacion-macroeconomica-y-recuperacion-financiera/"
+    },
+    {
+      "titulo": "La trayectoria de gobernanza en China: una invitación al mundo",
+      "link": "https://www.correodelorinoco.gob.ve/la-trayectoria-de-gobernanza-en-china-una-invitacion-al-mundo/"
+    },
+    {
       "titulo": "Internacionalista Christian Rodríguez tras encuentro con la presidenta Delcy Rodríguez: «Con Delcy, Venezuela renacerá»",
       "link": "https://www.correodelorinoco.gob.ve/internacionalista-christian-rodriguez-tras-encuentro-con-la-presidenta-delcy-rodriguez-con-delcy-venezuela-renacera/"
     },
@@ -55,127 +63,123 @@
     {
       "titulo": "Venezuela y Shell concretan nuevas órdenes de servicio para elevar producción de crudo y gas",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-y-shell-concretan-nuevas-ordenes-de-servicio-para-elevar-produccion-de-crudo-y-gas/"
-    },
-    {
-      "titulo": "Díaz-Canel: Red de sanciones contra Cuba se está convirtiendo en un genocidio del pueblo cubano",
-      "link": "https://www.correodelorinoco.gob.ve/diaz-canel-red-sanciones-contra-cuba-se-esta-convirtiendo-en-un-genocidio-del-pueblo-cubano/"
-    },
-    {
-      "titulo": "Gobierno Nacional reitera su compromiso con la recuperación del Sistema Eléctrico Nacional",
-      "link": "https://www.correodelorinoco.gob.ve/gobierno-nacional-reitera-su-compromiso-con-la-recuperacion-del-sistema-electrico-nacional/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "30/11/2026 03:01 PMCabello: Posición de Venezuela frente al reclamo histórico sobre el Esequibo no cambiará",
+      "link": "https://mazo4f.com/cabello-posicion-de-venezuela-frente-al-reclamo-historico-sobre-el-esequibo-no-cambiara"
+    },
+    {
+      "titulo": "30/11/2026 04:22 PM\nGobierno Bolivariano colocó más de 8 mil 800 toneladas de asfalto en la Troncal 3 entre Zulia y Falcón",
+      "link": "https://mazo4f.com/gobierno-bolivariano-coloco-mas-de-8-mil-800-toneladas-de-asfalto-en-la-troncal-3-entre-zulia-y-falcon"
+    },
+    {
+      "titulo": "30/11/2026 04:11 PM\nVenezuela felicita a Barbados por su 60.º aniversario de Independencia",
+      "link": "https://mazo4f.com/venezuela-felicita-a-barbados-por-su-60-aniversario-de-independencia"
+    },
+    {
+      "titulo": "30/11/2026 04:03 PM\nMás de 600 niños de Mérida recibieron uniformes escolares de mano del Gobierno Bolivariano",
+      "link": "https://mazo4f.com/mas-de-600-ninos-de-merida-recibieron-uniformes-escolares-de-mano-del-gobierno-bolivariano"
+    },
+    {
       "titulo": "29/11/2026 01:12 PM\nPresidente Maduro agradeció las muestras de cariño por su cumpleaños",
       "link": "https://mazo4f.com/presidente-maduro-agradecio-las-muestras-de-carino-por-su-cumpleanos"
-    },
-    {
-      "titulo": "29/11/2026 11:01 AM\nVenezuela y Barbados ratifican su amistad en el 60.º aniversario de la independencia barbadense",
-      "link": "https://mazo4f.com/venezuela-y-barbados-ratifican-su-amistad-en-el-60-aniversario-de-la-independencia-barbadense"
-    },
-    {
-      "titulo": "29/11/2026 08:40 AM\n29 de noviembre: Día Nacional del Escritor",
-      "link": "https://mazo4f.com/andres-bello-legado-de-ensenanza-humanista-natalicio-345588"
-    },
-    {
-      "titulo": "27/11/2026 09:57 PM\nPresidenta Delcy Rodríguez: Tenemos una ruta clara para el desarrollo económico de Venezuela",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-tenemos-una-ruta-clara-para-el-desarrollo-economico-de-venezuela"
-    },
-    {
-      "titulo": "27/11/2026 06:35 PMPresidenta Rodríguez entregó dotación logística a la Guardia del Pueblo",
-      "link": "https://mazo4f.com/presidenta-rodriguez-entrego-dotacion-logistica-a-la-guardia-del-pueblo"
     }
   ],
   "VTV": [
     {
-      "titulo": "Jefa de Estado recibe visita del presidente de Cohesia, Christian Rodríguez",
-      "link": "https://vtv.com.ve/jefa-estado-presidente-cohesia-christian-rodriguez/"
+      "titulo": "Venezuela y Brasil suscriben Declaración Conjunta para fortalecer cooperación bilateral",
+      "link": "https://vtv.com.ve/venezuela-brasil-suscriben-declaracion-conjunta-cooperacion-bilateral/"
     },
     {
-      "titulo": "¿Cuántos Récords Guinness tiene Venezuela?",
-      "link": "https://vtv.com.ve/cuantos-records-guinness-tiene-venezuela/"
+      "titulo": "Banco del Tesoro otorga créditos del Plan Venezuela Renace a familias de Caracas y Miranda",
+      "link": "https://vtv.com.ve/banco-tesoro-creditos-plan-venezuela-renace-caracas-miranda/"
     },
     {
-      "titulo": "Así se prepara Venezuela para romper el Récord Guinness de Banda de Marcha más grande del mundo (+galería)",
-      "link": "https://vtv.com.ve/preparavenezuela-romper-record-guinness-bandade-marcha-grandemundo/"
+      "titulo": "China impulsa formación en sistemas de IA desde edades tempranas",
+      "link": "https://vtv.com.ve/china-impulsa-formacion-sistemas-ia-edades-tempranas/"
     },
     {
-      "titulo": "Récord Guinness: ¿Cuántos músicos presentará Venezuela para lograr la Banda de Marcha más grande del mundo?",
-      "link": "https://vtv.com.ve/record-guinness-cuantos-musicos-presentara-venezuela-para-lograr-la-banda-de-marcha-mas-grande-del-mundo/"
+      "titulo": "Miranda suma cuatro medallas de oro y récord nacional en Juegos Nacionales Juveniles 2026",
+      "link": "https://vtv.com.ve/miranda-medallas-oro-record-nacional-juegos-juveniles-2026/"
     },
     {
-      "titulo": "Conoce a los ganadores del Hackathon Venezuela INNOVA 2026",
-      "link": "https://vtv.com.ve/conoce-ganadores-hackathon-venezuela-2026/"
+      "titulo": "Sindicatos de transporte de Bolivia inician paro nacional indefinido",
+      "link": "https://vtv.com.ve/sindicatos-transporte-bolivia-paro-nacional-indefinido/"
     }
   ],
   "RNV": [
     {
-      "titulo": "¡Orgullo nacional! Venezuela busca un nuevo Récord Guinness",
-      "link": "https://rnv.gob.ve/orgullo-nacional-venezuela-busca-nuevo-record-guinness/"
+      "titulo": "Presidenta recibe a directora de la Organización Internacional para las Migraciones",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-recibe-directora-oim-amy-pope/"
     },
     {
-      "titulo": "Venezuela doblega a Cuba y cierra con récord perfecto el clasificatorio AmeriCup 2029",
-      "link": "https://rnv.gob.ve/venezuela-doblega-cuba-clasificatorio-americup-2029/"
+      "titulo": "Presidenta Rodríguez celebra récord Guinness de bandas de marcha en Venezuela con melodía de amor",
+      "link": "https://rnv.gob.ve/presidenta-celebra-record-guinness-bandas-de-marcha/"
     },
     {
-      "titulo": "Acuerdos internacionales impulsarán la generación de empleos en Venezuela",
-      "link": "https://rnv.gob.ve/acuerdos-internacionales-impulsaran-empleos/"
+      "titulo": "Venezuela obtuvo oficialmente el Récord Guinness de la Banda de Marcha más grande del mundo",
+      "link": "https://rnv.gob.ve/venezuela-record-guinness-banda-de-marcha-mas-grande/"
     },
     {
-      "titulo": "Gobierno nacional prioriza recuperación del parque termoeléctrico",
-      "link": "https://rnv.gob.ve/gobierno-prioriza-recuperacion-parque-termoelectrico/"
+      "titulo": "Venezuela comparte su experiencia en evaluación de infraestructuras en la Universidad de Tokio",
+      "link": "https://rnv.gob.ve/venezuela-avances-infraestructuras-universidad-tokio/"
     },
     {
-      "titulo": "Presidenta Rodríguez ratifica importancia de acuerdos para recuperar el Sistema Eléctrico Nacional",
-      "link": "https://rnv.gob.ve/presidenta-rodriguez-ratifica-acuerdos-recuperar-sen/"
+      "titulo": "Venezuela y Brasil reafirman lazos bilaterales mediante Declaración Conjunta",
+      "link": "https://rnv.gob.ve/cancilleres-venezuela-brasil-emiten-declaracion/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "Mintur garantiza transporte gratuito para asistir a la XIX Feria Internacional de Turismo en Caracas",
-      "link": "mintur-garantiza-transporte-gratuito-para-asistir-a-la-xix-feria-internacional-de-turismo-en-caracas/"
+      "titulo": "Misión diplomática en Portugal impulsa iniciativas para fortalecer sector turismo en Venezuela",
+      "link": "mision-diplomatica-en-portugal-impulsa-iniciativas-para-fortalecer-sector-turismo-en-venezuela/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez reconoce al Táchira por su desempeño en la Consulta Popular Nacional",
-      "link": "presidenta-delcy-rodriguez-reconoce-al-tachira-por-su-desempeno-en-la-consulta-popular-nacional/"
+      "titulo": "Venezuela y Bahamas fortalecen agenda bilateral de cooperación",
+      "link": "venezuela-y-bahamas-fortalecen-agenda-bilateral-de-cooperacion/"
     },
     {
-      "titulo": "Venezuela y Japón avanzan en acuerdos de cooperación tecnológica en sismología tras encuentro bilateral en Tokio",
-      "link": "venezuela-japon-cooperacion-tecnologia-sismica-tokio/"
+      "titulo": "Kim Jong-un realizará una visita de Estado a China invitado por Xi Jinping",
+      "link": "kim-jong-un-realizara-visita-de-estado-a-china-xi-jinping/"
     },
     {
-      "titulo": "ABAE formó en astronomía y ciencias espaciales a 20 docentes y estudiantes de Caracas",
-      "link": "abae-formo-en-astronomia-y-ciencias-espaciales-a-20-docentes-y-estudiantes-de-caracas/"
+      "titulo": "Venezuela asiste con 176 atletas a Juegos Suramericanos Escolares",
+      "link": "juegos-suramericanos-escolares-guayaquil-2026-venezuela/"
     },
     {
-      "titulo": "Plan Venezuela Renace rehabilita 10 edificios en avenida Lecuna",
-      "link": "plan-venezuela-renace-rehabilita-edificios-avenida-lecuna/"
+      "titulo": "Encuentro Nacional de Solidaridad Venezuela-Cuba reúne delegaciones en Mérida",
+      "link": "encuentro-nacional-de-solidaridad-venezuela-cuba-reune-delegaciones-en-merida/"
     }
   ],
   "La Radio del Sur": [
     {
-      "titulo": "Unos 5.000 españoles han votado ya en Venezuela para las elecciones generales",
-      "link": "https://www.laradiodelsur.com.ve/unos-5-000-espanoles-han-votado-ya-en-venezuela-para-las-elecciones-generales/"
+      "titulo": "Cabello asegura que la oposición solicitó quitarle al pueblo venezolano el oro retenido",
+      "link": "https://www.laradiodelsur.com.ve/cabello-asegura-que-la-oposicion-solicito-quitarle-al-pueblo-venezolano-el-oro-retenido/"
     },
     {
-      "titulo": "«Nosotros tenemos un plan para Venezuela”: Presidenta Delcy Rodríguez desde Comuna Gual y España, Caracas",
-      "link": "https://www.laradiodelsur.com.ve/nosotros-tenemos-un-plan-para-venezuela-presidenta-delcy-rodriguez-desde-comuna-gual-y-espana-caracas/"
+      "titulo": "Crece descontento social en Honduras en el primer aniversario de la «elección» de Asfura",
+      "link": "https://www.laradiodelsur.com.ve/crece-descontento-social-en-honduras-en-el-primer-aniversario-de-la-eleccion-de-asfura/"
     },
     {
-      "titulo": "Presidenta Rodríguez entregó espacios socio productivos a 7.607 vecinos de comuna Gual y España, en Caracas",
-      "link": "https://www.laradiodelsur.com.ve/presidenta-rodriguez-entrego-espacios-socio-productivos-a-7-607-vecinos-de-comuna-gual-y-espana-en-caracas/"
+      "titulo": "Venezuela asumirá la presidencia de la Junta de Gobernadores de la OPEP en 2027",
+      "link": "https://www.laradiodelsur.com.ve/venezuela-asumira-la-presidencia-de-la-junta-de-gobernadores-de-la-opep-en-2027/"
     },
     {
-      "titulo": "Rusia advierte acciones legales ante intento de confiscar activos congelados",
-      "link": "https://www.laradiodelsur.com.ve/rusia-advierte-acciones-legales-ante-intento-de-confiscar-activos-congelados/"
+      "titulo": "Canciller de Venezuela, Oliver Blanco, se reúne con su par Mauro Vieira en Brasilia",
+      "link": "https://www.laradiodelsur.com.ve/canciller-de-venezuela-oliver-blanco-se-reune-con-su-par-mauro-vieira-en-brasilia/"
     },
     {
-      "titulo": "Venezuela y Aruba definen hoja de ruta para incrementar intercambio comercial desde Falcón",
-      "link": "https://www.laradiodelsur.com.ve/venezuela-y-aruba-definen-hoja-de-ruta-para-incrementar-intercambio-comercial-desde-falcon/"
+      "titulo": "Venezuela avanza hacia la certificación internacional como país libre de fiebre aftosa",
+      "link": "https://www.laradiodelsur.com.ve/venezuela-avanza-hacia-la-certificacion-internacional-como-pais-libre-de-fiebre-aftosa/"
     }
   ],
   "Ministerio de Cultura": [
+    {
+      "titulo": "Día Nacional del Escritor: identidad, memoria y celebración de la venezolanidad",
+      "link": "https://www.mincultura.gob.ve/noticias/dia-nacional-del-escritor-identidad-memoria-y-celebracion-de-la-venezolanidad/"
+    },
     {
       "titulo": "Cinemateca Nacional celebrará Día Mundial del Patrimonio con cineforo sobre construcción de la UCV",
       "link": "https://www.mincultura.gob.ve/noticias/cinemateca-nacional-celebrara-dia-mundial-del-patrimonio-con-cineforo-sobre-construccion-de-la-ucv/"
@@ -191,99 +195,83 @@
     {
       "titulo": "Dirigentes estudiantiles fortalecen su conciencia histórica con recorrido por el Museo Bolivariano",
       "link": "https://www.mincultura.gob.ve/noticias/dirigentes-estudiantiles-fortalecen-su-conciencia-historica-con-recorrido-por-el-museo-bolivariano/"
-    },
-    {
-      "titulo": "La Compañía Nacional de Danza y el Teatro Teresa Carreño celebran la 8va temporada de «Y brillaban las estrellas»",
-      "link": "https://www.mincultura.gob.ve/noticias/la-compania-nacional-de-danza-y-el-teatro-teresa-carreno-celebran-la-8va-temporada-de-y-brillaban-las-estrellas/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Acuerdos previstos ascienden a 175 mil millones de yuanes en Feria de Alta Tecnología de China",
-      "link": "20261128/aac6abdc1f604b60b0609488dc927334/c.html"
+      "titulo": "China celebra por primera vez reunión de Unesco sobre patrimonio cultural inmaterial",
+      "link": "20261130/a564585573ac431eb538354f30da9d0e/c.html"
     },
     {
-      "titulo": "China lanza cuatro nuevos satélites al espacio",
-      "link": "https://spanish.news.cn/20261129/009165bdaac2411c8c82db78cda65b1c/c.html"
+      "titulo": "Xi insta a impulsar el imperio de la ley en China a un nivel superior",
+      "link": "20261130/e628076917844ba9a274196770d33cc5/c.html"
     },
     {
-      "titulo": "Expertos destacan en Lima consolidación del intercambio cultural entre China y Perú",
-      "link": "https://spanish.news.cn/20261129/cf52c474ff794c6ea4be8116409850c0/c.html"
+      "titulo": "Xi envía carta de felicitación a reunión de Unesco sobre patrimonio cultural inmaterial",
+      "link": "20261130/6d6f3fd1beaf430083a394e87a54d5f1/c.html"
     },
     {
-      "titulo": "Foro de Rectores México-China resalta papel de universidades para concretar cooperación bilateral",
-      "link": "https://spanish.news.cn/20261129/ef2bb33090274fae8f4bd5dda456d71b/c.html"
+      "titulo": "Máximo líder de RPDC realizará visita de Estado a China",
+      "link": "20261130/04815d5f590847b19dc7266abc4f5567/c.html"
     },
     {
-      "titulo": "Autopista Wudang-Changshun abre al tráfico en Guizhou, China",
-      "link": "20261128/5a2d243bf98b4f8a879a89a9facacc2c/c.html"
+      "titulo": "IGC manufacturero de China sube ligeramente y producción vuelve a la expansión",
+      "link": "20261130/9b0ff850b2d24aaea7b60484fe24e980/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "El Tribunal de Arbitraje Deportivo reconoce la discriminación contra Rusia en el hockey y denuncia el doble rasero",
-      "link": "https://actualidad.rt.com/actualidad/640335-tas-reconoce-discriminacion-rusia-hockey"
+      "titulo": "Alto funcionario del Reino Unido visitará Venezuela para abordar caso del oro retenido ilegalmente",
+      "link": "https://actualidad.rt.com/actualidad/640515-vicecanciller-reino-unido-visitar-venezuela-oro"
     },
     {
-      "titulo": "Puente, almacén de drones y fábrica: Rusia alcanza objetivos de tropas ucranianas en un ataque nocturno",
-      "link": "https://actualidad.rt.com/actualidad/640254-puente-almacen-drones-fabrica-rusia-alcanza"
+      "titulo": "La UE perdió la cuenta de cuántas sanciones aprobó contra Rusia",
+      "link": "https://actualidad.rt.com/comics/639731-ue-perdio-cuenta-sanciones-aprobo"
     },
     {
-      "titulo": "La espera más tierna: un gato conquista las redes con su impaciencia por comer (VIDEO)",
-      "link": "https://actualidad.rt.com/viral/640280-espera-tierna-gato-conquista-redes"
+      "titulo": "Gobierno boliviano convoca al diálogo en medio de paro indefinido de transporte",
+      "link": "https://actualidad.rt.com/actualidad/640491-gobierno-boliviano-convocar-dialogo-medio-paro"
     },
     {
-      "titulo": "VIDEO: Santa Claus cambia los renos por un blindado e irrumpe en un pueblo inglés",
-      "link": "https://actualidad.rt.com/viral/640309-video-santa-claus-cambia-renos"
+      "titulo": "Justicia francesa confirma la condena de cinco años contra el expresidente Nicolas Sarkozy",
+      "link": "https://actualidad.rt.com/actualidad/640469-justicia-francesa-declara-culpable-sarkozy"
     },
     {
-      "titulo": "El nuevo as bajo la manga de China para sus cazas",
-      "link": "https://actualidad.rt.com/actualidad/640160-china-innovador-motor-cambiar-aviacion-militar"
+      "titulo": "Cancilleres de Venezuela y Brasil se reúnen para estrechar lazos bilaterales y por una región de paz",
+      "link": "https://actualidad.rt.com/video/640539-cancilleres-venezuela-brasil-reunir-estrechar"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Intelectuales destacan liderazgo y gestión de presidenta (E) de Venezuela Delcy Rodríguez",
-      "link": "https://www.telesurtv.net/intelectuales-liderazgo-venezuela-rodriguez/"
+      "titulo": "Presidenta (E) de Venezuela recibe en Miraflores a directora general de la OIM",
+      "link": "https://www.telesurtv.net/presidenta-e-venezuela-recibe-directora-oim/"
     },
     {
-      "titulo": "Presidente de Cuba Miguel Diaz-Canel encabeza acto de solidaridad con Palestina",
-      "link": "https://www.telesurtv.net/cuba-diaz-canel-solidaridad-palestina/"
+      "titulo": "Crece descontento social en Honduras en el primer aniversario de la «elección» de Asfura",
+      "link": "https://www.telesurtv.net/descontento-honduras-aniversario-asfura/"
     },
     {
-      "titulo": "Venezuela busca Récord Guinness de la Banda de Marcha más grande del mundo",
-      "link": "https://www.telesurtv.net/venezuela-busca-record-guinness-banda-marcha/"
+      "titulo": "Gobierno de Bolivia descarta restablecer subsidio al diésel y defiende fluctuación de precios",
+      "link": "https://www.telesurtv.net/bolivia-descarta-restablecer-subsidio-diesel/"
     },
     {
-      "titulo": "¿Orden tripolar sinocéntrico pacifista? Parusía de Rusia,declive de EU y catatonia europea",
-      "link": "https://www.telesurtv.net/blogs/orden-tripolar-sinocentrico-pacifista-parusia-de-rusiadeclive-de-eu-y-catatonia-europea/"
+      "titulo": "Encuentro Nacional de Solidaridad con Cuba en Venezuela defendió soberanía de los pueblos",
+      "link": "https://www.telesurtv.net/solidaridad-cuba-venezuela-soberania-pueblos/"
     },
     {
-      "titulo": "Previo al encuentro de Venezuela, Cuba perdió contra su similar de Barbados y este viernes se tendrá que buscar la redención ante Ecuador.",
-      "link": "https://www.telesurtv.net/venezuela-debuta-con-contundente-victoria-ante-ecuador-rumbo-al-americup-2029/"
+      "titulo": "Israel aprueba el ingreso a Gaza de una fuerza internacional de estabilización",
+      "link": "https://www.telesurtv.net/israel-gaza-fuerza-estabilizacion/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
-      "titulo": "Inauguran el VIII Festival Internacional de Cine de Hanói",
-      "link": "https://vovworld.vn/es-ES/noticias/inauguran-el-viii-festival-internacional-de-cine-de-hanoi-2484008.vov5"
+      "titulo": "La Liga Árabe conmemora el Día Internacional de la Solidaridad con el Pueblo Palestino",
+      "link": "https://vovworld.vn/es-ES/noticias/la-liga-arabe-conmemora-el-dia-internacional-de-la-solidaridad-con-el-pueblo-palestino-2484303.vov5"
     },
     {
-      "titulo": "Estados Unidos ante el riesgo de un cierre del Gobierno por desacuerdos sobre el gasto militar en Irán",
-      "link": "https://vovworld.vn/es-ES/noticias/estados-unidos-ante-el-riesgo-de-un-cierre-del-gobierno-por-desacuerdos-sobre-el-gasto-militar-en-2484021.vov5"
-    },
-    {
-      "titulo": "Vietnam, mil y una historias",
-      "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
-    },
-    {
-      "titulo": "Presidente de Rusia aprueba la Estrategia de Desarrollo del Ártico con horizonte en 2050",
-      "link": "https://vovworld.vn/es-ES/noticias/presidente-de-rusia-aprueba-la-estrategia-de-desarrollo-del-artico-con-horizonte-en-2050-2483761.vov5"
-    },
-    {
-      "titulo": "El Centro Financiero Internacional de Vietnam en Da Nang presenta cinco productos",
-      "link": "https://vovworld.vn/es-ES/noticias/el-centro-financiero-internacional-de-vietnam-en-da-nang-presenta-cinco-productos-2483874.vov5"
+      "titulo": "La derecha gana las elecciones y pone fin a ocho años de Gobierno socialista en España",
+      "link": "https://vovworld.vn/es-ES/noticias/la-derecha-gana-las-elecciones-y-pone-fin-a-ocho-anos-de-gobierno-socialista-en-espana-2484215.vov5"
     }
   ]
 }
