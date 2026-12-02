@@ -23,6 +23,10 @@
   ],
   "Mippci Medios Comunitarios": [
     {
+      "titulo": "Plan Quirúrgico Nacional implanta marcapasos a pacientes en Zulia",
+      "link": "https://mippci.gob.ve/plan-quirurgico-nacional-implanta-marcapasos-a-pacientes-en-zulia/"
+    },
+    {
       "titulo": "Operativo social entregó medicinas y ayudas técnicas en Guayana Esequiba",
       "link": "https://mippci.gob.ve/operativo-medicinas-ayudas-tecnicas-guayana-esequiba/"
     },
@@ -37,13 +41,21 @@
     {
       "titulo": "Celebran el Día del Músico en Monagas con agenda cultural dedicada a los géneros tradicionales",
       "link": "https://mippci.gob.ve/celebran-el-dia-del-musico-en-monagas-con-agenda-cultural-dedicada-a-los-generos-tradicionales/"
-    },
-    {
-      "titulo": "Comuna de Falcón entrega proyecto deportivo a 31 comunidades",
-      "link": "https://mippci.gob.ve/comuna-falcon-proyecto-deportivo-31-comunidades/"
     }
   ],
   "Correo del Orinoco": [
+    {
+      "titulo": "Venezuela y Brasil suscriben Declaración Conjunta para fortalecer cooperación bilateral",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-y-brasil-suscriben-declaracion-conjunta-para-fortalecer-cooperacion-bilateral/"
+    },
+    {
+      "titulo": "XXII Juegos Deportivos Nacionales Juveniles 2026: Beisbol femenino repartió victorias",
+      "link": "https://www.correodelorinoco.gob.ve/xxii-juegos-deportivos-nacionales-juveniles-2026-beisbol-femenino-repartio-victorias/"
+    },
+    {
+      "titulo": "Díaz-Canel: Red de sanciones contra Cuba se está convirtiendo en un genocidio del pueblo cubano",
+      "link": "https://www.correodelorinoco.gob.ve/diaz-canel-red-sanciones-contra-cuba-se-esta-convirtiendo-en-un-genocidio-del-pueblo-cubano/"
+    },
     {
       "titulo": "Venezuela publica su plan de estabilización macroeconómica y recuperación financiera",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-publica-su-plan-de-estabilizacion-macroeconomica-y-recuperacion-financiera/"
@@ -51,40 +63,28 @@
     {
       "titulo": "La trayectoria de gobernanza en China: una invitación al mundo",
       "link": "https://www.correodelorinoco.gob.ve/la-trayectoria-de-gobernanza-en-china-una-invitacion-al-mundo/"
-    },
-    {
-      "titulo": "Internacionalista Christian Rodríguez tras encuentro con la presidenta Delcy Rodríguez: «Con Delcy, Venezuela renacerá»",
-      "link": "https://www.correodelorinoco.gob.ve/internacionalista-christian-rodriguez-tras-encuentro-con-la-presidenta-delcy-rodriguez-con-delcy-venezuela-renacera/"
-    },
-    {
-      "titulo": "Calixto Ortega: Plan «Venezuela Renace» está enfocado en el bienestar del pueblo venezolano",
-      "link": "https://www.correodelorinoco.gob.ve/calixto-ortega-plan-venezuela-renace-esta-enfocado-en-el-bienestar-del-pueblo-venezolano/"
-    },
-    {
-      "titulo": "Venezuela y Shell concretan nuevas órdenes de servicio para elevar producción de crudo y gas",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-y-shell-concretan-nuevas-ordenes-de-servicio-para-elevar-produccion-de-crudo-y-gas/"
     }
   ],
   "El Mazo Dando": [
     {
-      "titulo": "30/11/2026 03:01 PMCabello: Posición de Venezuela frente al reclamo histórico sobre el Esequibo no cambiará",
-      "link": "https://mazo4f.com/cabello-posicion-de-venezuela-frente-al-reclamo-historico-sobre-el-esequibo-no-cambiara"
+      "titulo": "01/12/2026 05:19 PMPresidenta Rodríguez: Conectividad aérea de Venezuela creció 67 % en 2026",
+      "link": "https://mazo4f.com/presidenta-rodriguez-conectividad-aerea-de-venezuela-crecio-67-en-2026"
     },
     {
-      "titulo": "30/11/2026 04:22 PM\nGobierno Bolivariano colocó más de 8 mil 800 toneladas de asfalto en la Troncal 3 entre Zulia y Falcón",
-      "link": "https://mazo4f.com/gobierno-bolivariano-coloco-mas-de-8-mil-800-toneladas-de-asfalto-en-la-troncal-3-entre-zulia-y-falcon"
+      "titulo": "01/12/2026 10:03 PM\nMinisterio para la Cultura anunica Festival de Aguinaldos, Gaitas y Parrandas",
+      "link": "https://mazo4f.com/ministerio-para-la-cultura-anunica-festival-de-aguinaldos-gaitas-y-parrandas"
     },
     {
-      "titulo": "30/11/2026 04:11 PM\nVenezuela felicita a Barbados por su 60.º aniversario de Independencia",
-      "link": "https://mazo4f.com/venezuela-felicita-a-barbados-por-su-60-aniversario-de-independencia"
+      "titulo": "01/12/2026 10:01 PM\nPresencia de operadoras internacionales en Venezuela garantizan aumento de la producción de gas y petróleo",
+      "link": "https://mazo4f.com/presencia-de-operadoras-internacionales-en-venezuela-garantizan-aumento-de-la-produccion-de-gas-y-petroleo"
     },
     {
-      "titulo": "30/11/2026 04:03 PM\nMás de 600 niños de Mérida recibieron uniformes escolares de mano del Gobierno Bolivariano",
-      "link": "https://mazo4f.com/mas-de-600-ninos-de-merida-recibieron-uniformes-escolares-de-mano-del-gobierno-bolivariano"
+      "titulo": "01/12/2026 09:18 PM\nSector petrolero de Venezuela generará promedio anual de 480.000 empleos en 2031",
+      "link": "https://mazo4f.com/sector-petrolero-de-venezuela-generara-promedio-anual-de-480000-empleos-en-2031"
     },
     {
-      "titulo": "29/11/2026 01:12 PM\nPresidente Maduro agradeció las muestras de cariño por su cumpleaños",
-      "link": "https://mazo4f.com/presidente-maduro-agradecio-las-muestras-de-carino-por-su-cumpleanos"
+      "titulo": "01/12/2026 08:59 PM\nGobierno nacional proyecta duplicar PIB de Venezuela para 2030: Somos el motor de crecimiento de América Latina",
+      "link": "https://mazo4f.com/gobierno-nacional-proyecta-duplicar-pib-de-venezuela-para-2030-somos-el-motor-de-crecimiento-de-america-latina"
     }
   ],
   "VTV": [
@@ -111,46 +111,46 @@
   ],
   "RNV": [
     {
-      "titulo": "Presidenta recibe a directora de la Organización Internacional para las Migraciones",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-recibe-directora-oim-amy-pope/"
+      "titulo": "Venezuela suscribió otorgamiento de licencia de gas costa afuera a BP en Plataforma Deltana Oest",
+      "link": "https://rnv.gob.ve/otorgan-licencia-de-gas-plataforma-deltana-oeste/"
     },
     {
-      "titulo": "Presidenta Rodríguez celebra récord Guinness de bandas de marcha en Venezuela con melodía de amor",
-      "link": "https://rnv.gob.ve/presidenta-celebra-record-guinness-bandas-de-marcha/"
+      "titulo": "Presidenta Rodríguez agradece aporte internacional al plan Venezuela Renace",
+      "link": "https://rnv.gob.ve/agradecen-aporte-internacional-plan-venezuela-renace/"
     },
     {
-      "titulo": "Venezuela obtuvo oficialmente el Récord Guinness de la Banda de Marcha más grande del mundo",
-      "link": "https://rnv.gob.ve/venezuela-record-guinness-banda-de-marcha-mas-grande/"
+      "titulo": "Presentan tres fases del Plan Nacional para la Recuperación y la Prosperidad Venezuela Renace",
+      "link": "https://rnv.gob.ve/presentan-tres-fases-plan-economico-venezuela-renace/"
     },
     {
-      "titulo": "Venezuela comparte su experiencia en evaluación de infraestructuras en la Universidad de Tokio",
-      "link": "https://rnv.gob.ve/venezuela-avances-infraestructuras-universidad-tokio/"
+      "titulo": "Presidenta Delcy Rodríguez anuncia indultos para promover la paz social",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-anuncia-indultos-consolidar-paz/"
     },
     {
-      "titulo": "Venezuela y Brasil reafirman lazos bilaterales mediante Declaración Conjunta",
-      "link": "https://rnv.gob.ve/cancilleres-venezuela-brasil-emiten-declaracion/"
+      "titulo": "Venezuela proyecta superar los mil millones de pies cúbicos de gas a partir de 2031",
+      "link": "https://rnv.gob.ve/venezuela-preve-superar-mil-millones-pies-cubicos-gas/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Deportivo Táchira conquista la Copa Venezuela 2026 tras golear 4-1 a Anzoátegui FC",
+      "link": "deportivo-tachira-campeon-copa-venezuela-2026-anzoategui-fc/"
+    },
+    {
+      "titulo": "Operativo social en Propatria atiende a personas con discapacidad",
+      "link": "operativo-en-propatria-atiende-a-personas-con-discapacidad/"
+    },
+    {
+      "titulo": "OIM reporta aumento de entradas a Venezuela entre enero y septiembre de 2026",
+      "link": "oim-reporta-aumento-entradas-a-venezuela-enero-septiembre-2026/"
+    },
+    {
+      "titulo": "Plan Venezuela Renace proyecta 200.000 millones en ingresos petroleros",
+      "link": "plan-venezuela-renace-delcy-rodriguez-asamblea-nacional-metas/"
+    },
+    {
       "titulo": "Misión diplomática en Portugal impulsa iniciativas para fortalecer sector turismo en Venezuela",
       "link": "mision-diplomatica-en-portugal-impulsa-iniciativas-para-fortalecer-sector-turismo-en-venezuela/"
-    },
-    {
-      "titulo": "Venezuela y Bahamas fortalecen agenda bilateral de cooperación",
-      "link": "venezuela-y-bahamas-fortalecen-agenda-bilateral-de-cooperacion/"
-    },
-    {
-      "titulo": "Kim Jong-un realizará una visita de Estado a China invitado por Xi Jinping",
-      "link": "kim-jong-un-realizara-visita-de-estado-a-china-xi-jinping/"
-    },
-    {
-      "titulo": "Venezuela asiste con 176 atletas a Juegos Suramericanos Escolares",
-      "link": "juegos-suramericanos-escolares-guayaquil-2026-venezuela/"
-    },
-    {
-      "titulo": "Encuentro Nacional de Solidaridad Venezuela-Cuba reúne delegaciones en Mérida",
-      "link": "encuentro-nacional-de-solidaridad-venezuela-cuba-reune-delegaciones-en-merida/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Teatro popular venezolano resaltó en congreso internacional en México",
+      "link": "https://www.mincultura.gob.ve/noticias/teatro-popular-venezolano-resalto-en-congreso-internacional-en-mexico/"
+    },
+    {
       "titulo": "Día Nacional del Escritor: identidad, memoria y celebración de la venezolanidad",
       "link": "https://www.mincultura.gob.ve/noticias/dia-nacional-del-escritor-identidad-memoria-y-celebracion-de-la-venezolanidad/"
     },
@@ -191,87 +195,95 @@
     {
       "titulo": "Inaugurado 68.º Salón Arturo Michelena en el Museo de la Cultura de Carabobo",
       "link": "https://www.mincultura.gob.ve/noticias/inaugurado-68-o-salon-arturo-michelena-en-el-museo-de-la-cultura-de-carabobo/"
-    },
-    {
-      "titulo": "Dirigentes estudiantiles fortalecen su conciencia histórica con recorrido por el Museo Bolivariano",
-      "link": "https://www.mincultura.gob.ve/noticias/dirigentes-estudiantiles-fortalecen-su-conciencia-historica-con-recorrido-por-el-museo-bolivariano/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "China celebra por primera vez reunión de Unesco sobre patrimonio cultural inmaterial",
-      "link": "20261130/a564585573ac431eb538354f30da9d0e/c.html"
+      "titulo": "México acoge bienal internacional de arte contemporáneo a gran escala",
+      "link": "https://spanish.news.cn/20261202/14c08faad64744eb81e6e8a5e533f0bf/c.html"
     },
     {
-      "titulo": "Xi insta a impulsar el imperio de la ley en China a un nivel superior",
-      "link": "20261130/e628076917844ba9a274196770d33cc5/c.html"
+      "titulo": "China publica libro blanco sobre protección de derechos de las personas con discapacidad",
+      "link": "20261202/75b2a9c5cfef48eeb4986aa0db986666/c.html"
     },
     {
-      "titulo": "Xi envía carta de felicitación a reunión de Unesco sobre patrimonio cultural inmaterial",
-      "link": "20261130/6d6f3fd1beaf430083a394e87a54d5f1/c.html"
+      "titulo": "Ministerio chino de Comercio se opone firmemente a alerta comercial de EEUU sobre China",
+      "link": "20261202/3798718647474faf913c4a59f26f8736/c.html"
     },
     {
-      "titulo": "Máximo líder de RPDC realizará visita de Estado a China",
-      "link": "20261130/04815d5f590847b19dc7266abc4f5567/c.html"
+      "titulo": "Argentina reprocha a Reino Unido \"inobservancia del derecho internacional\" por explotación petrolera en Islas Malvinas",
+      "link": "20261202/5a68b926b72840f79a332ca5ce860cad/c.html"
     },
     {
-      "titulo": "IGC manufacturero de China sube ligeramente y producción vuelve a la expansión",
-      "link": "20261130/9b0ff850b2d24aaea7b60484fe24e980/c.html"
+      "titulo": "Bodega Nacional de Arte en la Ciudad de México",
+      "link": "20261202/d6f256b188744ec4919ae0bc23c26ffb/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "Alto funcionario del Reino Unido visitará Venezuela para abordar caso del oro retenido ilegalmente",
-      "link": "https://actualidad.rt.com/actualidad/640515-vicecanciller-reino-unido-visitar-venezuela-oro"
+      "titulo": "La firme respuesta de China a la advertencia de EE.UU. a empresas estadounidenses",
+      "link": "https://actualidad.rt.com/actualidad/640716-china-responde-advertencia-trump-empresas"
     },
     {
-      "titulo": "La UE perdió la cuenta de cuántas sanciones aprobó contra Rusia",
-      "link": "https://actualidad.rt.com/comics/639731-ue-perdio-cuenta-sanciones-aprobo"
+      "titulo": "Comunicaciones, energía y suministros: Rusia castiga infraestructura al servicio militar de Kiev",
+      "link": "https://actualidad.rt.com/actualidad/640738-comunicaciones-energia-suministros-rusia-castiga"
     },
     {
-      "titulo": "Gobierno boliviano convoca al diálogo en medio de paro indefinido de transporte",
-      "link": "https://actualidad.rt.com/actualidad/640491-gobierno-boliviano-convocar-dialogo-medio-paro"
+      "titulo": "Figura clave del Gobierno italiano alza su voz contra las sanciones antirrusas: \"¿qué sentido tiene?\"",
+      "link": "https://actualidad.rt.com/actualidad/640735-vicepresidente-italiano-nuevas-sanciones-rusia"
     },
     {
-      "titulo": "Justicia francesa confirma la condena de cinco años contra el expresidente Nicolas Sarkozy",
-      "link": "https://actualidad.rt.com/actualidad/640469-justicia-francesa-declara-culpable-sarkozy"
+      "titulo": "Las 5 claves de 'Venezuela Renace': el ambicioso plan económico de Delcy Rodríguez",
+      "link": "https://actualidad.rt.com/actualidad/640693-claves-discurso-delcy-rodriguez-asamblea-nacional"
     },
     {
-      "titulo": "Cancilleres de Venezuela y Brasil se reúnen para estrechar lazos bilaterales y por una región de paz",
-      "link": "https://actualidad.rt.com/video/640539-cancilleres-venezuela-brasil-reunir-estrechar"
+      "titulo": "Perú aclara si la adhesión al Escudo de las Américas genera obligaciones internacionales",
+      "link": "https://actualidad.rt.com/actualidad/640711-peru-aclarar-obligaciones-internacionales-escudo-americas"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Presidenta (E) de Venezuela recibe en Miraflores a directora general de la OIM",
-      "link": "https://www.telesurtv.net/presidenta-e-venezuela-recibe-directora-oim/"
+      "titulo": "Presidenta (E) Delcy Rodríguez: conectividad aérea de Venezuela creció 67% en 2026",
+      "link": "https://www.telesurtv.net/delcy-rodriguez-conectividad-aerea-venezuela/"
     },
     {
-      "titulo": "Crece descontento social en Honduras en el primer aniversario de la «elección» de Asfura",
-      "link": "https://www.telesurtv.net/descontento-honduras-aniversario-asfura/"
+      "titulo": "Jorge Rodríguez convoca al retorno de migrantes con plan Venezuela Renace",
+      "link": "https://www.telesurtv.net/jorge-rodriguez-convoca-al-retorno-de-migrantes-con-plan-venezuela-renace/"
     },
     {
-      "titulo": "Gobierno de Bolivia descarta restablecer subsidio al diésel y defiende fluctuación de precios",
-      "link": "https://www.telesurtv.net/bolivia-descarta-restablecer-subsidio-diesel/"
+      "titulo": "Corea del Norte y China acuerdan fortalecer cooperación estratégica bilateral",
+      "link": "https://www.telesurtv.net/corea-del-norte-y-china-acuerdan-fortalecer-cooperacion-estrategica-bilateral/"
     },
     {
-      "titulo": "Encuentro Nacional de Solidaridad con Cuba en Venezuela defendió soberanía de los pueblos",
-      "link": "https://www.telesurtv.net/solidaridad-cuba-venezuela-soberania-pueblos/"
+      "titulo": "Albanese pide unión de gobiernos y pueblos para frenar genocidio en Gaza",
+      "link": "https://www.telesurtv.net/albanese-pide-union-de-gobiernos-y-pueblos-para-frenar-genocidio-en-gaza/"
     },
     {
-      "titulo": "Israel aprueba el ingreso a Gaza de una fuerza internacional de estabilización",
-      "link": "https://www.telesurtv.net/israel-gaza-fuerza-estabilizacion/"
+      "titulo": "Conmemoran en Venezuela el 70 aniversario del Desembarco del Granma",
+      "link": "https://www.telesurtv.net/conmemoran-venezuela-desembarco-granma/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
-      "titulo": "La Liga Árabe conmemora el Día Internacional de la Solidaridad con el Pueblo Palestino",
-      "link": "https://vovworld.vn/es-ES/noticias/la-liga-arabe-conmemora-el-dia-internacional-de-la-solidaridad-con-el-pueblo-palestino-2484303.vov5"
+      "titulo": "Vietnam, mil y una historias",
+      "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
     },
     {
-      "titulo": "La derecha gana las elecciones y pone fin a ocho años de Gobierno socialista en España",
-      "link": "https://vovworld.vn/es-ES/noticias/la-derecha-gana-las-elecciones-y-pone-fin-a-ocho-anos-de-gobierno-socialista-en-espana-2484215.vov5"
+      "titulo": "Vietnam determinado a contar con cuadros mejor preparados y más profesionales al servicio del pueblo",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-determinado-a-contar-con-cuadros-mejor-preparados-y-mas-profesionales-al-servicio-del-pueblo-2484607.vov5"
+    },
+    {
+      "titulo": "Presidente bielorruso inicia una visita oficial a Vietnam para impulsar la cooperación en comercio e innovación",
+      "link": "https://vovworld.vn/es-ES/noticias/presidente-bielorruso-inicia-una-visita-oficial-a-vietnam-para-impulsar-la-cooperacion-en-comercio-e-2484492.vov5"
+    },
+    {
+      "titulo": "Premian 84 obras en el XVIII Concurso Nacional de Innovación Técnica de Vietnam",
+      "link": "https://vovworld.vn/es-ES/noticias/premian-84-obras-en-el-xviii-concurso-nacional-de-innovacion-tecnica-de-vietnam-2484498.vov5"
+    },
+    {
+      "titulo": "La Liga Árabe conmemora el Día Internacional de la Solidaridad con el Pueblo Palestino",
+      "link": "https://vovworld.vn/es-ES/noticias/la-liga-arabe-conmemora-el-dia-internacional-de-la-solidaridad-con-el-pueblo-palestino-2484303.vov5"
     }
   ]
 }
