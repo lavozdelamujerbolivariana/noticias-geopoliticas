@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Programa Nacional para la Recuperación y la Prosperidad Venezuela Renace proyecta duplicar la economía para 2031 y triplicarla para 2036",
+      "link": "https://www.comunas.gob.ve/2026/12/02/programa-nacional-recuperacion-prosperidad-venezuela-renace-proyecta-duplicar-economia-2031-triplicarla-2036/"
+    },
+    {
+      "titulo": "Fuerza laboral de Mincomunas participa en jornada de salud y bienestar Noviembre Azul",
+      "link": "https://www.comunas.gob.ve/2026/12/02/fuerza-laboral-de-mincomunas-participa-en-jornada-de-salud-y-bienestar-noviembre-azul/"
+    },
+    {
       "titulo": "Comuna Ña Plácida consolida su autogobierno con la Empresa Comunal  Multiservicios Urdaneta Karibe",
       "link": "https://www.comunas.gob.ve/2026/11/30/comuna-na-placida-consolida-su-autogobierno-con-la-empresa-comunal-multiservicios-urdaneta-karibe/"
     },
@@ -11,17 +19,17 @@
     {
       "titulo": "Sistema de Registro de Consejos Comunales",
       "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
-    },
-    {
-      "titulo": "Comuna Camino a la Victoria impulsa la soberanía agroalimentaria desde Guacara con producción 100 % agroecológica",
-      "link": "https://www.comunas.gob.ve/2026/11/27/comuna-camino-a-la-victoria-impulsa-la-soberania-agroalimentaria-desde-guacara-con-produccion-100-agroecologica/"
-    },
-    {
-      "titulo": "Comunas en Red Digital",
-      "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
     }
   ],
   "Mippci Medios Comunitarios": [
+    {
+      "titulo": "Yaracuy activa plan de concienciación vial para motorizados",
+      "link": "https://mippci.gob.ve/yaracuy-plan-de-concienciacion-vial-para-motorizados/"
+    },
+    {
+      "titulo": "Articulan proyectos comunales de telecomunicaciones en Yaracuy",
+      "link": "https://mippci.gob.ve/articulan-proyectos-comunales-de-telecomunicaciones-en-yaracuy/"
+    },
     {
       "titulo": "Plan Quirúrgico Nacional implanta marcapasos a pacientes en Zulia",
       "link": "https://mippci.gob.ve/plan-quirurgico-nacional-implanta-marcapasos-a-pacientes-en-zulia/"
@@ -33,124 +41,116 @@
     {
       "titulo": "Despliegan jornada de atención social y dotación escolar en Páramo Los Torres de Valera",
       "link": "https://mippci.gob.ve/despliegan-jornada-de-atencion-social-y-dotacion-escolar-en-paramo-los-torres-de-valera/"
-    },
-    {
-      "titulo": "Comuna Árbol de las 5 Raíces ejecuta proyectos de salud y educación en Cojedes",
-      "link": "https://mippci.gob.ve/comuna-arbol-de-las-5-raices-ejecuta-proyectos-de-salud-y-educacion-en-cojedes/"
-    },
-    {
-      "titulo": "Celebran el Día del Músico en Monagas con agenda cultural dedicada a los géneros tradicionales",
-      "link": "https://mippci.gob.ve/celebran-el-dia-del-musico-en-monagas-con-agenda-cultural-dedicada-a-los-generos-tradicionales/"
     }
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Fundación Ciepe exhibe avances agroalimentarios en Expo Ciencia Lara 2026",
+      "link": "https://www.correodelorinoco.gob.ve/fundacion-ciepe-exhibe-avances-agroalimentarios-en-expo-ciencia-lara-2026/"
+    },
+    {
+      "titulo": "Calixto Ortega prevé que Venezuela registre niveles de inflación de dos dígitos en 2027",
+      "link": "https://www.correodelorinoco.gob.ve/calixto-ortega-preve-venezuela-registre-niveles-de-inflacion-de-dos-digitos-en-2027/"
+    },
+    {
+      "titulo": "Mejor Largometraje Documental: “Guiomar Narváez, en amor sostenido” obtuvo reconocimiento internacional en Nueva York",
+      "link": "https://www.correodelorinoco.gob.ve/mejor-largometraje-documental-guiomar-narvaez-amor-sostenido-obtuvo-reconocimiento-internacional-en-nueva-york/"
+    },
+    {
+      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
+      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
+    },
+    {
       "titulo": "Venezuela y Brasil suscriben Declaración Conjunta para fortalecer cooperación bilateral",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-y-brasil-suscriben-declaracion-conjunta-para-fortalecer-cooperacion-bilateral/"
-    },
-    {
-      "titulo": "XXII Juegos Deportivos Nacionales Juveniles 2026: Beisbol femenino repartió victorias",
-      "link": "https://www.correodelorinoco.gob.ve/xxii-juegos-deportivos-nacionales-juveniles-2026-beisbol-femenino-repartio-victorias/"
-    },
-    {
-      "titulo": "Díaz-Canel: Red de sanciones contra Cuba se está convirtiendo en un genocidio del pueblo cubano",
-      "link": "https://www.correodelorinoco.gob.ve/diaz-canel-red-sanciones-contra-cuba-se-esta-convirtiendo-en-un-genocidio-del-pueblo-cubano/"
-    },
-    {
-      "titulo": "Venezuela publica su plan de estabilización macroeconómica y recuperación financiera",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-publica-su-plan-de-estabilizacion-macroeconomica-y-recuperacion-financiera/"
-    },
-    {
-      "titulo": "La trayectoria de gobernanza en China: una invitación al mundo",
-      "link": "https://www.correodelorinoco.gob.ve/la-trayectoria-de-gobernanza-en-china-una-invitacion-al-mundo/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "02/12/2026 10:32 PMCabello: Jornada del Guinness World Records reflejó la alegría del Pueblo y eso no nos lo va a quitar nadie",
+      "link": "https://mazo4f.com/cabello-jornada-del-guinness-world-records-reflejo-la-alegria-del-pueblo-y-eso-no-nos-lo-va-a-quitar-nadie"
+    },
+    {
+      "titulo": "02/12/2026 11:15 PM\nEl Mazo denunció nuevo intento de fraude de Vente Venezuela usando la data de los venezolanos",
+      "link": "https://mazo4f.com/el-mazo-denuncio-nuevo-intento-de-fraude-de-vente-venezuela-usando-la-data-de-los-venezolanos"
+    },
+    {
+      "titulo": "02/12/2026 10:25 PM\n¡En victoria! Venezuela continúa avanzando y garantizando el bienestar del Pueblo",
+      "link": "https://mazo4f.com/en-victoria-venezuela-continua-avanzando-y-garantizando-el-bienestar-del-pueblo"
+    },
+    {
+      "titulo": "02/12/2026 10:24 PM\nEl show del disfraz: El Pueblo no quiere a Maricori",
+      "link": "https://mazo4f.com/el-show-del-disfraz-el-pueblo-no-quiere-a-maricori"
+    },
+    {
       "titulo": "01/12/2026 05:19 PMPresidenta Rodríguez: Conectividad aérea de Venezuela creció 67 % en 2026",
       "link": "https://mazo4f.com/presidenta-rodriguez-conectividad-aerea-de-venezuela-crecio-67-en-2026"
-    },
-    {
-      "titulo": "01/12/2026 10:03 PM\nMinisterio para la Cultura anunica Festival de Aguinaldos, Gaitas y Parrandas",
-      "link": "https://mazo4f.com/ministerio-para-la-cultura-anunica-festival-de-aguinaldos-gaitas-y-parrandas"
-    },
-    {
-      "titulo": "01/12/2026 10:01 PM\nPresencia de operadoras internacionales en Venezuela garantizan aumento de la producción de gas y petróleo",
-      "link": "https://mazo4f.com/presencia-de-operadoras-internacionales-en-venezuela-garantizan-aumento-de-la-produccion-de-gas-y-petroleo"
-    },
-    {
-      "titulo": "01/12/2026 09:18 PM\nSector petrolero de Venezuela generará promedio anual de 480.000 empleos en 2031",
-      "link": "https://mazo4f.com/sector-petrolero-de-venezuela-generara-promedio-anual-de-480000-empleos-en-2031"
-    },
-    {
-      "titulo": "01/12/2026 08:59 PM\nGobierno nacional proyecta duplicar PIB de Venezuela para 2030: Somos el motor de crecimiento de América Latina",
-      "link": "https://mazo4f.com/gobierno-nacional-proyecta-duplicar-pib-de-venezuela-para-2030-somos-el-motor-de-crecimiento-de-america-latina"
     }
   ],
   "VTV": [
     {
-      "titulo": "Venezuela y Brasil suscriben Declaración Conjunta para fortalecer cooperación bilateral",
-      "link": "https://vtv.com.ve/venezuela-brasil-suscriben-declaracion-conjunta-cooperacion-bilateral/"
+      "titulo": "Presidenta Rodríguez: Acuerdo con MasTec Inc. impulsará recuperación del Sistema Eléctrico Nacional",
+      "link": "https://vtv.com.ve/presidenta-rodriguez-acuerdo-mastecinc-recuperacion-sistema-electrico/"
     },
     {
-      "titulo": "Banco del Tesoro otorga créditos del Plan Venezuela Renace a familias de Caracas y Miranda",
-      "link": "https://vtv.com.ve/banco-tesoro-creditos-plan-venezuela-renace-caracas-miranda/"
+      "titulo": "Presidenta Delcy Rodríguez sella alianza con la compañía internacional Continental Resources",
+      "link": "https://vtv.com.ve/presidenta-delcy-rodriguez-sella-alianza-continetal-resources/"
     },
     {
-      "titulo": "China impulsa formación en sistemas de IA desde edades tempranas",
-      "link": "https://vtv.com.ve/china-impulsa-formacion-sistemas-ia-edades-tempranas/"
+      "titulo": "Gobierno nacional y empresa MasTec Inc sellan alianza estratégica en materia de hidrocarburos y energía eléctrica",
+      "link": "https://vtv.com.ve/gobierno-empresa-mastec-sellan-alianza-hidrocarburos-energiaelectrica/"
     },
     {
-      "titulo": "Miranda suma cuatro medallas de oro y récord nacional en Juegos Nacionales Juveniles 2026",
-      "link": "https://vtv.com.ve/miranda-medallas-oro-record-nacional-juegos-juveniles-2026/"
+      "titulo": "Venezuela y Suiza fortalecen lazos binacionales con encuentro diplomático",
+      "link": "https://vtv.com.ve/venezuela-suiza-fortalecen-lazos-binacionales-encuentro-diplomatico/"
     },
     {
-      "titulo": "Sindicatos de transporte de Bolivia inician paro nacional indefinido",
-      "link": "https://vtv.com.ve/sindicatos-transporte-bolivia-paro-nacional-indefinido/"
+      "titulo": "Ministra Daniella Cabello: Fitven 2026 impulsará alianzas estratégicas con el mercado internacional",
+      "link": "https://vtv.com.ve/daniella-cabello-fitven2026-alianzas-estrategicas-mercado-internacional/"
     }
   ],
   "RNV": [
     {
+      "titulo": "AN debatirá este jueves programa económico «Venezuela Renace» y un crédito adicional",
+      "link": "https://rnv.gob.ve/an-debatira-programa-economico-venezuela-renace/"
+    },
+    {
+      "titulo": "Presidente del parlamento Jorge Rodríguez destaca la presentación del plan económico Venezuela Renace ante la AN",
+      "link": "https://rnv.gob.ve/jorge-rodriguez-destaca-plan-economico-venezuela-renace/"
+    },
+    {
+      "titulo": "Presidenta Delcy Rodríguez selló alianza en materia de petróleo y gas con la compañía internacional Continental Resources",
+      "link": "https://rnv.gob.ve/venezuela-continental-resources-sellan-alianza/"
+    },
+    {
+      "titulo": "Cabello destacó ejecución del Plan Venezuela Renace",
+      "link": "https://rnv.gob.ve/diosdado-cabello-destaca-plan-venezuela-renace/"
+    },
+    {
       "titulo": "Venezuela suscribió otorgamiento de licencia de gas costa afuera a BP en Plataforma Deltana Oest",
       "link": "https://rnv.gob.ve/otorgan-licencia-de-gas-plataforma-deltana-oeste/"
-    },
-    {
-      "titulo": "Presidenta Rodríguez agradece aporte internacional al plan Venezuela Renace",
-      "link": "https://rnv.gob.ve/agradecen-aporte-internacional-plan-venezuela-renace/"
-    },
-    {
-      "titulo": "Presentan tres fases del Plan Nacional para la Recuperación y la Prosperidad Venezuela Renace",
-      "link": "https://rnv.gob.ve/presentan-tres-fases-plan-economico-venezuela-renace/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez anuncia indultos para promover la paz social",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-anuncia-indultos-consolidar-paz/"
-    },
-    {
-      "titulo": "Venezuela proyecta superar los mil millones de pies cúbicos de gas a partir de 2031",
-      "link": "https://rnv.gob.ve/venezuela-preve-superar-mil-millones-pies-cubicos-gas/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Atención integral «Venezuela Renace» beneficia a más de 280 familias en Naguanagua",
+      "link": "atencion-integral-venezuela-renace-beneficia-a-mas-de-280-familias-en-naguanagua/"
+    },
+    {
+      "titulo": "Diosdado Cabello respalda el Plan Venezuela Renace y llama al debate nacional",
+      "link": "diosdado-cabello-respalda-el-plan-venezuela-renace-y-llama-al-debate-nacional/"
+    },
+    {
+      "titulo": "Delcy Rodríguez encabeza firma de acuerdos energéticos con MasTec en Venezuela",
+      "link": "delcy-rodriguez-firma-acuerdos-energeticos-mastec-corpoelec-pdvsa/"
+    },
+    {
+      "titulo": "Venezuela y Suiza refuerzan mapa de cooperación bilateral",
+      "link": "venezuela-y-suiza-refuerzan-mapa-de-cooperacion-bilateral/"
+    },
+    {
       "titulo": "Deportivo Táchira conquista la Copa Venezuela 2026 tras golear 4-1 a Anzoátegui FC",
       "link": "deportivo-tachira-campeon-copa-venezuela-2026-anzoategui-fc/"
-    },
-    {
-      "titulo": "Operativo social en Propatria atiende a personas con discapacidad",
-      "link": "operativo-en-propatria-atiende-a-personas-con-discapacidad/"
-    },
-    {
-      "titulo": "OIM reporta aumento de entradas a Venezuela entre enero y septiembre de 2026",
-      "link": "oim-reporta-aumento-entradas-a-venezuela-enero-septiembre-2026/"
-    },
-    {
-      "titulo": "Plan Venezuela Renace proyecta 200.000 millones en ingresos petroleros",
-      "link": "plan-venezuela-renace-delcy-rodriguez-asamblea-nacional-metas/"
-    },
-    {
-      "titulo": "Misión diplomática en Portugal impulsa iniciativas para fortalecer sector turismo en Venezuela",
-      "link": "mision-diplomatica-en-portugal-impulsa-iniciativas-para-fortalecer-sector-turismo-en-venezuela/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Cinemateca Nacional retoma programación en el CELARG",
+      "link": "https://www.mincultura.gob.ve/noticias/cinemateca-nacional-retoma-programacion-en-el-celarg/"
+    },
+    {
       "titulo": "Teatro popular venezolano resaltó en congreso internacional en México",
       "link": "https://www.mincultura.gob.ve/noticias/teatro-popular-venezolano-resalto-en-congreso-internacional-en-mexico/"
     },
@@ -191,99 +195,91 @@
     {
       "titulo": "Celebran el III Encuentro Nacional de Críticos de Arte en el Maccar",
       "link": "https://www.mincultura.gob.ve/noticias/celebran-el-iii-encuentro-nacional-de-criticos-de-arte-en-el-maccar/"
-    },
-    {
-      "titulo": "Inaugurado 68.º Salón Arturo Michelena en el Museo de la Cultura de Carabobo",
-      "link": "https://www.mincultura.gob.ve/noticias/inaugurado-68-o-salon-arturo-michelena-en-el-museo-de-la-cultura-de-carabobo/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "México acoge bienal internacional de arte contemporáneo a gran escala",
-      "link": "https://spanish.news.cn/20261202/14c08faad64744eb81e6e8a5e533f0bf/c.html"
+      "titulo": "Fuerza Aérea de China realiza ejercicios de entrenamiento para próxima Airshow China en Zhuhai",
+      "link": "20261203/069927e1c5444484992b39ef1328e95f/c.html"
     },
     {
-      "titulo": "China publica libro blanco sobre protección de derechos de las personas con discapacidad",
-      "link": "20261202/75b2a9c5cfef48eeb4986aa0db986666/c.html"
+      "titulo": "Traducción poética debe preservar el espíritu de las palabras para acercar a China y México, afirman especialistas",
+      "link": "https://spanish.news.cn/20261203/0087008417ac423186122f0529ceea06/c.html"
     },
     {
-      "titulo": "Ministerio chino de Comercio se opone firmemente a alerta comercial de EEUU sobre China",
-      "link": "20261202/3798718647474faf913c4a59f26f8736/c.html"
+      "titulo": "Xi responde a carta de Amigos de Entendiendo a China",
+      "link": "20261202/d5fa74c4c5f24dd581245b17285b332a/c.html"
     },
     {
-      "titulo": "Argentina reprocha a Reino Unido \"inobservancia del derecho internacional\" por explotación petrolera en Islas Malvinas",
-      "link": "20261202/5a68b926b72840f79a332ca5ce860cad/c.html"
+      "titulo": "Máximo asesor político de China acompaña al máximo líder de la RPDC en su visita a Tianjin",
+      "link": "20261203/cb1884f05f8d40c4a5c9ef38780e7e51/c.html"
     },
     {
-      "titulo": "Bodega Nacional de Arte en la Ciudad de México",
-      "link": "20261202/d6f256b188744ec4919ae0bc23c26ffb/c.html"
+      "titulo": "Informe muestra excelente calidad ambiental de las aguas de Huangyan Dao de China",
+      "link": "20261203/a985c24360604bc4819e30de224cd648/c.html"
     }
   ],
   "RT en Español": [
     {
+      "titulo": "\"Planean una guerra nuclear con Rusia\": El Kremlin comenta la filtración de una llamada entre Macron y Burnham",
+      "link": "https://actualidad.rt.com/actualidad/640912-kremlin-filtracion-macron-burnham-rusia"
+    },
+    {
+      "titulo": "Lee el TEXTO COMPLETO de la filtración de Macron y Burnham sobre cómo golpear a Rusia",
+      "link": "https://actualidad.rt.com/actualidad/640866-lee-texto-completo-filtracion-macron"
+    },
+    {
+      "titulo": "Rusia promete acciones \"contundentes y adecuadas\" para la defensa de sus intereses en el Báltico",
+      "link": "https://actualidad.rt.com/actualidad/640943-rusia-promete-acciones-contundentes-adecuadas"
+    },
+    {
+      "titulo": "PUNTOS CLAVE de la conversación filtrada entre Macron y Burnham sobre su estrategia agresiva contra Rusia",
+      "link": "https://actualidad.rt.com/actualidad/640861-puntos-clave-conversacion-filtrada-macron"
+    },
+    {
       "titulo": "La firme respuesta de China a la advertencia de EE.UU. a empresas estadounidenses",
       "link": "https://actualidad.rt.com/actualidad/640716-china-responde-advertencia-trump-empresas"
-    },
-    {
-      "titulo": "Comunicaciones, energía y suministros: Rusia castiga infraestructura al servicio militar de Kiev",
-      "link": "https://actualidad.rt.com/actualidad/640738-comunicaciones-energia-suministros-rusia-castiga"
-    },
-    {
-      "titulo": "Figura clave del Gobierno italiano alza su voz contra las sanciones antirrusas: \"¿qué sentido tiene?\"",
-      "link": "https://actualidad.rt.com/actualidad/640735-vicepresidente-italiano-nuevas-sanciones-rusia"
-    },
-    {
-      "titulo": "Las 5 claves de 'Venezuela Renace': el ambicioso plan económico de Delcy Rodríguez",
-      "link": "https://actualidad.rt.com/actualidad/640693-claves-discurso-delcy-rodriguez-asamblea-nacional"
-    },
-    {
-      "titulo": "Perú aclara si la adhesión al Escudo de las Américas genera obligaciones internacionales",
-      "link": "https://actualidad.rt.com/actualidad/640711-peru-aclarar-obligaciones-internacionales-escudo-americas"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Presidenta (E) Delcy Rodríguez: conectividad aérea de Venezuela creció 67% en 2026",
-      "link": "https://www.telesurtv.net/delcy-rodriguez-conectividad-aerea-venezuela/"
+      "titulo": "BCV destaca crecimiento económico y fase de desinflación en Venezuela",
+      "link": "https://www.telesurtv.net/venezuela-bcv-crecimiento-y-fase-desinflacion/"
     },
     {
-      "titulo": "Jorge Rodríguez convoca al retorno de migrantes con plan Venezuela Renace",
-      "link": "https://www.telesurtv.net/jorge-rodriguez-convoca-al-retorno-de-migrantes-con-plan-venezuela-renace/"
+      "titulo": "Nepal actualiza balance de víctimas tras deslizamiento glaciar en la frontera con China",
+      "link": "https://www.telesurtv.net/nepal-actualiza-balance-victimas-deslizamiento-glaciar-frontera-china/"
     },
     {
-      "titulo": "Corea del Norte y China acuerdan fortalecer cooperación estratégica bilateral",
-      "link": "https://www.telesurtv.net/corea-del-norte-y-china-acuerdan-fortalecer-cooperacion-estrategica-bilateral/"
+      "titulo": "EE.UU. perderá población por primera vez en su historia debido a políticas de Trump",
+      "link": "https://www.telesurtv.net/eeuu-perdera-poblacion-por-politicas-trump/"
     },
     {
-      "titulo": "Albanese pide unión de gobiernos y pueblos para frenar genocidio en Gaza",
-      "link": "https://www.telesurtv.net/albanese-pide-union-de-gobiernos-y-pueblos-para-frenar-genocidio-en-gaza/"
+      "titulo": "Venezuela firma acuerdos con estadounidense MasTec en infraestructura eléctrica e hidrocarburos",
+      "link": "https://www.telesurtv.net/venezuela-mastec-electrico-hidrocarburos/"
     },
     {
-      "titulo": "Conmemoran en Venezuela el 70 aniversario del Desembarco del Granma",
-      "link": "https://www.telesurtv.net/conmemoran-venezuela-desembarco-granma/"
+      "titulo": "Día Internacional de los Derechos Humanos",
+      "link": "https://www.telesurtv.net/blogs/dia-internacional-de-los-derechos-humanos/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
-      "titulo": "Vietnam, mil y una historias",
-      "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
+      "titulo": "El presidente del Parlamento de Singapur visitará Vietnam",
+      "link": "https://vovworld.vn/es-ES/noticias/el-presidente-del-parlamento-de-singapur-visitara-vietnam-2485013.vov5"
     },
     {
-      "titulo": "Vietnam determinado a contar con cuadros mejor preparados y más profesionales al servicio del pueblo",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-determinado-a-contar-con-cuadros-mejor-preparados-y-mas-profesionales-al-servicio-del-pueblo-2484607.vov5"
+      "titulo": "El VIII Festival Internacional de Cine de Hanói pone en valor el cine e impulsa su industria",
+      "link": "https://vovworld.vn/es-ES/noticias/el-viii-festival-internacional-de-cine-de-hanoi-pone-en-valor-el-cine-e-impulsa-su-industria-2485006.vov5"
     },
     {
-      "titulo": "Presidente bielorruso inicia una visita oficial a Vietnam para impulsar la cooperación en comercio e innovación",
-      "link": "https://vovworld.vn/es-ES/noticias/presidente-bielorruso-inicia-una-visita-oficial-a-vietnam-para-impulsar-la-cooperacion-en-comercio-e-2484492.vov5"
+      "titulo": "La UE afronta crecientes presiones en materia de protección social y empleo",
+      "link": "https://vovworld.vn/es-ES/noticias/la-ue-afronta-crecientes-presiones-en-materia-de-proteccion-social-y-empleo-2485008.vov5"
     },
     {
-      "titulo": "Premian 84 obras en el XVIII Concurso Nacional de Innovación Técnica de Vietnam",
-      "link": "https://vovworld.vn/es-ES/noticias/premian-84-obras-en-el-xviii-concurso-nacional-de-innovacion-tecnica-de-vietnam-2484498.vov5"
-    },
-    {
-      "titulo": "La Liga Árabe conmemora el Día Internacional de la Solidaridad con el Pueblo Palestino",
-      "link": "https://vovworld.vn/es-ES/noticias/la-liga-arabe-conmemora-el-dia-internacional-de-la-solidaridad-con-el-pueblo-palestino-2484303.vov5"
+      "titulo": "Vietnam inaugura el Decenio Internacional de la Cultura para el Desarrollo Sostenible",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-inaugura-el-decenio-internacional-de-la-cultura-para-el-desarrollo-sostenible-2484740.vov5"
     }
   ]
 }
