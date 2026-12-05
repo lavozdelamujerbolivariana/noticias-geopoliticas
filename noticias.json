@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Escuela Decolonial Comuna o Nada",
+      "link": "https://www.comunas.gob.ve/decolonial/"
+    },
+    {
+      "titulo": "Sistema de Registro de Consejos Comunales",
+      "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
+    },
+    {
       "titulo": "Comunas en Red Digital",
       "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
     },
@@ -11,14 +19,6 @@
     {
       "titulo": "‎Poder Popular fortalece el control fiscal con jornada formativa en la Comuna Indígena Planicie de Lossada",
       "link": "https://www.comunas.gob.ve/2026/12/03/poder-popular-fortalece-control-fiscal-jornada-formativa-comuna-indigena-planicie-de-lossada/"
-    },
-    {
-      "titulo": "Programa Nacional para la Recuperación y la Prosperidad Venezuela Renace proyecta duplicar la economía para 2031 y triplicarla para 2036",
-      "link": "https://www.comunas.gob.ve/2026/12/02/programa-nacional-recuperacion-prosperidad-venezuela-renace-proyecta-duplicar-economia-2031-triplicarla-2036/"
-    },
-    {
-      "titulo": "Fuerza laboral de Mincomunas participa en jornada de salud y bienestar Noviembre Azul",
-      "link": "https://www.comunas.gob.ve/2026/12/02/fuerza-laboral-de-mincomunas-participa-en-jornada-de-salud-y-bienestar-noviembre-azul/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,6 +45,14 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Venezuela reafirma el derecho soberano de los pueblos y exige el cese de sanciones internacionales",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-reafirma-el-derecho-soberano-de-los-pueblos-y-exige-el-cese-de-sanciones-internacionales/"
+    },
+    {
+      "titulo": "Venezuela y EEUU avanzan en agenda para fortalecer el Sistema Eléctrico Nacional",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-y-eeuu-avanzan-en-agenda-para-fortalecer-el-sistema-electrico-nacional/"
+    },
+    {
       "titulo": "Presidenta Rodríguez en la FITVEN 2026: “Venezuela es uno de los países más hermosos del mundo”",
       "link": "https://www.correodelorinoco.gob.ve/presidenta-delcy-rodriguez-visita-fitven-2026-para-impulsar-el-turismo-y-fortalecer-vinculos-comerciales/"
     },
@@ -55,102 +63,94 @@
     {
       "titulo": "Diosdado Cabello sobre el regreso a Venezuela de Edmundo González Urrutia: «Que venga»",
       "link": "https://www.correodelorinoco.gob.ve/diosdado-cabello-regreso-a-venezuela-de-edmundo-gonzalez-urrutia-que-venga/"
-    },
-    {
-      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
-    },
-    {
-      "titulo": "Fundación Ciepe exhibe avances agroalimentarios en Expo Ciencia Lara 2026",
-      "link": "https://www.correodelorinoco.gob.ve/fundacion-ciepe-exhibe-avances-agroalimentarios-en-expo-ciencia-lara-2026/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "04/12/2026 08:20 PM\nPresidenta Rodríguez: Venezuela cuenta con una extraordinaria diversidad de destinos turísticos",
+      "link": "https://mazo4f.com/presidenta-rodriguez-venezuela-cuenta-con-una-extraordinaria-diversidad-de-destinos-turisticos"
+    },
+    {
+      "titulo": "04/12/2026 03:13 PMPresidenta Rodríguez anunció reprogramación de feriados al viernes para impulsar el turismo nacional",
+      "link": "https://mazo4f.com/presidenta-rodriguez-anuncio-reprogramacion-de-feriados-al-viernes-para-impulsar-el-turismo-nacional"
+    },
+    {
+      "titulo": "04/12/2026 03:04 PMPresidenta Rodríguez crea la tarjeta Visit Margarita para promover el turismo en la isla",
+      "link": "https://mazo4f.com/presidenta-rodriguez-crea-la-tarjeta-visit-margarita-para-promover-el-turismo-en-la-isla"
+    },
+    {
+      "titulo": "04/12/2026 02:55 PMPresidenta Rodríguez: Venezuela es un país multidestino que queremos compartir con otras naciones",
+      "link": "https://mazo4f.com/presidenta-rodriguez-venezuela-es-un-pais-multidestino-que-queremos-compartir-con-otras-naciones"
+    },
+    {
       "titulo": "03/12/2026 08:25 PMJefa de Estado reafirma derechos históricos de Venezuela sobre el Esequibo a tres años del referéndum",
       "link": "https://mazo4f.com/jefa-de-estado-reafirma-derechos-historicos-de-venezuela-sobre-el-esequibo-a-tres-anos-del-referendum"
-    },
-    {
-      "titulo": "03/12/2026 02:41 PMDelcy Rodríguez a los oficiales de la FANB: ¡Vayan ustedes por la Venezuela que está renaciendo abrazar al Pueblo!",
-      "link": "https://mazo4f.com/delcy-rodriguez-a-los-oficiales-de-la-fanb-vayan-ustedes-por-la-venezuela-que-esta-renaciendo-abrazar-al-pueblo"
-    },
-    {
-      "titulo": "04/12/2026 01:11 PM\nMinistra Cabello: Venezuela apunta a mostrarle al mundo que podemos generar un turismo multidestino",
-      "link": "https://mazo4f.com/ministra-cabello-venezuela-apunta-a-mostrarle-al-mundo-que-podemos-generar-un-turismo-multidestino"
-    },
-    {
-      "titulo": "04/12/2026 01:09 PM\nGobierno Bolivariano entregó más de 3 mil ayudas técnicas a personas con discapacidad en el Zulia",
-      "link": "https://mazo4f.com/gobierno-bolivariano-entrego-mas-de-3-mil-ayudas-tecnicas-a-personas-con-discapacidad-en-el-zulia"
-    },
-    {
-      "titulo": "04/12/2026 11:14 AM\nVenezuela y Estados Unidos avanzan en la promoción de inversiones en el sector energético",
-      "link": "https://mazo4f.com/venezuela-y-estados-unidos-avanzan-en-la-promocion-de-inversiones-en-el-sector-energetico"
     }
   ],
   "VTV": [
     {
+      "titulo": "Ejecutivo nacional evalúa propuesta de mover disfrute de días feriados para impulsar el turismo",
+      "link": "https://vtv.com.ve/presidenta-rodriguez-propone-mover-feriados-turismo/"
+    },
+    {
+      "titulo": "Venezuela tiene nuevo sistema digital de Cancillería y anuncia su primera tarjeta «Visit Margarita»",
+      "link": "https://vtv.com.ve/venezuela-tiene-nuevo-sistema-digital-de-cancilleria-y-anuncia-su-primera-tarjeta-visit-margarita/"
+    },
+    {
+      "titulo": "Venezuela presente en la 24 edición del Foro de Doha",
+      "link": "https://vtv.com.ve/venezuela-presente-24-edicion-foro-doha/"
+    },
+    {
+      "titulo": "Nelson Rodríguez: Venezuela vive una nueva economía sin basura con Plan Vertederos Cero",
+      "link": "https://vtv.com.ve/nelson-rodriguez-venezuela-economia-basura-plan-vertederos-cero/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez visita Fitven 2026 y entrega Premio Nacional de Turismo",
       "link": "https://vtv.com.ve/presidenta-delcy-rodriguez-fitven-premio-turismo/"
-    },
-    {
-      "titulo": "Venezuela y Aruba reactivan conexión aérea con dos vuelos semanales",
-      "link": "https://vtv.com.ve/venezuela-aruba-reactivan-conexion-aerea-dos-vuelos-semanales/"
-    },
-    {
-      "titulo": "Walter Ortiz: Plan Venezuela Renace impulsa un progreso equilibrado de la economía",
-      "link": "https://vtv.com.ve/walter-ortiz-plan-venezuela-renace-impulsara-equilibrio-economico/"
-    },
-    {
-      "titulo": "Plan Económico Venezuela Renace buscar impulsar valor del bolívar y frenar la inflación",
-      "link": "https://vtv.com.ve/plan-economico-venezuela-renace-valor-bolivar-inflacion/"
-    },
-    {
-      "titulo": "Mundial Sub 17: Venezuela se despide tras perder 2-0 ante Malí",
-      "link": "https://vtv.com.ve/mundial-sub-17-venezuela-despide-perder-mali/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Presidenta ​Delcy Rodríguez agradeció debate en la Asamblea Nacional sobre el Plan Económico Venezuela Renace",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-agradece-debate-an-venezuela-renace/"
+      "titulo": "Poder Ejecutivo Nacional evalúa trasladar feriados a los viernes para impulsar el turismo interno",
+      "link": "https://rnv.gob.ve/poder-ejecutivo-nacional-evalua-feriados-viernes/"
     },
     {
-      "titulo": "​»Vale la pena volver a creer»: Delcy Rodríguez convoca a la juventud y proyecta una Venezuela próspera",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-convoca-juventud-venezuela-prospera/"
+      "titulo": "Venezuela exige el levantamiento pleno de sanciones y defiende el derecho al desarrollo",
+      "link": "https://rnv.gob.ve/venezuela-exige-levantamiento-pleno-sanciones/"
     },
     {
-      "titulo": "​Delcy Rodríguez destaca la importancia de los acuerdos energéticos y eléctricos para impulsar las reservas y el servicio nacional",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-acuerdos-energeticos-electricos/"
+      "titulo": "Plan Venezuela Renace alcanza 20 demoliciones controladas en La Guaira",
+      "link": "https://rnv.gob.ve/plan-venezuela-renace-demoliciones-la-guaira/"
     },
     {
-      "titulo": "XVIII Feria Internacional de Turismo Fitven 2026 inicia este viernes en La Carlota",
-      "link": "https://rnv.gob.ve/xviii-feria-internacional-de-turismo-fitven-2026-inicia/"
+      "titulo": "Consulta Nacional sobre la Reforma de la Justicia Penal aborda sectores de la sexodiversidad",
+      "link": "https://rnv.gob.ve/reforma-justicia-penal-sectores-sexodiversidad/"
     },
     {
-      "titulo": "Venezuela y EEUU revisan inversiones en el sector energético",
-      "link": "https://rnv.gob.ve/venezuela-y-eeuu-revisan-inversiones-en-el-sector-energ/"
+      "titulo": "🇻🇪✨¡Venezuela hace historia y conquista un nuevo título de Guinness World Records!",
+      "link": "https://www.youtube.com/watch?v=bxrLcplOpcY"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Venezuela Renace rehabilita el Hospital Universitario Dr. Manuel Núñez Tovar en Monagas",
+      "link": "venezuela-renace-rehabilita-el-hospital-universitario-dr-manuel-nunez-tovar-en-monagas/"
+    },
+    {
+      "titulo": "Plan Venezuela Renace consolida rehabilitación de planteles escolares en La Guaira",
+      "link": "plan-venezuela-renace-consolida-rehabilitacion-de-planteles-escolares-en-la-guaira/"
+    },
+    {
+      "titulo": "Cancillería de Venezuela extiende el Consulado Móvil en Lima hasta el 8 de diciembre",
+      "link": "cancilleria-de-venezuela-extiende-el-consulado-movil-en-lima-hasta-el-8-de-diciembre/"
+    },
+    {
+      "titulo": "Delcy Rodríguez anuncia la tarjeta Visit Margarita y un sistema mundial de visas digitales para impulsar el turismo",
+      "link": "delcy-rodriguez-anuncia-la-tarjeta-visit-margarita-y-un-sistema-mundial-de-visas-digitales-para-impulsar-el-turismo/"
+    },
+    {
       "titulo": "Taekwondo juvenil entrega sus primeras medallas en los Juegos Deportivos Nacionales 2026",
       "link": "taekwondo-juvenil-entrega-sus-primeras-medallas-en-los-juegos-deportivos-nacionales-2026/"
-    },
-    {
-      "titulo": "Exposubasta Apure 2026 impulsa el crecimiento económico como capital nacional del búfalo",
-      "link": "exposubasta-apure-2026-impulsa-el-crecimiento-economico-como-capital-nacional-del-bufalo/"
-    },
-    {
-      "titulo": "Más de 19 mil estudiantes y docentes refuerzan plan nacional contra la fiebre amarilla",
-      "link": "mas-de-19-mil-estudiantes-y-docentes-refuerzan-plan-nacional-contra-la-fiebre-amarilla/"
-    },
-    {
-      "titulo": "Poder Popular fortalece el control fiscal con jornada formativa en la Comuna Indígena Planicie de Lossada",
-      "link": "poder-popular-fortalece-el-control-fiscal-con-jornada-formativa-en-la-comuna-indigena-planicie-de-lossada/"
-    },
-    {
-      "titulo": "Venezuela y Estados Unidos avanzan en agenda de cooperación para fortalecer el Sistema Eléctrico Nacional",
-      "link": "venezuela-y-estados-unidos-avanzan-en-agenda-de-cooperacion-para-fortalecer-el-sistema-electrico-nacional/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Festival Escuela Artes Vivas impulsa la formación y la identidad cultural en el estado Zulia",
+      "link": "https://www.mincultura.gob.ve/noticias/festival-escuela-artes-vivas-impulsa-la-formacion-y-la-identidad-cultural-en-el-estado-zulia/"
+    },
+    {
       "titulo": "Cinemateca Nacional retoma programación en el CELARG",
       "link": "https://www.mincultura.gob.ve/noticias/cinemateca-nacional-retoma-programacion-en-el-celarg/"
     },
@@ -191,99 +195,91 @@
     {
       "titulo": "Cinemateca Nacional celebrará Día Mundial del Patrimonio con cineforo sobre construcción de la UCV",
       "link": "https://www.mincultura.gob.ve/noticias/cinemateca-nacional-celebrara-dia-mundial-del-patrimonio-con-cineforo-sobre-construccion-de-la-ucv/"
-    },
-    {
-      "titulo": "Celebran el III Encuentro Nacional de Críticos de Arte en el Maccar",
-      "link": "https://www.mincultura.gob.ve/noticias/celebran-el-iii-encuentro-nacional-de-criticos-de-arte-en-el-maccar/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Xiamen acoge una exposición sobre las prácticas de salvaguardia del patrimonio cultural inmaterial en China",
-      "link": "20261204/25876482ca754824943c0d6a158ad935/c.html"
+      "titulo": "Buques de la Armada china llegan a Zhuhai para XVI Airshow China",
+      "link": "20261205/d893af40d3844f7a9358bae113df6250/c.html"
     },
     {
-      "titulo": "El chifa, la fusión gastronómica que convirtió la herencia china en parte de la identidad peruana",
-      "link": "https://spanish.news.cn/20261204/97f741a94e1a4ffeba9f5dd8d8713200/c.html"
+      "titulo": "Exposición Internacional de Diseño Industrial 2026 en Changsha, Hunan",
+      "link": "https://spanish.news.cn/20261205/8c09846244b9432f9418d396639ba68f/c.html"
     },
     {
-      "titulo": "China publica selección de artículos y documentos clave desde XX Congreso Nacional del Partido",
-      "link": "20261203/c71f033497074b7c877b99771ef11195/c.html"
+      "titulo": "Exposición fotográfica muestra en República Dominicana avances de China y su riqueza cultural",
+      "link": "https://spanish.news.cn/20261205/78f46b2d8abc4f2da23efe7e34b108a6/c.html"
     },
     {
-      "titulo": "Comercio de servicios de China gana impulso en primeros 10 meses de 2026",
-      "link": "20261203/df3636a1330c4ad3ab541eb3391f6243/c.html"
+      "titulo": "Sonda china Tianwen-2 realiza primera toma de muestras de asteroide",
+      "link": "20261205/85fea0b478924b9490ddfa82a8a31138/c.html"
     },
     {
-      "titulo": "Aerolínea China Eastern agregará más servicios a América Latina mientras la ruta aérea más larga del mundo cumple su primer aniversario",
-      "link": "20261204/5ce51e05892a4500a66b5d5d7a00b59f/c.html"
+      "titulo": "China completa diseño final del tren de alta velocidad más rápido del mundo",
+      "link": "20261205/3e6ee75a691040cb9578e50d54553e2f/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "\"El moho muere a la luz\": presidente de la Duma rusa insta a dirigirse a los organismos de la UE por la filtración Macron-Burnham",
-      "link": "https://actualidad.rt.com/actualidad/641143-presidente-duma-rusa-macron-burnham-crimen-contra-humanidad"
+      "titulo": "Lavrov: Rusia nunca aceptará la adhesión de Ucrania a la OTAN",
+      "link": "https://actualidad.rt.com/actualidad/641300-lavrov-rusia-nunca-adhesion-ucrania-otan"
     },
     {
-      "titulo": "VIDEO: Piloto que violó el espacio aéreo cubano transmitía en vivo en redes sociales",
-      "link": "https://actualidad.rt.com/actualidad/641198-video-piloto-violar-espacio-cuba-transmitia"
+      "titulo": "\"Le creímos\": Lavrov relata \"breve historia\" sobre las causas de la crisis entre la OTAN y Rusia",
+      "link": "https://actualidad.rt.com/actualidad/641308-lavrov-historia-crisis-otan-rusia"
     },
     {
-      "titulo": "Milei se lanza contra la \"fantasía socialista\" en la Cumbre del Mercosur frente a Lula",
-      "link": "https://actualidad.rt.com/actualidad/641165-milei-fantasia-socialista-cumbre-mercosur-lula"
+      "titulo": "Lavrov: \"¿Cuál es la estrategia de Rusia en el mundo? Es 'déjennos en paz'\"",
+      "link": "https://actualidad.rt.com/actualidad/641305-lavrov-cual-estrategia-rusia-mundo"
     },
     {
-      "titulo": "Lula pierde la paciencia ante dichos de Milei y golpea la mesa en un discurso del Mercosur (VIDEO)",
-      "link": "https://actualidad.rt.com/actualidad/641186-lula-pierde-paciencia-dichos-milei-mercosur"
+      "titulo": "\"No somos ingenuos\": Lavrov describe la posición de Rusia hacia EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/641309-ingenuos-lavrov-describe-posicion-rusia"
     },
     {
-      "titulo": "Derrota de EE.UU. en Bahía de Cochinos recuerda lecciones de la historia ante nueva injerencia",
-      "link": "https://actualidad.rt.com/video/641195-derrota-eeuu-bahia-cochinos-recuerda"
+      "titulo": "\"Ventaja competitiva indiscutible\": Rusia bota rompehielos nuclear de última generación (VIDEO)",
+      "link": "https://actualidad.rt.com/actualidad/641318-ventaja-competitiva-indiscutible-botan-rompehielos"
     }
   ],
   "Telesur": [
     {
+      "titulo": "Hezbolá acusa a Gobierno libanés de ceder a presiones de EE.UU. e Israel",
+      "link": "https://www.telesurtv.net/hezbola-gobierno-presiones-eeuu-israel/"
+    },
+    {
+      "titulo": "«Bajo ninguna circunstancia»: Rusia rechaza el ingreso de Ucrania a la OTAN",
+      "link": "https://www.telesurtv.net/rusia-rechaza-ingreso-ucrania-otan/"
+    },
+    {
+      "titulo": "Once meses prisionero de guerra el presidente Nicolás Maduro",
+      "link": "https://www.telesurtv.net/blogs/once-meses-prisionero-de-guerra-el-presidente-nicolas-maduro/"
+    },
+    {
+      "titulo": "Día Internacional de los Derechos Humanos",
+      "link": "https://www.telesurtv.net/blogs/dia-internacional-de-los-derechos-humanos/"
+    },
+    {
       "titulo": "Presidente Miguel Díaz-Canel denuncia flagrante violación del espacio aéreo de Cuba",
       "link": "https://www.telesurtv.net/diaz-canel-denuncia-violacion-espacio-aereo-cuba/"
-    },
-    {
-      "titulo": "Venezuela inaugura la FITVEN 2026 con 50 países invitados",
-      "link": "https://www.telesurtv.net/venezuela-fitven-2026-con-50-paises-invitados/"
-    },
-    {
-      "titulo": "Venezuela sucumbe ante Mali y se despide del Mundial Sub-17",
-      "link": "https://www.telesurtv.net/venezuela-sucumbe-mali-despide-mundial-sub-17/"
-    },
-    {
-      "titulo": "Venezuela ratifica vigencia del Acuerdo de Ginebra a 3 años de consulta por el Esequibo",
-      "link": "https://www.telesurtv.net/venezuela-ratifica-vigencia-de-acuerdo-de-ginebra/"
-    },
-    {
-      "titulo": "Reducen condena a expresidente surcoreano por infiltrar drones en Corea del Norte",
-      "link": "https://www.telesurtv.net/expresidente-surcoreano-drones-corea-norte/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
+      "titulo": "Vietnam pone en marcha plataformas nacionales de datos, de cadena de bloques y de trazabilidad de bienes",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-pone-en-marcha-plataformas-nacionales-de-datos-de-cadena-de-bloques-y-de-trazabilidad-de-2485626.vov5"
+    },
+    {
+      "titulo": "Efectúan primer ensayo general de la Exposición Internacional de Defensa de Vietnam 2026",
+      "link": "https://vovworld.vn/es-ES/noticias/efectuan-primer-ensayo-general-de-la-exposicion-internacional-de-defensa-de-vietnam-2026-2485545.vov5"
+    },
+    {
+      "titulo": "Otorgan premio principal VinFuture de tres millones de dólares a seis expertos en ciencias oceánicas",
+      "link": "https://vovworld.vn/es-ES/noticias/otorgan-premio-principal-vinfuture-de-tres-millones-de-dolares-a-seis-expertos-en-ciencias-oceanicas-2485480.vov5"
+    },
+    {
       "titulo": "Vietnam, mil y una historias",
       "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
-    },
-    {
-      "titulo": "Vietnam y las Naciones Unidas refuerzan la cooperación en desarrollo social y asuntos étnicos",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-las-naciones-unidas-refuerzan-la-cooperacion-en-desarrollo-social-y-asuntos-etnicos-2485358.vov5"
-    },
-    {
-      "titulo": "Refuerzan la cooperación internacional para preservar y poner en valor el patrimonio",
-      "link": "https://vovworld.vn/es-ES/noticias/refuerzan-la-cooperacion-internacional-para-preservar-y-poner-en-valor-el-patrimonio-2485319.vov5"
-    },
-    {
-      "titulo": "Festival del pangasius de Dong Thap: proyección internacional de los productos pesqueros vietnamitas",
-      "link": "https://vovworld.vn/es-ES/noticias/festival-del-pangasius-de-dong-thap-proyeccion-internacional-de-los-productos-pesqueros-vietnamitas-2485298.vov5"
-    },
-    {
-      "titulo": "Hoi An inaugura el Festival Internacional de Farolillos 2026",
-      "link": "https://vovworld.vn/es-ES/noticias/hoi-an-inaugura-el-festival-internacional-de-farolillos-2026-2485329.vov5"
     }
   ]
 }
