@@ -23,6 +23,10 @@
   ],
   "Mippci Medios Comunitarios": [
     {
+      "titulo": "Jornada Venezuela Alimenta beneficia 7.600 familias en Cojedes",
+      "link": "https://mippci.gob.ve/jornada-venezuela-alimenta-7-600-familias-cojedes/"
+    },
+    {
       "titulo": "Carabobo celebro gala municipal del Festival «Artes Vivas Venezuela»",
       "link": "https://mippci.gob.ve/carabobo-celebro-gala-festival-artes-vivas-venezuela/"
     },
@@ -37,13 +41,17 @@
     {
       "titulo": "Yaracuy activa plan de concienciación vial para motorizados",
       "link": "https://mippci.gob.ve/yaracuy-plan-de-concienciacion-vial-para-motorizados/"
-    },
-    {
-      "titulo": "Articulan proyectos comunales de telecomunicaciones en Yaracuy",
-      "link": "https://mippci.gob.ve/articulan-proyectos-comunales-de-telecomunicaciones-en-yaracuy/"
     }
   ],
   "Correo del Orinoco": [
+    {
+      "titulo": "Yván Gil: Venezuela será vanguardia en la creación digital en la región",
+      "link": "https://www.correodelorinoco.gob.ve/yvan-gil-venezuela-sera-vanguardia-en-la-creacion-digital-en-la-region/"
+    },
+    {
+      "titulo": "Alianza estratégica entre MINTUR y MINEC impulsará el turismo sostenible en Venezuela",
+      "link": "https://www.correodelorinoco.gob.ve/alianza-estrategica-mintur-y-minec-impulsara-el-turismo-sostenible-en-venezuela/"
+    },
     {
       "titulo": "Venezuela reafirma el derecho soberano de los pueblos y exige el cese de sanciones internacionales",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-reafirma-el-derecho-soberano-de-los-pueblos-y-exige-el-cese-de-sanciones-internacionales/"
@@ -55,102 +63,94 @@
     {
       "titulo": "Presidenta Rodríguez en la FITVEN 2026: “Venezuela es uno de los países más hermosos del mundo”",
       "link": "https://www.correodelorinoco.gob.ve/presidenta-delcy-rodriguez-visita-fitven-2026-para-impulsar-el-turismo-y-fortalecer-vinculos-comerciales/"
-    },
-    {
-      "titulo": "La transformación digital de Venezuela: Inaugurada Innova Ciudad Inteligente 2026 en la GAN",
-      "link": "https://www.correodelorinoco.gob.ve/transformacion-digital-de-venezuela-inaugurada-innova-ciudad-inteligente-2026-en-la-gan/"
-    },
-    {
-      "titulo": "Diosdado Cabello sobre el regreso a Venezuela de Edmundo González Urrutia: «Que venga»",
-      "link": "https://www.correodelorinoco.gob.ve/diosdado-cabello-regreso-a-venezuela-de-edmundo-gonzalez-urrutia-que-venga/"
     }
   ],
   "El Mazo Dando": [
     {
-      "titulo": "05/12/2026 08:22 PMPresidenta Rodríguez encabeza clausura de los XXII Juegos Deportivos Nacionales y Paranacionales Juveniles 2026",
-      "link": "https://mazo4f.com/presidenta-rodriguez-encabeza-clausura-de-los-xxii-juegos-deportivos-nacionales-y-paranacionales-juveniles-2026"
+      "titulo": "07/12/2026 05:26 PM\nVenezuela aboga por aplicación efectiva y no selectiva del Derecho Internacional Humanitario",
+      "link": "https://mazo4f.com/venezuela-aboga-por-aplicacion-efectiva-y-no-selectiva-del-derecho-internacional-humanitario"
     },
     {
-      "titulo": "06/12/2026 11:37 AM\nVenezuela y ONU Turismo firman acuerdo para promocionar al país como destino internacional",
-      "link": "https://mazo4f.com/venezuela-y-onu-turismo-firman-acuerdo-para-promocionar-al-pais-como-destino-internacional"
+      "titulo": "07/12/2026 04:53 PM\nPlan Venezuela Renace entrega 80 nuevas viviendas dignificadas a familias de los estados Zulia y Miranda",
+      "link": "https://mazo4f.com/plan-venezuela-renace-entrega-80-nuevas-viviendas-dignificadas-a-familias-de-los-estados-zulia-y-miranda"
     },
     {
-      "titulo": "06/12/2026 08:10 AM\n6 de diciembre de 1998: El Comandante Chávez fue elegido presidente de Venezuela por primera vez",
-      "link": "https://mazo4f.com/6-de-diciembre-de-1998-el-comandante-chavez-fue-elegido-presidente-de-venezuela-por-primera-vez-345952"
+      "titulo": "07/12/2026 04:38 PM\nGobierno Bolivariano entrega 45 viviendas en Barinas a familias afectadas por doblete sísmico en La Guaira",
+      "link": "https://mazo4f.com/gobierno-bolivarianol-entrega-45-viviendas-en-barinas-a-familias-afectadas-por-doblete-sismico-en-la-guaira"
     },
     {
-      "titulo": "04/12/2026 08:20 PM\nPresidenta Rodríguez: Venezuela cuenta con una extraordinaria diversidad de destinos turísticos",
-      "link": "https://mazo4f.com/presidenta-rodriguez-venezuela-cuenta-con-una-extraordinaria-diversidad-de-destinos-turisticos"
+      "titulo": "07/12/2026 02:53 PM\nCabello asegura que \"no vamos a caer en la trampa de la violencia\" y apostamos por la paz nacional",
+      "link": "https://mazo4f.com/cabello-asegura-que-no-vamos-a-caer-en-la-trampa-de-la-violencia-y-apostamos-por-la-paz-nacional"
     },
     {
-      "titulo": "04/12/2026 03:13 PMPresidenta Rodríguez anunció reprogramación de feriados al viernes para impulsar el turismo nacional",
-      "link": "https://mazo4f.com/presidenta-rodriguez-anuncio-reprogramacion-de-feriados-al-viernes-para-impulsar-el-turismo-nacional"
+      "titulo": "07/12/2026 02:52 PM\nDiosdado Cabello: 86% de las vocerías Comunales se han renovado en el país",
+      "link": "https://mazo4f.com/diosdado-cabello-86-de-las-vocerias-comunales-se-han-renovado-en-el-pais"
     }
   ],
   "VTV": [
     {
-      "titulo": "Caracas se titula campeona de los Juegos Deportivos Nacionales y Paranacionales Juveniles 2026",
-      "link": "https://vtv.com.ve/caracas-titula-campeona-juegos-deportivos-nacionales-juveniles/"
+      "titulo": "Presidenta Delcy Rodríguez lidera entrega de más de 520 viviendas en cuatro estados de Venezuela",
+      "link": "https://vtv.com.ve/presidenta-delcyrodriguez-lidera-viviendas-cuatro-estados-venezuela/"
     },
     {
-      "titulo": "Presidenta Rodríguez lidera clausura de los Juegos Deportivos Nacionales y Paranacionales Juveniles 2026",
-      "link": "https://vtv.com.ve/presidenta-delcy-rodriguez-clausura-juegos-deportivos-juveniles/"
+      "titulo": "Venezolana de Televisión se consolida como el canal favorito del deporte nacional (+cifras)",
+      "link": "https://vtv.com.ve/venezolana-television-consolida-liderazgo-canal-favorito-deporte/"
     },
     {
-      "titulo": "Venezuela suscribe convenios estratégicos para optimizar el sector turismo",
-      "link": "https://vtv.com.ve/venezuela-suscribe-convenios-estrategicos-para-optimizar-el-sector-turismo/"
+      "titulo": "Impulsan alianzas de inversión para modernizar el SEN y alcanzar autosuficiencia en 2029",
+      "link": "https://vtv.com.ve/impulsan-alianzas-inversion-modernizar-sistema-electrico-nacional/"
     },
     {
-      "titulo": "Sección Consular de Venezuela abrirá nueva oficina en Bogotá este lunes 7 de diciembre",
-      "link": "https://vtv.com.ve/seccion-consular-venezuela-oficina-bogota/"
+      "titulo": "Diosdado Cabello: hacemos votos por la paz de Venezuela",
+      "link": "https://vtv.com.ve/diosdado-cabello-hacemos-votos-por-la-paz-de-venezuela/"
     },
     {
-      "titulo": "Realizan intervenciones de otorrinolaringología a través del Plan Quirúrgico Nacional en Mérida",
-      "link": "https://vtv.com.ve/realizan-intervenciones-otorrinolaringologia-plan-quirurgico/"
+      "titulo": "VTV fortalece su alcance informativo con un notable crecimiento sostenido en redes sociales (+cifras)",
+      "link": "https://vtv.com.ve/vtv-fortalece-informativo-notable-crecimiento-redes-sociales/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Caracas es campeona de Juegos Deportivos Nacionales Juveniles 2026",
-      "link": "https://rnv.gob.ve/caracas-se-corona-campeona-de-los-juegos-juveniles-2026/"
+      "titulo": "Presidente de la AN acompañó a Jefa de Estado Delcy Rodríguez en jornada de entrega de viviendas",
+      "link": "https://rnv.gob.ve/jorge-rodriguez-y-delcy-rodriguez-entrega-viviendas/"
     },
     {
-      "titulo": "Presidenta Rodríguez lidera clausura de los Juegos Deportivos Nacionales y Paranacionales Juveniles 2026",
-      "link": "https://rnv.gob.ve/presidenta-rodriguez-lidera-clausura-de-los-juegos-deportivos-nacionales-y-paranacionales-juveniles-2026/"
+      "titulo": "Jefa de Estado impulsa agenda cultural y científica con visita a Expo Dinosaurios Pequeños Exploradores",
+      "link": "https://rnv.gob.ve/jefa-de-estado-expo-dinosaurios-pequenos-exploradores/"
     },
     {
-      "titulo": "Más de 7.555 atletas protagonizaron los XXII Juegos Deportivos Nacionales Juveniles",
-      "link": "https://rnv.gob.ve/mas-de-7555-atletas-protagonizaron-los-juegos-juveniles/"
+      "titulo": "Presidenta Rodríguez reafirma soberanía nacional y apuesta por el diálogo con EE. UU.",
+      "link": "https://rnv.gob.ve/presidenta-rodriguez-reafirma-soberania-nacional-y-apue/"
     },
     {
-      "titulo": "Exposubasta 2026 reúne en Apure a más de 30 ganaderías nacionales",
-      "link": "https://rnv.gob.ve/exposubasta-2026-reune-en-apure-a-mas-de-30-ganaderias/"
+      "titulo": "Venezuela aboga por el respeto sin excepciones del Derecho Internacional Humanitario",
+      "link": "https://rnv.gob.ve/venezuela-aboga-respeto-derecho-internacional/"
     },
     {
-      "titulo": "Poder Ejecutivo Nacional evalúa trasladar feriados a los viernes para impulsar el turismo interno",
-      "link": "https://rnv.gob.ve/poder-ejecutivo-nacional-evalua-feriados-viernes/"
+      "titulo": "Debatirán Programa Nacional para la Recuperación y la Prosperidad Venezuela Renace",
+      "link": "https://rnv.gob.ve/psuv-debatira-plan-venezuela-renace-todo-el-pais/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "Delegación de alto nivel de Venezuela participa en el 24.° edición del Foro de Doha 2026",
-      "link": "delegacion-de-alto-nivel-de-venezuela-participa-en-el-24-edicion-del-foro-de-doha-2026/"
+      "titulo": "En Mérida se aprueba Ley del Instituto Merideño de la Cultura",
+      "link": "en-merida-se-aprueba-ley-del-instituto-merideno-de-la-cultura/"
     },
     {
-      "titulo": "Agenda cultural en Zulia reúne arte, historia y tradiciones en diciembre",
-      "link": "agenda-cultural-en-zulia-reune-arte-historia-y-tradiciones-en-diciembre/"
+      "titulo": "Presidenta Delcy Rodríguez impulsa agenda cultural y científica con visita a Expo Dinosaurios Pequeños Exploradores",
+      "link": "presidenta-delcy-rodriguez-impulsa-agenda-cultural-y-cientifica-con-visita-a-expo-dinosaurios-pequenos-exploradores/"
     },
     {
-      "titulo": "Venezuela Renace rehabilita el Hospital Universitario Dr. Manuel Núñez Tovar en Monagas",
-      "link": "venezuela-renace-rehabilita-el-hospital-universitario-dr-manuel-nunez-tovar-en-monagas/"
+      "titulo": "Impulsan alianzas de inversión para modernizar el sistema eléctrico nacional",
+      "link": "impulsan-alianzas-de-inversion-para-modernizar-el-sistema-electrico-nacional/"
     },
     {
-      "titulo": "Plan Venezuela Renace consolida rehabilitación de planteles escolares en La Guaira",
-      "link": "plan-venezuela-renace-consolida-rehabilitacion-de-planteles-escolares-en-la-guaira/"
+      "titulo": "Venezuela apuesta por la diplomacia y el diálogo respetuoso en defensa de la soberanía nacional",
+      "link": "venezuela-apuesta-por-la-diplomacia-y-el-dialogo-respetuoso-en-defensa-de-la-soberania-nacional/"
     },
     {
-      "titulo": "Cancillería de Venezuela extiende el Consulado Móvil en Lima hasta el 8 de diciembre",
-      "link": "cancilleria-de-venezuela-extiende-el-consulado-movil-en-lima-hasta-el-8-de-diciembre/"
+      "titulo": "Presidenta Delcy Rodríguez celebra título de Venezuela en Juegos Sudamericanos Escolares 2026",
+      "link": "presidenta-delcy-rodriguez-celebra-titulo-de-venezuela-en-juegos-sudamericanos-escolares-2026/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "50 nuevos promotores culturales son acreditados en San Juan de los Morros",
+      "link": "https://www.mincultura.gob.ve/noticias/50-nuevos-promotores-culturales-son-acreditados-en-san-juan-de-los-morros/"
+    },
+    {
       "titulo": "Festival Escuela Artes Vivas impulsa la formación y la identidad cultural en el estado Zulia",
       "link": "https://www.mincultura.gob.ve/noticias/festival-escuela-artes-vivas-impulsa-la-formacion-y-la-identidad-cultural-en-el-estado-zulia/"
     },
@@ -191,99 +195,91 @@
     {
       "titulo": "Día Nacional del Escritor: identidad, memoria y celebración de la venezolanidad",
       "link": "https://www.mincultura.gob.ve/noticias/dia-nacional-del-escritor-identidad-memoria-y-celebracion-de-la-venezolanidad/"
-    },
-    {
-      "titulo": "Cinemateca Nacional celebrará Día Mundial del Patrimonio con cineforo sobre construcción de la UCV",
-      "link": "https://www.mincultura.gob.ve/noticias/cinemateca-nacional-celebrara-dia-mundial-del-patrimonio-con-cineforo-sobre-construccion-de-la-ucv/"
     }
   ],
   "Agencia Xinhua": [
     {
+      "titulo": "Exposición Airshow China abre con equipos militares chinos avanzados haciendo su debut público",
+      "link": "https://spanish.news.cn/20261207/bb7793e9041547279405db832c7636d1/c.html"
+    },
+    {
+      "titulo": "Hangzhou, en el este de China, registra un clima inusualmente cálido",
+      "link": "20261207/8ef338c9e655456eba9bd5ea05ca7d41/c.html"
+    },
+    {
+      "titulo": "Gobierno venezolano agradece a China donación de equipos para desarrollo comunal",
+      "link": "https://spanish.news.cn/20261207/7c523fe988a54970af63b1e2eac0513d/c.html"
+    },
+    {
+      "titulo": "China lanza sistema de estándares para cohetes portadores reutilizables",
+      "link": "20261206/606ea9fe1afd4b7f94b555e911db98c9/c.html"
+    },
+    {
       "titulo": "Buques de la Armada china llegan a Zhuhai para XVI Airshow China",
       "link": "20261205/d71050f9d11e4f33b41cc0ed83397809/c.html"
-    },
-    {
-      "titulo": "China completa diseño final del tren de alta velocidad más rápido del mundo",
-      "link": "https://spanish.news.cn/20261205/1100f34e4fa945739ab87fa605b16245/c.html"
-    },
-    {
-      "titulo": "Colombia promueve conservación de orquídeas con exposición nacional",
-      "link": "https://spanish.news.cn/20261206/b72b6f10b259447cbe118b15930bafb1/c.html"
-    },
-    {
-      "titulo": "Sonda china Tianwen-2 realiza primera toma de muestras de asteroide",
-      "link": "20261205/b01525107ac74302adf679e2e86172ed/c.html"
-    },
-    {
-      "titulo": "Destructor Tipo 055 llamado \"Zhuhai\" se abrirá al público en Airshow China",
-      "link": "20261206/2acf838e24f84e2a9f48e2c7a8a30f88/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "\"Nunca sucedió y nunca sucederá\": Putin afirma que los \"incendiarios de la guerra\" no destruirán a Rusia",
-      "link": "https://actualidad.rt.com/actualidad/641412-suceder-putin-incendiarios-guerra-rusia"
+      "titulo": "Rusia construye en serie gigantes nucleares del hielo con los que otros apenas sueñan",
+      "link": "https://actualidad.rt.com/actualidad/641532-rusia-construye-serie-gigantes-nucleares-hielo-otros-suenan"
     },
     {
-      "titulo": "Medvédev sobre los políticos europeos: \"Perecerán inevitablemente ante el juicio de la historia y Rusia permanecerá\"",
-      "link": "https://actualidad.rt.com/actualidad/641415-medvedev-politicos-europeos-pereceran-inevitablemente"
+      "titulo": "Alemania sufre un nuevo golpe y 'cambia de papeles' con China en un sector clave por primera vez en la historia",
+      "link": "https://actualidad.rt.com/actualidad/641614-alemania-sufre-nuevo-golpe-cambia"
     },
     {
-      "titulo": "Feijóo se pronuncia sobre una coalición de gobierno con Vox",
-      "link": "https://actualidad.rt.com/actualidad/641422-feijoo-fija-plazo-cerrar-coalicion-vox"
+      "titulo": "Tropas chinas sorprenden al bajar de un helicóptero y desplegarse en minimotos eléctricas (VIDEOS)",
+      "link": "https://actualidad.rt.com/actualidad/641558-tropas-chinas-sorprenden-bajar-helicoptero-desplegarse-minimotos-electricas"
     },
     {
-      "titulo": "Medvédev presenta tres principios para Rusia hasta 2050: ¿cuáles son?",
-      "link": "https://actualidad.rt.com/actualidad/641421-medvedev-tres-principios-rusia-2050"
+      "titulo": "Hasta 100.000 drones al año: China presenta su nueva generación de armas no tripuladas (VIDEO)",
+      "link": "https://actualidad.rt.com/actualidad/641572-china-presenta-nueva-generacion-drones-combate-producidos-masa"
     },
     {
-      "titulo": "Muere en Rusia una veterana que dejó en 1945 su firma con un lápiz labial en el Reichstag",
-      "link": "https://actualidad.rt.com/actualidad/641393-rusia-veterana-firma-lapiz-reichstag"
+      "titulo": "China respalda a Cuba tras la violación de su espacio aéreo",
+      "link": "https://actualidad.rt.com/actualidad/641528-china-respalda-cuba-violacion-espacio-aereo"
     }
   ],
   "Telesur": [
     {
+      "titulo": "Venezuela: Presidenta (E) Delcy Rodríguez entrega 520 viviendas a damnificados del doblete sísmico",
+      "link": "https://www.telesurtv.net/venezuela-delcy-rodriguez-viviendas/"
+    },
+    {
+      "titulo": "Once meses prisionero de guerra el presidente Nicolás Maduro",
+      "link": "https://www.telesurtv.net/blogs/once-meses-prisionero-de-guerra-el-presidente-nicolas-maduro/"
+    },
+    {
+      "titulo": "Día Internacional de los Derechos Humanos",
+      "link": "https://www.telesurtv.net/blogs/dia-internacional-de-los-derechos-humanos/"
+    },
+    {
+      "titulo": "Durante la clausura de los Juegos Deportivos Nacionales y Paranacionales Juveniles 2026, se refirió a lo sucedido en Guanare. \"Ya basta de politizar la fe\", dijo y reafirmó la apuesta de Venezuela por una política de respeto y la confrontación de ideas.",
+      "link": "https://www.telesurtv.net/delcy-venezuela-no-politizar-religion-respeto/"
+    },
+    {
       "titulo": "Presidente de Líbano llama al diálogo ante protestas en defensa de Hezbolá",
       "link": "https://www.telesurtv.net/libano-dialogo-protestas-defensa-hezbola/"
-    },
-    {
-      "titulo": "Rusia afirma que «nunca se hizo ilusiones con dirigentes europeos»",
-      "link": "https://www.telesurtv.net/rusia-afirma-que-nunca-se-hizo-ilusiones-con-dirigentes-europeos/"
-    },
-    {
-      "titulo": "Venezuela sucumbe ante Mali y se despide del Mundial Sub-17",
-      "link": "https://www.telesurtv.net/venezuela-sucumbe-mali-despide-mundial-sub-17/"
-    },
-    {
-      "titulo": "Hezbolá acusa a Gobierno libanés de ceder a presiones de EE.UU. e Israel",
-      "link": "https://www.telesurtv.net/hezbola-gobierno-presiones-eeuu-israel/"
-    },
-    {
-      "titulo": "«Bajo ninguna circunstancia»: Rusia rechaza el ingreso de Ucrania a la OTAN",
-      "link": "https://www.telesurtv.net/rusia-rechaza-ingreso-ucrania-otan/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
-      "titulo": "El presidente del Parlamento vietnamita participa en la tercera sesión simulada de la Asamblea Nacional Infantil",
-      "link": "https://vovworld.vn/es-ES/noticias/el-presidente-del-parlamento-vietnamita-participa-en-la-tercera-sesion-simulada-de-la-asamblea-2485730.vov5"
+      "titulo": "Vietnam, mil y una historias",
+      "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
     },
     {
-      "titulo": "Presidente del Parlamento de Singapur inicia su visita oficial a Vietnam",
-      "link": "https://vovworld.vn/es-ES/noticias/presidente-del-parlamento-de-singapur-inicia-su-visita-oficial-a-vietnam-2485756.vov5"
+      "titulo": "Vietnam impulsa las industrias culturales y el turismo rumbo a 2030 y sitúa a Phu Quoc como nuevo polo en 2027",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-impulsa-las-industrias-culturales-y-el-turismo-rumbo-a-2030-y-situa-a-phu-quoc-como-nuevo-2486097.vov5"
     },
     {
-      "titulo": "El OIEA: Rusia y Ucrania acuerdan un alto el fuego temporal en torno a la central nuclear de Zaporiyia",
-      "link": "https://vovworld.vn/es-ES/noticias/el-oiea-rusia-y-ucrania-acuerdan-un-alto-el-fuego-temporal-en-torno-a-la-central-nuclear-de-2485728.vov5"
+      "titulo": "Gia Lai clausura el Año Nacional del Turismo 2026 bajo el lema “De las tierras altas al mar azul”",
+      "link": "https://vovworld.vn/es-ES/noticias/gia-lai-clausura-el-ano-nacional-del-turismo-2026-bajo-el-lema-de-las-tierras-altas-al-mar-azul-2485929.vov5"
     },
     {
-      "titulo": "El Festival Internacional de la Luz se celebrará por primera vez sobre el río Huong",
-      "link": "https://vovworld.vn/es-ES/destacados/el-festival-internacional-de-la-luz-se-celebrara-por-primera-vez-sobre-el-rio-huong-2485737.vov5"
-    },
-    {
-      "titulo": "Vietnam pone en marcha plataformas nacionales de datos, de cadena de bloques y de trazabilidad de bienes",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-pone-en-marcha-plataformas-nacionales-de-datos-de-cadena-de-bloques-y-de-trazabilidad-de-2485626.vov5"
+      "titulo": "Israel: Gadi Eisenkot anuncia la formación del nuevo Gobierno",
+      "link": "https://vovworld.vn/es-ES/noticias/israel-gadi-eisenkot-anuncia-la-formacion-del-nuevo-gobierno-2485935.vov5"
     }
   ]
 }
