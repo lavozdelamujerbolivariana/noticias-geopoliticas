@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Comunas Organizadas impulsan formación cacaotera con 211 productoras y productores en cuatro ejes territoriales",
+      "link": "https://www.comunas.gob.ve/2026/12/10/comunas-organizadas-impulsan-formacion-cacaotera-con-211-productoras-y-productores-en-cuatro-ejes-territoriales/"
+    },
+    {
+      "titulo": "Mincomunas fortalece el bienestar social de su talento humano mediante distribución de rubros proteicos",
+      "link": "https://www.comunas.gob.ve/2026/12/10/mincomunas-fortalece-el-bienestar-social-de-su-talento-humano-mediante-distribucion-de-rubros-proteicos/"
+    },
+    {
       "titulo": "Feminismo Comunal impulsa la formación y el protagonismo de la mujer en Barinas",
       "link": "https://www.comunas.gob.ve/2026/12/06/feminismo-comunal-impulsa-la-formacion-y-el-protagonismo-de-la-mujer-en-barinas/"
     },
@@ -11,14 +19,6 @@
     {
       "titulo": "Sistema de Registro de Consejos Comunales",
       "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
-    },
-    {
-      "titulo": "Comunas en Red Digital",
-      "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
-    },
-    {
-      "titulo": "Poder Comunal de San Fernando de Apure consolida propuestas productivas y proyectos para el desarrollo de sus territorios",
-      "link": "https://www.comunas.gob.ve/2026/12/03/poder-comunal-de-san-fernando-de-apure-consolida-propuestas-productivas-y-proyectos-para-el-desarrollo-de-sus-territorios/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,49 +45,61 @@
   ],
   "Correo del Orinoco": [
     {
-      "titulo": "Venezuela y China impulsan la formación tecnológica y el intercambio académico universitario",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-y-china-impulsan-la-formacion-tecnologica-y-el-intercambio-academico-universitario/"
+      "titulo": "Venezuela registra 87 acuerdos petroleros con 46 empresas de 16 países",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-registra-87-acuerdos-petroleros-con-46-empresas-de-16-paises/"
     },
     {
-      "titulo": "Venezuela rechaza exploración petrolera anunciada por Guyana en espacios marítimos en reclamación",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-rechaza-exploracion-petrolera-anunciada-por-guyana-en-espacios-maritimos-en-reclamacion/"
+      "titulo": "MinCultura y AN acordaron agenda conjunta para impulsar proyectos culturales",
+      "link": "https://www.correodelorinoco.gob.ve/mincultura-an-acordaron-agenda-conjunta-para-impulsar-proyectos-culturales/"
     },
     {
-      "titulo": "Venezuela y CAF revisan agenda de cooperación bilateral y multilateral",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-y-caf-revisan-agenda-de-cooperacion-bilateral-y-multilateral/"
+      "titulo": "¡Hoy se enciende la llama de los IV Juegos Deportivos Paranacionales!",
+      "link": "https://www.correodelorinoco.gob.ve/hoy-enciende-la-llama-de-los-iv-juegos-deportivos-paranacionales/"
     },
     {
-      "titulo": "Presidenta Rodríguez pide a la Virgen María guiar a Venezuela por el camino de la paz y la reconciliación",
-      "link": "https://www.correodelorinoco.gob.ve/presidenta-rodriguez-pide-a-la-virgen-maria-guiar-a-venezuela-por-el-camino-de-la-paz-y-la-reconciliacion/"
+      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
     },
     {
-      "titulo": "Mincyt abre inscripciones para Movimiento Nacional de Desarrolladores Digitales hasta el 20 de noviembre",
-      "link": "https://www.correodelorinoco.gob.ve/mincyt-abre-inscripciones-movimiento-nacional-de-desarrolladores-digitales-hasta-el-20-de-noviembre/"
+      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
+      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
     }
   ],
   "El Mazo Dando": [
     {
-      "titulo": "08/12/2026 06:03 PMNicolás Maduro: Hoy recordamos la última proclama del Comandante Presidente Hugo Chávez",
-      "link": "https://mazo4f.com/nicolas-maduro-hoy-recordamos-la-ultima-proclama-del-comandante-presidente-hugo-chavez"
+      "titulo": "10/12/2026 06:04 PMCabello: El mundo entero sabe quién en Venezuela está con la paz y quién con la violencia",
+      "link": "https://mazo4f.com/cabello-el-mundo-entero-sabe-quien-en-venezuela-esta-con-la-paz-y-quien-con-la-violencia"
     },
     {
-      "titulo": "09/12/2026 05:54 PM\nGobierno Bolivariano activó Plan de Atención Inmediata en sector camaronero de Zulia y Falcón",
-      "link": "https://mazo4f.com/gobierno-bolivariano-activo-plan-de-atencion-inmediata-en-sector-camaronero-de-zulia-y-falcon"
+      "titulo": "10/12/2026 09:04 PM\nVenezuela y la Unión Europea abren nueva etapa de relacionamiento diplomático al más alto nivel",
+      "link": "https://mazo4f.com/venezuela-y-la-union-europea-abren-nueva-etapa-de-relacionamiento-diplomatico-al-mas-alto-nivel"
     },
     {
-      "titulo": "09/12/2026 05:37 PM\nINPARQUES planifica cortafuego mecanizado en los linderos del Parque Nacional Henri Pittier de Aragua",
-      "link": "https://mazo4f.com/inparques-planifica-cortafuego-mecanizado-en-los-linderos-del-parque-nacional-henri-pittier-de-aragua"
+      "titulo": "10/12/2026 07:36 PM\nGobierno Bolivariano adjudicó 61 motores a consejos de pescadores en San Fernando",
+      "link": "https://mazo4f.com/gobierno-bolivariano-adjudico-61-motores-a-consejos-de-pescadores-en-san-fernando"
     },
     {
-      "titulo": "09/12/2026 03:25 PM\nVenezuela rechaza exploración petrolera anunciada por Guyana en espacios marítimos en reclamación",
-      "link": "https://mazo4f.com/venezuela-rechaza-exploracion-petrolera-anunciada-por-guyana-en-espacios-maritimos-en-reclamacion"
+      "titulo": "10/12/2026 07:17 PM\nGobierno nacional activó Sistema Nacional de Gestión de Riesgo tras sismo: Estamos desplegados y el llamado es a la calma",
+      "link": "https://mazo4f.com/gobierno-nacional-activo-sistema-nacional-de-gestion-de-riesgo-tras-sismo-estamos-desplegados-y-el-llamado-es-a-la-calma"
     },
     {
-      "titulo": "09/12/2026 03:05 PM\nMinisterios de Ciencia y Tecnología y de Agricultura Productiva firman acuerdo para impulsar la producción agrícola 4.0",
-      "link": "https://mazo4f.com/ministerios-de-ciencia-y-tecnologia-y-de-agricultura-productiva-firman-acuerdo-para-impulsar-la-produccion-agricola-40"
+      "titulo": "10/12/2026 07:13 PM\nGobierno Bolivariano rehabilita  hospital Juan Germán Roscio de El Callao",
+      "link": "https://mazo4f.com/gobierno-bolivariano-rehabilita-hospital-juan-german-roscio-de-el-callao"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Venezuela brilla en Olimpiada Mundial de Robótica WRO 2026 en Puerto Rico",
+      "link": "https://vtv.com.ve/venezuela-brillo-olimpiada-mundial-robotica-puerto-rico/"
+    },
+    {
+      "titulo": "Asamblea Nacional aprueba en primera discusión Presupuesto Nacional 2027",
+      "link": "https://vtv.com.ve/asamblea-nacional-aprueba-ley-presupuesto-ejercicio-economico-financiero-2027/"
+    },
+    {
+      "titulo": "Plan Venezuela Renace avanza en la rehabilitación de iglesias afectadas por sismos del 24 de junio",
+      "link": "https://www.youtube.com/watch?v=T7LZ6wC2dSk"
+    },
     {
       "titulo": "Venezuela rechaza exploración unilateral de Guyana y ExxonMobil en el «Bloque Roraima»",
       "link": "https://vtv.com.ve/venezuela-rechaza-exploracion-unilateral-guyana-exxonmobil/"
@@ -95,62 +107,50 @@
     {
       "titulo": "¿Cómo proyecta Venezuela la construcción de viviendas a largo plazo?",
       "link": "https://vtv.com.ve/como-proyecta-venezuela-construccion-viviendas-largo-plazo/"
-    },
-    {
-      "titulo": "Asamblea Nacional autoriza designación de Andreína Tarazón como embajadora en India",
-      "link": "https://vtv.com.ve/asambleanacional-autoriza-designacion-andreina-tarazon-embajadora-india/"
-    },
-    {
-      "titulo": "Instalan en Yaracuy los primeros Comités Científicos Comunales del país",
-      "link": "https://vtv.com.ve/instalan-yaracuy-primeros-comites-cientificos-comunales-pais/"
-    },
-    {
-      "titulo": "Venezuela inaugura este 10 de diciembre los IV Juegos Deportivos Paranacionales en Aragua",
-      "link": "https://vtv.com.ve/venezuela-inaugura-diciembre-juegos-deportivos-paranacionales/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Designan nuevas autoridades para fortalecer el Sistema Eléctrico Nacional",
-      "link": "https://rnv.gob.ve/designan-nuevas-autoridades-sistema-electrico-nacional/"
+      "titulo": "Vicepresidente sectorial Diosdado Cabello llama a la calma y confirma ausencia de daños tras sismo",
+      "link": "https://rnv.gob.ve/diosdado-cabello-llama-calma-descarta/"
     },
     {
-      "titulo": "Venezuela rechaza exploración unilateral de Guyana y ExxonMobil en el «Bloque Roraima»",
-      "link": "https://rnv.gob.ve/venezuela-rechaza-exploracion-bloque-roraima/"
+      "titulo": "Presidenta Delcy Rodríguez lideró entrega de hospitales y CDI rehabilitados en tres estados de Venezuela",
+      "link": "https://rnv.gob.ve/entregan-hospitales-cdi-rehabilitados-plan-vida-salud/"
     },
     {
-      "titulo": "Andreína Tarazón Bolívar es designada como embajadora de Venezuela ante la India",
-      "link": "https://rnv.gob.ve/andreina-tarazon-embajadora-venezuela-india/"
+      "titulo": "​Venezuela se titula campeona mundial en la Olimpiada de Robótica WRO 2026",
+      "link": "https://rnv.gob.ve/venezuela-gana-mundial-olimpiada-robotica-wro-2026/"
     },
     {
-      "titulo": "Olimpiadas Especiales Venezuela regresa triunfante de los Suramericanos Escolares",
-      "link": "https://rnv.gob.ve/olimpiadas-especiales-venezuela-suma-19-medallas/"
+      "titulo": "Vicepresidente sectorial de Economía: producción petrolera creció 8% respecto a 2025",
+      "link": "https://rnv.gob.ve/produccion-petrolera-crecio-8-por-ciento-2025/"
     },
     {
-      "titulo": "Mesa de Diálogo Nacional reportó encuentro con delegación del Reino Unido sobre el oro retenido en Londres",
-      "link": "https://rnv.gob.ve/mesa-dialogo-nacional-encuentro-reino-unido-oro-londres/"
+      "titulo": "En 2027 Venezuela nuevamente encabezaría el crecimiento en América Latina",
+      "link": "https://rnv.gob.ve/venezuela-encabezaria-crecimiento-america-latina-2027/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Asamblea Nacional aprueba en primera discusión el Proyecto de Ley de Presupuesto 2027",
+      "link": "asamblea-nacional-aprueba-en-primera-discusion-el-proyecto-de-ley-de-presupuesto-2027/"
+    },
+    {
+      "titulo": "Presupuesto 2027 destina 80 % a inversión social y servicios públicos",
+      "link": "presupuesto-2027-destina-80-a-inversion-social-y-servicios-publicos/"
+    },
+    {
+      "titulo": "Venezuela proyecta crecimiento de 6,5 % y desaceleración inflacionaria hacia 2027",
+      "link": "venezuela-proyecta-crecimiento-de-65-y-desaceleracion-inflacionaria-hacia-2027/"
+    },
+    {
+      "titulo": "Vicepresidente sectorial Calixto Ortega detalla avances económicos y petroleros ante la AN",
+      "link": "vicepresidente-sectorial-calixto-ortega-detalla-avances-economicos-y-petroleros-ante-la-an/"
+    },
+    {
       "titulo": "Venezuela se titula campeona en Panamericano de pesca submarina",
       "link": "venezuela-campeona-panamericano-pesca-submarina-cmas-2026-brasil/"
-    },
-    {
-      "titulo": "Olimpiadas Especiales Venezuela conquista 19 medallas en Guayaquil 2026",
-      "link": "olimpiadas-especiales-venezuela-19-medallas-juegos-suramericanos-escolares-guayaquil-2026/"
-    },
-    {
-      "titulo": "Venezuela competirá en el Mundial de Deportes Electrónicos en Indonesia",
-      "link": "venezuela-campeonato-mundial-deportes-electronicos-indonesia-dota-2-efootball/"
-    },
-    {
-      "titulo": "Asamblea Nacional aprueba en primera discusión reforma parcial de la Ley del IVA",
-      "link": "asamblea-nacional-aprueba-en-primera-discusion-reforma-parcial-de-la-ley-del-iva/"
-    },
-    {
-      "titulo": "Venezuela incauta cocaína cerca de Isla La Tortuga en cooperación con EE. UU. y Francia",
-      "link": "venezuela-incauta-cocaina-cerca-de-isla-la-tortuga-en-cooperacion-con-ee-uu-y-francia/"
     }
   ],
   "La Radio del Sur": [
@@ -177,105 +177,105 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Plan Nacional de Lectura Bicentenario avanza a su segunda fase",
+      "link": "https://www.mincultura.gob.ve/noticias/plan-nacional-de-lectura-bicentenario-avanza-a-su-segunda-fase/"
+    },
+    {
+      "titulo": "Gran toma cultural llenó de música y tradición navideña la plaza Bolívar de Caracas",
+      "link": "https://www.mincultura.gob.ve/noticias/gran-toma-cultural-lleno-de-musica-y-tradicion-navidena-la-plaza-bolivar-de-caracas/"
+    },
+    {
+      "titulo": "Ministerio de Cultura y movimiento afrovenezolano afianzan nexos para impulsar agenda común",
+      "link": "https://www.mincultura.gob.ve/noticias/ministerio-de-cultura-y-movimiento-afrovenezolano-afianzan-nexos-para-impulsar-agenda-comun/"
+    },
+    {
       "titulo": "MinCultura y la AN establecen plan conjunto para fortalecer la identidad nacional",
       "link": "https://www.mincultura.gob.ve/noticias/mincultura-y-la-an-establecen-plan-conjunto-para-fortalecer-la-identidad-nacional/"
     },
     {
       "titulo": "Gobierno Nacional realizará el Congreso Nacional de Servicios Públicos Venezuela Renace",
       "link": "https://www.mincultura.gob.ve/noticias/gobierno-nacional-realizara-el-congreso-nacional-de-servicios-publicos-venezuela-renace/"
-    },
-    {
-      "titulo": "Gala nacional del Festival Escuela Artes Vivas celebró la identidad cultural venezolana",
-      "link": "https://www.mincultura.gob.ve/noticias/gala-nacional-del-festival-escuela-artes-vivas-celebro-la-identidad-cultural-venezolana/"
-    },
-    {
-      "titulo": "50 nuevos promotores culturales son acreditados en San Juan de los Morros",
-      "link": "https://www.mincultura.gob.ve/noticias/50-nuevos-promotores-culturales-son-acreditados-en-san-juan-de-los-morros/"
-    },
-    {
-      "titulo": "Festival Escuela Artes Vivas impulsa la formación y la identidad cultural en el estado Zulia",
-      "link": "https://www.mincultura.gob.ve/noticias/festival-escuela-artes-vivas-impulsa-la-formacion-y-la-identidad-cultural-en-el-estado-zulia/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Enfoque de Xi: Xi destaca confianza y creatividad culturales en encuentro de artistas y escritores",
-      "link": "https://spanish.news.cn/20261209/b50d64b2b4db4c1b9953f97bac90ef57/c.html"
+      "titulo": "China celebra Conferencia Central de Trabajo Económico para trazar las prioridades de 2027",
+      "link": "https://spanish.news.cn/20261210/6d0d9a0fd95b4ce4b4bea1aeb1bcdf61/c.html"
     },
     {
-      "titulo": "Avión caza furtivo J-35A realiza su primer despliegue estático en Airshow China",
-      "link": "https://spanish.news.cn/20261209/e7d44a5e04314dd2aeb678e0ed6ac9a2/c.html"
+      "titulo": "Tuneladora china con mayor diámetro del mundo para vías de tren de alta velocidad finaliza excavación del túnel del río Yangtse",
+      "link": "20261210/1cfdad3ea6ab429987e4ec36aaeefde9/c.html"
     },
     {
-      "titulo": "Diálogo Transpacífico | Intercambios de piezas patrimoniales con China fortalecen diálogo entre civilizaciones, destaca experto mexicano",
-      "link": "https://spanish.news.cn/20261210/30b7936f3ee146fa99d54fcbae6960bf/c.html"
+      "titulo": "Espectáculos aéreos y equipo exhibido en Airshow China atraen a gran número de visitantes",
+      "link": "20261210/71a1890b6ed348e4a79a9f708f3ee319/c.html"
     },
     {
-      "titulo": "Xi felicita a Neves por su reelección como presidente de Cabo Verde",
-      "link": "20261209/e9db75c3a07a46d5895dcd057756a462/c.html"
+      "titulo": "Feria de los Mejores Pueblos Turísticos de Argentina reúne a localidades rurales en Buenos Aires",
+      "link": "https://spanish.news.cn/20261211/df1f7a0b950a4c28ba44ab264cb40db8/c.html"
     },
     {
-      "titulo": "IPC de China aumenta 0,6% en noviembre",
-      "link": "https://spanish.news.cn/20261209/1c5de679ffea41c49c2cbd92c788b0f6/c.html"
+      "titulo": "ONU Turismo llama a impulsar turismo rural en Conferencia sobre Turismo para el desarrollo Rural",
+      "link": "https://spanish.news.cn/20261211/50c4fca7175641ee9a4caf6dfde48eb6/c.html"
     }
   ],
   "RT en Español": [
     {
+      "titulo": "China lanza una tajante advertencia de represalias a EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/642119-china-lanza-tajante-advertencia-represalias-eeuu"
+    },
+    {
+      "titulo": "Las cifras nucleares de Rusia y la OTAN que Putin pide tener en cuenta antes de amenazar a Moscú",
+      "link": "https://actualidad.rt.com/actualidad/642043-cifras-nucleares-rusia-otan-putin-tener-cuenta"
+    },
+    {
+      "titulo": "El consejo de Putin a quienes sueñan con amenazar a Rusia con armas nucleares",
+      "link": "https://actualidad.rt.com/actualidad/642036-consejo-putin-suenan-amenazar-rusia"
+    },
+    {
+      "titulo": "Argentinos destacan la importancia de luchar contra los intentos del Gobierno de borrar la memoria histórica",
+      "link": "https://actualidad.rt.com/video/642186-argentinos-destacar-importancia-luchar-intentos-borrar-memoria-historica"
+    },
+    {
       "titulo": "Senado de EE.UU. frena un proyecto de ley para evitar el cierre del Gobierno",
       "link": "https://actualidad-rt.com/actualidad/641984-senado-eeuu-frena-proyecto-ley-evitar-cierre-gobierno"
-    },
-    {
-      "titulo": "El día que podría marcar un antes y un después en la historia de Israel",
-      "link": "https://actualidad.rt.com/actualidad/641915-dia-podria-marcar-despues-historia-israel"
-    },
-    {
-      "titulo": "Senado de EE.UU. frena un proyecto de ley para evitar el cierre del Gobierno",
-      "link": "https://actualidad.rt.com/actualidad/641984-senado-eeuu-frena-proyecto-ley-evitar-cierre-gobierno"
-    },
-    {
-      "titulo": "Los \"instructores\" occidentales en Ucrania están a un paso de convertirse en blancos para Rusia",
-      "link": "https://actualidad.rt.com/actualidad/641942-instructores-occidentales-ucrania-blancos-rusia"
-    },
-    {
-      "titulo": "EE.UU. da un paso para evitar el cierre del Gobierno que tendría repercusiones para Europa y Ucrania",
-      "link": "https://actualidad.rt.com/actualidad/641950-eeuu-da-paso-evitar-cierre-gobierno"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Venezuela incauta más de 3.800 kilogramos de presunta cocaína en el mar Caribe",
-      "link": "https://www.telesurtv.net/venezuela-incauta-3800-kg-cocaina-mar-caribe/"
+      "titulo": "Sismo de magnitud 4.3 removió norte de Venezuela y fue sentido en Caracas",
+      "link": "https://www.telesurtv.net/venezuela-sismo-4-3-naiguata-sentido-caracas/"
     },
     {
-      "titulo": "Venezuela rechaza operaciones de Guyana y ExxonMobil en espacios marítimos en reclamación",
-      "link": "https://www.telesurtv.net/venezuela-rechaza-operaciones-guyana-exxon/"
+      "titulo": "Presidente de Cuba denuncia bloqueo de EE.UU. como «la mayor violación de derechos humanos»",
+      "link": "https://www.telesurtv.net/presidente-cuba-bloqueo-eeuu-violacion-ddhh/"
     },
     {
-      "titulo": "Sheinbaum rechaza operaciones de EE.UU. en México por soberanía nacional",
-      "link": "https://www.telesurtv.net/sheinbaum-operaciones-eeuu-soberania-mexico/"
+      "titulo": "Parlamento de Israel aprueba Gobierno de Eisenkot y pone fin a mandato de Netanyahu",
+      "link": "https://www.telesurtv.net/israel-parlamento-aprueba-gobierno-eisenkot/"
     },
     {
-      "titulo": "Nutrición cultural: la soberanía simbólica y la expresión creadora de las infancias en Nuestra América",
-      "link": "https://www.telesurtv.net/opinion/nutricion-cultural-la-soberania-simbolica-y-la-expresion-creadora-de-las-infancias-en-nuestra-america/"
+      "titulo": "Presidenta (E) de Venezuela reporta despliegue de organismos de seguridad tras sismo de 4,3",
+      "link": "https://www.telesurtv.net/presidenta-e-venezuela-despliegue-sismo-4-3/"
     },
     {
-      "titulo": "Venezuela conmemora Día de la Lealtad y el Amor al comandante Chávez",
-      "link": "https://www.telesurtv.net/venezuela-lealtad-y-amor-al-comandante-chavez/"
+      "titulo": "Venezuela: Calixto Ortega presentó el balance de crecimiento económico 2026",
+      "link": "https://www.telesurtv.net/venezuela-calixto-ortega-balance-economico/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
-      "titulo": "Vietnam, mil y una historias",
-      "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
+      "titulo": "El presidente de Tayikistán concluye su visita oficial a Vietnam",
+      "link": "https://vovworld.vn/es-ES/noticias/el-presidente-de-tayikistan-concluye-su-visita-oficial-a-vietnam-2486900.vov5"
     },
     {
-      "titulo": "Vietnam y Kazajistán refuerzan la cooperación institucional en materia de conocimiento y tecnología",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-kazajistan-refuerzan-la-cooperacion-institucional-en-materia-de-conocimiento-y-tecnologia-2486654.vov5"
+      "titulo": "Presidente del Parlamento vietnamita se reúne con el titular de la Auditoría Suprema de Kazajistán",
+      "link": "https://vovworld.vn/es-ES/noticias/presidente-del-parlamento-vietnamita-se-reune-con-el-titular-de-la-auditoria-suprema-de-kazajistan-2486813.vov5"
     },
     {
-      "titulo": "El Pentágono prepara un plan para retirar tropas de Europa ante un posible cierre del Gobierno estadounidense",
-      "link": "https://vovworld.vn/es-ES/noticias/el-pentagono-prepara-un-plan-para-retirar-tropas-de-europa-ante-un-posible-cierre-del-gobierno-2486516.vov5"
+      "titulo": "El presidente de la Asamblea Nacional de Vietnam se reúne con representantes empresariales de Vietnam y Kazajistán",
+      "link": "https://vovworld.vn/es-ES/noticias/el-presidente-de-la-asamblea-nacional-de-vietnam-se-reune-con-representantes-empresariales-de-2486852.vov5"
     }
   ]
 }
