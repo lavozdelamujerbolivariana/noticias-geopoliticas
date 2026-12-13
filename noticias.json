@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Escuela Decolonial Comuna o Nada",
+      "link": "https://www.comunas.gob.ve/decolonial/"
+    },
+    {
+      "titulo": "Sistema de Registro de Consejos Comunales",
+      "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
+    },
+    {
       "titulo": "Comunas en Red Digital",
       "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
     },
@@ -11,14 +19,6 @@
     {
       "titulo": "Comunas Organizadas impulsan formación cacaotera con 211 productoras y productores en cuatro ejes territoriales",
       "link": "https://www.comunas.gob.ve/2026/12/10/comunas-organizadas-impulsan-formacion-cacaotera-con-211-productoras-y-productores-en-cuatro-ejes-territoriales/"
-    },
-    {
-      "titulo": "Mincomunas fortalece el bienestar social de su talento humano mediante distribución de rubros proteicos",
-      "link": "https://www.comunas.gob.ve/2026/12/10/mincomunas-fortalece-el-bienestar-social-de-su-talento-humano-mediante-distribucion-de-rubros-proteicos/"
-    },
-    {
-      "titulo": "Feminismo Comunal impulsa la formación y el protagonismo de la mujer en Barinas",
-      "link": "https://www.comunas.gob.ve/2026/12/06/feminismo-comunal-impulsa-la-formacion-y-el-protagonismo-de-la-mujer-en-barinas/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,6 +45,10 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "La Fundación Casa del Artista acreditó los Saberes Empíricos de 16 artistas nacionales",
+      "link": "https://www.correodelorinoco.gob.ve/fundacion-casa-del-artista-acredito-los-saberes-empiricos-de-16-artistas-nacionales/"
+    },
+    {
       "titulo": "Venezuela y la Unión Europea consolidan canales diplomáticos",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-y-la-union-europea-consolidan-canales-diplomaticos/"
     },
@@ -59,35 +63,43 @@
     {
       "titulo": "Venezuela registra 87 acuerdos petroleros con 46 empresas de 16 países",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-registra-87-acuerdos-petroleros-con-46-empresas-de-16-paises/"
-    },
-    {
-      "titulo": "MinCultura y AN acordaron agenda conjunta para impulsar proyectos culturales",
-      "link": "https://www.correodelorinoco.gob.ve/mincultura-an-acordaron-agenda-conjunta-para-impulsar-proyectos-culturales/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "12/12/2026 07:30 PM\nVenezuela expresó sus condolencias a Serbia tras explosiones en planta de Barič",
+      "link": "https://mazo4f.com/venezuela-expreso-sus-condolencias-a-serbia-tras-explosiones-en-planta-de-baric"
+    },
+    {
+      "titulo": "12/12/2026 05:49 PM\nPlan Venezuela Renace despliega inspecciones técnicas tras sismo de magnitud 4,3",
+      "link": "https://mazo4f.com/plan-venezuela-renace-despliega-inspecciones-tecnicas-tras-sismo-de-magnitud-4-3"
+    },
+    {
+      "titulo": "12/12/2026 04:59 PM\nGobierno Bolivariano impulsa estabilización de los servicios públicos en todo el territorio nacional",
+      "link": "https://mazo4f.com/gobierno-bolivariano-impulsa-estabilizacion-de-los-servicios-publicos-en-todo-el-territorio-nacional"
+    },
+    {
+      "titulo": "12/12/2026 03:19 PM\nMinistro Francisco Garcés: Las conexiones aéreas de Venezuela han aumentado a pesar del doblete sísmico",
+      "link": "https://mazo4f.com/ministro-francisco-garces-las-conexiones-aereas-de-venezuela-han-aumentado-a-pesar-del-doblete-sismico"
+    },
+    {
       "titulo": "11/12/2026 02:00 PMPresidenta Rodríguez: 1 millón 354 mil niños y niñas conforman el Sistema de Orquestas de Venezuela",
       "link": "https://mazo4f.com/presidenta-rodriguez-1-millon-354-mil-ninos-y-ninas-conforman-el-sistema-de-orquestas-de-venezuela"
-    },
-    {
-      "titulo": "11/12/2026 09:02 PM\nPoblación de Chuao es reconocido internacionalmente como uno de los Best Tourism Villages 2026",
-      "link": "https://mazo4f.com/poblacion-de-chuao-es-reconocido-internacionalmente-como-uno-de-los-best-tourism-villages-2026"
-    },
-    {
-      "titulo": "11/12/2026 08:19 PM\nVicepresidente sectorial Ramírez: A la fecha se han incorporado 2.000 MW al Sistema Eléctrico Nacional",
-      "link": "https://mazo4f.com/vicepresidente-sectorial-ramirez-a-la-fecha-se-han-incorporado-2000-mw-al-sistema-electrico-nacional"
-    },
-    {
-      "titulo": "11/12/2026 07:52 PM\nInstalado en Caracas el Congreso Nacional de Servicios Públicos Venezuela Renace",
-      "link": "https://mazo4f.com/instalado-en-caracas-el-congreso-nacional-de-servicios-publicos-venezuela-renace"
-    },
-    {
-      "titulo": "11/12/2026 06:38 PM\nGobernación de Anzoátegui entrega reconocimientos por años de servicio y formaliza jubilaciones",
-      "link": "https://mazo4f.com/gobernacion-de-anzoategui-entrega-reconocimientos-por-anos-de-servicio-y-formaliza-jubilaciones"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Gobierno nacional impulsa estabilización de los servicios públicos en todo el territorio nacional",
+      "link": "https://vtv.com.ve/gobierno-impulsa-estabilizacion-servicios-publicos-territorio-nacional/"
+    },
+    {
+      "titulo": "Despliegue nacional garantiza atención médica especializada a abuelos y abuelas de la patria",
+      "link": "https://vtv.com.ve/abuelos-abuelas-reciben-atencion-medica-gratuita/"
+    },
+    {
+      "titulo": "Plan Venezuela Alimenta Hambre Cero lleva mega jornada a la parroquia Carlos Soublette en La Guaira",
+      "link": "https://vtv.com.ve/plan-venezuela-alimenta-mega-jornada-parroquia-soublette-laguaira/"
+    },
     {
       "titulo": "Venezuela recupera acceso al financiamiento multilateral tras operación con el BID",
       "link": "https://vtv.com.ve/venezuela-recupera-acceso-financiamiento-multilateral-bid/"
@@ -95,21 +107,21 @@
     {
       "titulo": "Ejecutivo nacional aprueba recursos para dotar a más de 350 bandas de marcha del país",
       "link": "https://vtv.com.ve/ejecutivo-nacional-aprueba-recursos-para-dotar-a-mas-de-350-bandas-de-marcha-del-pais/"
-    },
-    {
-      "titulo": "Chuao es reconocido por ONU Turismo como uno de los mejores pueblos turísticos 2026",
-      "link": "https://vtv.com.ve/chuao-reconocido-como-best-tourism-villages/"
-    },
-    {
-      "titulo": "Conoce los poetas detrás de los aguinaldos más famosos de Venezuela",
-      "link": "https://vtv.com.ve/conoce-los-poetas-detras-de-los-aguinaldos-mas-famosos-de-venezuela/"
-    },
-    {
-      "titulo": "Venezuela y la Unión Europea consolidan canales diplomáticos",
-      "link": "https://vtv.com.ve/venezuela-union-europea-consolidan-canales-diplomaticos/"
     }
   ],
   "RNV": [
+    {
+      "titulo": "Presidente de la AN Jorge Rodríguez destaca la «hermandad caribeña» durante recepción a leyendas del béisbol dominicano",
+      "link": "https://rnv.gob.ve/jorge-rodriguez-hermandad-caribena-leyendas-beisbol/"
+    },
+    {
+      "titulo": "Venezuela reanudó relaciones diplomáticas con 7 países y la Unión Europea en 2026",
+      "link": "https://rnv.gob.ve/venezuela-reanuda-relaciones-diplomaticas-con-7-paises/"
+    },
+    {
+      "titulo": "Venezuela Renace estima cumplir meta de 25.000 viviendas reparadas este año",
+      "link": "https://rnv.gob.ve/venezuela-renace-cumplir-meta-25000-vivienda-reparadas/"
+    },
     {
       "titulo": "Colombia y Venezuela avanzan hacia la integración energética con alianza entre Ecopetrol y PDVSA",
       "link": "https://rnv.gob.ve/ecopetrol-pdvsa-acuerdo-gas-venezolano-colombia/"
@@ -117,40 +129,28 @@
     {
       "titulo": "Venezuela acuerda operación por 2.870 millones de dólares con el BID para financiar servicios e infraestructura",
       "link": "https://rnv.gob.ve/venezuela-financiamiento-bid-2870-millones-dolares/"
-    },
-    {
-      "titulo": "Ministro Ricardo Menéndez plantea actualizar planes sectoriales para Venezuela Renace",
-      "link": "https://rnv.gob.ve/menendez-actualizar-planes-venezuela-renace/"
-    },
-    {
-      "titulo": "Ministra de Hábitat y Vivienda participa en el Congreso Nacional de Servicios Públicos Venezuela Renace 2026",
-      "link": "https://rnv.gob.ve/paola-posani-congreso-nacional-servicios-publicos/"
-    },
-    {
-      "titulo": "En solidaridad con las víctimas de los sismos: Gobierno del Distrito Capital posterga el festival «Retumba Caracas»",
-      "link": "https://rnv.gob.ve/gdc-suspende-festival-retumba-caracas-sismos/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Producto Interno Bruto de Venezuela creció 7,42 % durante el tercer trimestre de 2026",
+      "link": "pib-venezuela-crecio-7-42-por-ciento-tercer-trimestre-2026/"
+    },
+    {
+      "titulo": "Venezuela fortalece su promoción turística en la China International Travel Mart",
+      "link": "venezuela-promocion-turistica-china-international-travel-mart/"
+    },
+    {
+      "titulo": "Reportan fallas globales en la red social X con error 403 que afectan a usuarios en Venezuela",
+      "link": "reportan-fallas-globales-x-error-403-usuarios-venezuela/"
+    },
+    {
+      "titulo": "Embajador de Vietnam estima alcanzar acuerdo de excepción arancelaria con Venezuela en 2027",
+      "link": "embajador-de-vietnam-estima-alcanzar-acuerdo-de-excepcion-arancelaria-con-venezuela-en-2027/"
+    },
+    {
       "titulo": "Inauguran en Maturín primer Salón Nacional de Artes 7 de Diciembre infantil y juvenil",
       "link": "inauguran-maturin-salon-nacional-de-artes-7-de-diciembre-infantil-juvenil/"
-    },
-    {
-      "titulo": "Venezuela se pone al día con el BID y recupera financiamiento multilateral",
-      "link": "venezuela-pone-al-dia-banco-interamericano-desarrollo-bid-2870-millones/"
-    },
-    {
-      "titulo": "Venezuela exhorta ante la OIM a articular esfuerzos internacionales por una migración digna",
-      "link": "venezuela-exhorta-ante-la-oim-a-articular-esfuerzos-internacionales-por-una-migracion-digna/"
-    },
-    {
-      "titulo": "Chuao destaca ante el mundo como mejor pueblo turístico de 2026",
-      "link": "chuao-destaca-ante-el-mundo-como-mejor-pueblo-turistico-de-2026/"
-    },
-    {
-      "titulo": "Inicia en Caracas el Congreso Nacional de Servicios Públicos «Venezuela Renace»",
-      "link": "inicia-en-caracas-el-congreso-nacional-de-servicios-publicos-venezuela-renace/"
     }
   ],
   "La Radio del Sur": [
@@ -177,113 +177,113 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Ministerio para la Cultura y Miyamoto evalúan rehabilitación de edificaciones culturales",
+      "link": "https://www.mincultura.gob.ve/noticias/ministerio-para-la-cultura-y-miyamoto-evaluan-rehabilitacion-de-edificaciones-culturales/"
+    },
+    {
+      "titulo": "María Calcaño: la voz íntima de una mujer que abrió paso a la modernidad poética en Venezuela",
+      "link": "https://www.mincultura.gob.ve/noticias/maria-calcano-la-voz-intima-de-una-mujer-que-abrio-paso-a-la-modernidad-poetica-en-venezuela/"
+    },
+    {
+      "titulo": "Venezuela está al día con el BID y recupera acceso al financiamiento multilateral",
+      "link": "https://www.mincultura.gob.ve/noticias/venezuela-esta-al-dia-con-el-bid-y-recupera-acceso-al-financiamiento-multilateral/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez celebra el reconocimiento de Chuao entre los Mejores Pueblos Turísticos de 2026",
       "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-celebra-el-reconocimiento-de-chuao-entre-los-mejores-pueblos-turisticos-de-2026/"
     },
     {
       "titulo": "Presidenta Delcy Rodríguez lidera entrega de hospitales y CDI rehabilitados en tres estados de Venezuela",
       "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidera-entrega-de-hospitales-y-cdi-rehabilitados-en-tres-estados-de-venezuela/"
-    },
-    {
-      "titulo": "Plan Nacional de Lectura Bicentenario avanza a su segunda fase",
-      "link": "https://www.mincultura.gob.ve/noticias/plan-nacional-de-lectura-bicentenario-avanza-a-su-segunda-fase/"
-    },
-    {
-      "titulo": "Gran toma cultural llenó de música y tradición navideña la plaza Bolívar de Caracas",
-      "link": "https://www.mincultura.gob.ve/noticias/gran-toma-cultural-lleno-de-musica-y-tradicion-navidena-la-plaza-bolivar-de-caracas/"
-    },
-    {
-      "titulo": "Ministerio de Cultura y movimiento afrovenezolano afianzan nexos para impulsar agenda común",
-      "link": "https://www.mincultura.gob.ve/noticias/ministerio-de-cultura-y-movimiento-afrovenezolano-afianzan-nexos-para-impulsar-agenda-comun/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Airshow China abre sus puertas al público en Zhuhai",
-      "link": "20261212/0c95b398ea494540a812cc15322c9ca8/c.html"
+      "titulo": "Segunda jornada abierta al público en Airshow China en Zhuhai",
+      "link": "20261213/06798200df174b4ab3cf017e19d646bf/c.html"
     },
     {
-      "titulo": "Colombianos destacan experiencias de desarrollo de China y la cooperación en materia de capacitación",
-      "link": "https://spanish.news.cn/20261212/f8ac8a8314634c429e8332c0ac9d0999/c.html"
+      "titulo": "Nicaragua inaugura ampliación de pista del aeropuerto de Managua con cooperación financiera y técnica de China",
+      "link": "https://spanish.news.cn/20261213/677c30b57f664ffa83d2c26784ffd8f1/c.html"
     },
     {
-      "titulo": "Cuatro pueblos chinos figuran entre los \"Mejores Pueblos Turísticos\" de ONU Turismo para 2026",
-      "link": "https://spanish.news.cn/20261212/d305d88c060d4caa9457c1d9b7cb40db/c.html"
+      "titulo": "Unlock China's Economy | ¿Cómo impulsan las propuestas de China la cooperación económica mundial?",
+      "link": "https://spanish.news.cn/20261212/dc35e74e727343edad7328808c7f7795/c.html"
     },
     {
-      "titulo": "Cuatro pueblos chinos figuran entre los \"Mejores Pueblos Turísticos\" de ONU Turismo para 2026",
-      "link": "20261211/f55f684f39664410bf505d4134b1c789/c.html"
+      "titulo": "China traza desarrollo de educación familiar para próximos cinco años",
+      "link": "20261212/d2c59298270747d3b76422ffce5d1293/c.html"
     },
     {
-      "titulo": "China condena despliegue de misiles de largo alcance de Japón",
-      "link": "20261211/a57073e927a7438f886aabc968f9acb0/c.html"
+      "titulo": "China insta a fabricantes de automóviles estadounidenses a proteger estabilidad de cadenas de suministro mundiales",
+      "link": "20261212/ae17e72d40d642e1814b7b095cf76b4d/c.html"
     }
   ],
   "RT en Español": [
     {
+      "titulo": "El nuevo gobierno de Israel tiene un ministro latinoamericano: ¿quién es?",
+      "link": "https://actualidad.rt.com/actualidad/642454-nuevo-gobierno-israel-tener-ministro-latinoamericano"
+    },
+    {
+      "titulo": "Rusia ofrece ayuda a Serbia tras la masiva detonación en una fábrica de explosivos",
+      "link": "https://actualidad.rt.com/actualidad/642413-rusia-ofrece-ayuda-serbia-masiva-explosion"
+    },
+    {
+      "titulo": "Colapsa el Gobierno de Bélgica tras el fracaso presupuestario",
+      "link": "https://actualidad.rt.com/actualidad/642412-gobierno-belga-dimite-fracaso-presupuestario"
+    },
+    {
+      "titulo": "Un estado de EE.UU. aprueba prohibir las redes sociales a menores de 14 años y vetar los celulares en escuelas",
+      "link": "https://actualidad.rt.com/actualidad/642461-eeuu-aprueba-prohibir-redes-sociales"
+    },
+    {
       "titulo": "El Senado de EE.UU. aprueba un proyecto de ley provisional para evitar el cierre del Gobierno",
       "link": "https://actualidad.rt.com/actualidad/642309-senado-eeuu-aprueba-legislacion-evitar-cierre"
-    },
-    {
-      "titulo": "Alegría sobre la nieve: leopardos disfrutan jugueteando tras una nevada en Rusia (VIDEO)",
-      "link": "https://actualidad.rt.com/viral/642301-alegria-nieve-leopardos-disfrutan-jugueteando"
-    },
-    {
-      "titulo": "Pacto Histórico denuncia hostigamiento a la oposición por parte del Gobierno de Colombia",
-      "link": "https://actualidad.rt.com/video/642350-pacto-historico-denuncia-hostigamiento-oposicion"
-    },
-    {
-      "titulo": "La OEA celebra una reunión interministerial sobre delincuencia organizada transnacional",
-      "link": "https://actualidad.rt.com/video/642349-oea-celebrar-reunion-interministerial-delincuencia"
-    },
-    {
-      "titulo": "Rusia: advertencia a conciencia",
-      "link": "https://actualidad.rt.com/programas/zoom/642224-rusia-advertencia-conciencia"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Venezuela salda atrasos con BID y recupera acceso a financiamiento multilateral",
-      "link": "https://www.telesurtv.net/venezuela-salda-atrasos-bid-financiamiento/"
+      "titulo": "Miles de israelíes se manifiestan a favor y contra Gobierno de Eisenkot en Tel Aviv",
+      "link": "https://www.telesurtv.net/israel-miles-marchan-por-y-contra-eisenkot/"
     },
     {
-      "titulo": "China coloca el consumo, el empleo y los ingresos en el centro de las prioridades económicas para 2027",
-      "link": "https://www.telesurtv.net/china-consumo-empleo-ingresos/"
+      "titulo": "Serbia declara tres días de luto nacional tras tragedia en fábrica de Barič",
+      "link": "https://www.telesurtv.net/serbia-tres-dias-luto-tragedia-baric/"
     },
     {
-      "titulo": "Al menos 10 muertos en Gaza y Cisjordania en primera jornada de nuevo Gobierno israelí",
-      "link": "https://www.telesurtv.net/10-muertos-gaza-cisjordania-inicio-eisenkot/"
+      "titulo": "Once meses prisionero de guerra el presidente Nicolás Maduro",
+      "link": "https://www.telesurtv.net/blogs/once-meses-prisionero-de-guerra-el-presidente-nicolas-maduro/"
     },
     {
-      "titulo": "Rusia y EE.UU. acuerdan alto el fuego en Ucrania para Navidad y Año Nuevo",
-      "link": "https://www.telesurtv.net/rusia-eeuu-alto-fuego-ucrania-navidad/"
+      "titulo": "Con 13 años, un mes y 27 días, el Gran Maestro nacional finalizó invicto en La Plata y superó la marca de precocidad que Hugo Spangenberg mantenía desde 1993.",
+      "link": "https://www.telesurtv.net/faustino-oro-record-campeon-argentino-ajedrez/"
     },
     {
-      "titulo": "Presidenta (E) de Venezuela celebra inicio de la Navidad junto al Sistema Nacional de Orquestas",
-      "link": "https://www.telesurtv.net/venezuela-celebra-inicio-navidad-sistema-nacional-de-orquestas/"
+      "titulo": "Duelo histórico entre leyendas de Dominicana y Venezuela en la Liga Monumental",
+      "link": "https://www.telesurtv.net/leyendas-dominicana-venezuela-liga-monumental/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
+      "titulo": "Vietnam y Rusia impulsan una Asociación Estratégica Integral más sustancial y sostenible",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-rusia-impulsan-una-asociacion-estrategica-integral-mas-sustancial-y-sostenible-2487440.vov5"
+    },
+    {
+      "titulo": "Trump anuncia que Rusia y Ucrania acuerdan una tregua durante las fiestas de fin de año",
+      "link": "https://vovworld.vn/es-ES/noticias/trump-anuncia-que-rusia-y-ucrania-acuerdan-una-tregua-durante-las-fiestas-de-fin-de-ano-2487472.vov5"
+    },
+    {
+      "titulo": "Vietnam pone oficialmente en marcha el Día Nacional del Comercio Electrónico, el 12 de diciembre",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-pone-oficialmente-en-marcha-el-dia-nacional-del-comercio-electronico-el-12-de-diciembre-2487229.vov5"
+    },
+    {
+      "titulo": "Inauguración de la Exposición Internacional de Defensa de Vietnam 2026: Paz, amistad y cooperación para el desarrollo compartido",
+      "link": "https://vovworld.vn/es-ES/noticias/inauguracion-de-la-exposicion-internacional-de-defensa-de-vietnam-2026-paz-amistad-y-cooperacion-2486873.vov5"
+    },
+    {
       "titulo": "Vietnam, mil y una historias",
       "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
-    },
-    {
-      "titulo": "Primer ministro visita la Exposición Internacional de Defensa de Vietnam 2026",
-      "link": "https://vovworld.vn/es-ES/noticias/primer-ministro-visita-la-exposicion-internacional-de-defensa-de-vietnam-2026-2487247.vov5"
-    },
-    {
-      "titulo": "Vietnam y Rusia refuerzan su coordinación en los foros multilaterales",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-rusia-refuerzan-su-coordinacion-en-los-foros-multilaterales-2487333.vov5"
-    },
-    {
-      "titulo": "Vietnam refuerza la cooperación internacional para garantizar la seguridad marítima",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-refuerza-la-cooperacion-internacional-para-garantizar-la-seguridad-maritima-2487163.vov5"
-    },
-    {
-      "titulo": "Socios internacionales esperan una cooperación más estrecha para impulsar una industria de defensa moderna",
-      "link": "https://vovworld.vn/es-ES/noticias/socios-internacionales-esperan-una-cooperacion-mas-estrecha-para-impulsar-una-industria-de-defensa-2487191.vov5"
     }
   ]
 }
