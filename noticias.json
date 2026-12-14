@@ -1,6 +1,10 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Comunas de La Guaira reciben premiación y financiamiento para sus segundos proyectos ganadores de la Consulta Popular del 18 de octubre",
+      "link": "https://www.comunas.gob.ve/2026/12/12/comunas-de-la-guaira-reciben-premiacion-y-financiamiento-para-sus-segundos-proyectos-ganadores-de-la-consulta-popular-del-18-de-octubre/"
+    },
+    {
       "titulo": "Escuela Decolonial Comuna o Nada",
       "link": "https://www.comunas.gob.ve/decolonial/"
     },
@@ -15,10 +19,6 @@
     {
       "titulo": "Comunas evalúan avances en el Encuentro del Plan Agroalimentario Comunal Torrellero",
       "link": "https://www.comunas.gob.ve/2026/12/11/comunas-evaluan-avances-en-el-encuentro-del-plan-agroalimentario-comunal-torrellero/"
-    },
-    {
-      "titulo": "Comunas Organizadas impulsan formación cacaotera con 211 productoras y productores en cuatro ejes territoriales",
-      "link": "https://www.comunas.gob.ve/2026/12/10/comunas-organizadas-impulsan-formacion-cacaotera-con-211-productoras-y-productores-en-cuatro-ejes-territoriales/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,6 +45,10 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Paranacionales 2026: Aragua domina a Falcón en el baloncesto sobre silla de ruedas",
+      "link": "https://www.correodelorinoco.gob.ve/paranacionales-2026-aragua-domina-a-falcon-en-el-baloncesto-sobre-silla-de-ruedas/"
+    },
+    {
       "titulo": "La Fundación Casa del Artista acreditó los Saberes Empíricos de 16 artistas nacionales",
       "link": "https://www.correodelorinoco.gob.ve/fundacion-casa-del-artista-acredito-los-saberes-empiricos-de-16-artistas-nacionales/"
     },
@@ -59,13 +63,21 @@
     {
       "titulo": "Ministerios de Ciencia y Agricultura impulsan la producción agroalimentaria con 119 proyectos de investigación",
       "link": "https://www.correodelorinoco.gob.ve/ministerios-de-ciencia-y-agricultura-impulsan-la-produccion-agroalimentaria-con-119-proyectos-de-investigacion/"
-    },
-    {
-      "titulo": "Venezuela registra 87 acuerdos petroleros con 46 empresas de 16 países",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-registra-87-acuerdos-petroleros-con-46-empresas-de-16-paises/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "13/12/2026 02:25 PM\nPresidenta Delcy y Jorge Rodríguez conquistan III Torneo de Tenis de Mesa Venezuela Renace en dobles mixtos",
+      "link": "https://mazo4f.com/presidenta-delcy-y-jorge-rodriguez-conquistan-iii-torneo-de-tenis-de-mesa-venezuela-renace-en-dobles-mixtos"
+    },
+    {
+      "titulo": "13/12/2026 07:44 PM\nDespliegue nacional garantiza atención médica especializada a abuelos y abuelas de la patria",
+      "link": "https://mazo4f.com/despliegue-nacional-garantiza-atencion-medica-especializada-a-abuelos-y-abuelas-de-la-patria"
+    },
+    {
+      "titulo": "13/12/2026 07:05 PM\nGobierno de Paraguay recupera servicio eléctrico mientras lluvias de El Niño azotan al país",
+      "link": "https://mazo4f.com/gobierno-de-paraguay-recupera-servicio-electrico-mientras-lluvias-de-el-nino-azotan-al-pais"
+    },
     {
       "titulo": "12/12/2026 07:30 PM\nVenezuela expresó sus condolencias a Serbia tras explosiones en planta de Barič",
       "link": "https://mazo4f.com/venezuela-expreso-sus-condolencias-a-serbia-tras-explosiones-en-planta-de-baric"
@@ -73,21 +85,21 @@
     {
       "titulo": "12/12/2026 05:49 PM\nPlan Venezuela Renace despliega inspecciones técnicas tras sismo de magnitud 4,3",
       "link": "https://mazo4f.com/plan-venezuela-renace-despliega-inspecciones-tecnicas-tras-sismo-de-magnitud-4-3"
-    },
-    {
-      "titulo": "12/12/2026 04:59 PM\nGobierno Bolivariano impulsa estabilización de los servicios públicos en todo el territorio nacional",
-      "link": "https://mazo4f.com/gobierno-bolivariano-impulsa-estabilizacion-de-los-servicios-publicos-en-todo-el-territorio-nacional"
-    },
-    {
-      "titulo": "12/12/2026 03:19 PM\nMinistro Francisco Garcés: Las conexiones aéreas de Venezuela han aumentado a pesar del doblete sísmico",
-      "link": "https://mazo4f.com/ministro-francisco-garces-las-conexiones-aereas-de-venezuela-han-aumentado-a-pesar-del-doblete-sismico"
-    },
-    {
-      "titulo": "11/12/2026 02:00 PMPresidenta Rodríguez: 1 millón 354 mil niños y niñas conforman el Sistema de Orquestas de Venezuela",
-      "link": "https://mazo4f.com/presidenta-rodriguez-1-millon-354-mil-ninos-y-ninas-conforman-el-sistema-de-orquestas-de-venezuela"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Delcy y Jorge Rodríguez conquistan III Torneo de Tenis de Mesa Venezuela Renace en dobles mixtos",
+      "link": "https://vtv.com.ve/delcy-jorge-rodriguez-conquistan-torneo-tenis-mesa-dobles-mixtos/"
+    },
+    {
+      "titulo": "Convocatoria abierta: XXII Premio Internacional de Novela Rómulo Gallegos 2027",
+      "link": "https://www.youtube.com/watch?v=OrItaPFv8UQ"
+    },
+    {
+      "titulo": "Leyendas del béisbol de Venezuela y Dominicana hicieron vibrar el Monumental",
+      "link": "https://www.youtube.com/watch?v=jdaZW7iX5Ao"
+    },
     {
       "titulo": "Gobierno nacional impulsa estabilización de los servicios públicos en todo el territorio nacional",
       "link": "https://vtv.com.ve/gobierno-impulsa-estabilizacion-servicios-publicos-territorio-nacional/"
@@ -95,21 +107,17 @@
     {
       "titulo": "Despliegue nacional garantiza atención médica especializada a abuelos y abuelas de la patria",
       "link": "https://vtv.com.ve/abuelos-abuelas-reciben-atencion-medica-gratuita/"
-    },
-    {
-      "titulo": "Plan Venezuela Alimenta Hambre Cero lleva mega jornada a la parroquia Carlos Soublette en La Guaira",
-      "link": "https://vtv.com.ve/plan-venezuela-alimenta-mega-jornada-parroquia-soublette-laguaira/"
-    },
-    {
-      "titulo": "Venezuela recupera acceso al financiamiento multilateral tras operación con el BID",
-      "link": "https://vtv.com.ve/venezuela-recupera-acceso-financiamiento-multilateral-bid/"
-    },
-    {
-      "titulo": "Ejecutivo nacional aprueba recursos para dotar a más de 350 bandas de marcha del país",
-      "link": "https://vtv.com.ve/ejecutivo-nacional-aprueba-recursos-para-dotar-a-mas-de-350-bandas-de-marcha-del-pais/"
     }
   ],
   "RNV": [
+    {
+      "titulo": "Encuentro en ONU Turismo refuerza intercambio técnico para destinos rurales en Venezuela",
+      "link": "https://rnv.gob.ve/venezuela-refuerza-intercambio-tecnico-en-onu-turismo/"
+    },
+    {
+      "titulo": "Paranatación de Juegos Paranacionales 2026 con dominio",
+      "link": "https://rnv.gob.ve/paranatacion-de-juegos-paranacionales-2026-con-dominio/"
+    },
     {
       "titulo": "Presidente de la AN Jorge Rodríguez destaca la «hermandad caribeña» durante recepción a leyendas del béisbol dominicano",
       "link": "https://rnv.gob.ve/jorge-rodriguez-hermandad-caribena-leyendas-beisbol/"
@@ -121,36 +129,28 @@
     {
       "titulo": "Venezuela Renace estima cumplir meta de 25.000 viviendas reparadas este año",
       "link": "https://rnv.gob.ve/venezuela-renace-cumplir-meta-25000-vivienda-reparadas/"
-    },
-    {
-      "titulo": "Colombia y Venezuela avanzan hacia la integración energética con alianza entre Ecopetrol y PDVSA",
-      "link": "https://rnv.gob.ve/ecopetrol-pdvsa-acuerdo-gas-venezolano-colombia/"
-    },
-    {
-      "titulo": "Venezuela acuerda operación por 2.870 millones de dólares con el BID para financiar servicios e infraestructura",
-      "link": "https://rnv.gob.ve/venezuela-financiamiento-bid-2870-millones-dolares/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Aragua vence a Falcón en el baloncesto sobre silla de ruedas de los Juegos Paranacionales 2026",
+      "link": "aragua-vence-a-falcon-en-el-baloncesto-sobre-silla-de-ruedas-de-los-juegos-paranacionales-2026/"
+    },
+    {
+      "titulo": "Plan Venezuela Renace inspecciona estructuras rehabilitadas tras sismo del 10 de diciembre",
+      "link": "plan-venezuela-renace-inspecciona-estructuras-sismo-10-diciembre/"
+    },
+    {
+      "titulo": "Venezuela conquista los premios a Mejor Stand y Mejor Organización en la feria turística CITM de China",
+      "link": "venezuela-conquista-los-premios-a-mejor-stand-y-mejor-organizacion-en-la-feria-turistica-citm-de-china/"
+    },
+    {
+      "titulo": "Canciller resalta avances en comercio, turismo e inversiones petroleras durante balance de 2026",
+      "link": "canciller-resalta-avances-en-comercio-turismo-e-inversiones-petroleras-durante-balance-de-2026/"
+    },
+    {
       "titulo": "Producto Interno Bruto de Venezuela creció 7,42 % durante el tercer trimestre de 2026",
       "link": "pib-venezuela-crecio-7-42-por-ciento-tercer-trimestre-2026/"
-    },
-    {
-      "titulo": "Venezuela fortalece su promoción turística en la China International Travel Mart",
-      "link": "venezuela-promocion-turistica-china-international-travel-mart/"
-    },
-    {
-      "titulo": "Reportan fallas globales en la red social X con error 403 que afectan a usuarios en Venezuela",
-      "link": "reportan-fallas-globales-x-error-403-usuarios-venezuela/"
-    },
-    {
-      "titulo": "Embajador de Vietnam estima alcanzar acuerdo de excepción arancelaria con Venezuela en 2027",
-      "link": "embajador-de-vietnam-estima-alcanzar-acuerdo-de-excepcion-arancelaria-con-venezuela-en-2027/"
-    },
-    {
-      "titulo": "Inauguran en Maturín primer Salón Nacional de Artes 7 de Diciembre infantil y juvenil",
-      "link": "inauguran-maturin-salon-nacional-de-artes-7-de-diciembre-infantil-juvenil/"
     }
   ],
   "La Radio del Sur": [
@@ -199,49 +199,61 @@
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Segunda jornada abierta al público en Airshow China en Zhuhai",
-      "link": "20261213/06798200df174b4ab3cf017e19d646bf/c.html"
+      "titulo": "La cultura detrás del mensaje de China en el G20",
+      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
     },
     {
-      "titulo": "Nicaragua inaugura ampliación de pista del aeropuerto de Managua con cooperación financiera y técnica de China",
-      "link": "https://spanish.news.cn/20261213/677c30b57f664ffa83d2c26784ffd8f1/c.html"
+      "titulo": "Nicaragua y China celebran cinco años de restablecimiento de relaciones diplomáticas",
+      "link": "https://spanish.news.cn/20261214/0efc669f2eb94cff9efa420f7e025793/c.html"
     },
     {
-      "titulo": "Unlock China's Economy | ¿Cómo impulsan las propuestas de China la cooperación económica mundial?",
-      "link": "https://spanish.news.cn/20261212/dc35e74e727343edad7328808c7f7795/c.html"
+      "titulo": "Celebran en Perú feria artesanal que busca fortalecer la identidad nacional",
+      "link": "https://spanish.news.cn/20261214/d81871769f7f4f87936b8ac5a669b6c8/c.html"
     },
     {
-      "titulo": "China traza desarrollo de educación familiar para próximos cinco años",
-      "link": "20261212/d2c59298270747d3b76422ffce5d1293/c.html"
+      "titulo": "Emblemático Airshow China registra acuerdos por más de 44.000 millones dólares",
+      "link": "20261213/75dfecb9486c4f31be17d8e48a6bfc00/c.html"
     },
     {
-      "titulo": "China insta a fabricantes de automóviles estadounidenses a proteger estabilidad de cadenas de suministro mundiales",
-      "link": "20261212/ae17e72d40d642e1814b7b095cf76b4d/c.html"
+      "titulo": "Muestra culinaria en Camboya celebra gastronomía china inscrita en lista de UNESCO",
+      "link": "20261214/006bd1c52e414d7ca1e8c127288c4997/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "El nuevo gobierno de Israel tiene un ministro latinoamericano: ¿quién es?",
-      "link": "https://actualidad.rt.com/actualidad/642454-nuevo-gobierno-israel-tener-ministro-latinoamericano"
+      "titulo": "VIDEOS del potente terremoto que dejó muertos y destrozos en China",
+      "link": "https://actualidad-rt.com/actualidad/642607-videos-potente-terremoto-dejo-muertos"
     },
     {
-      "titulo": "Rusia ofrece ayuda a Serbia tras la masiva detonación en una fábrica de explosivos",
-      "link": "https://actualidad.rt.com/actualidad/642413-rusia-ofrece-ayuda-serbia-masiva-explosion"
+      "titulo": "VIDEOS del potente terremoto que dejó muertos y destrozos en China",
+      "link": "https://actualidad.rt.com/actualidad/642607-videos-potente-terremoto-dejo-muertos"
     },
     {
-      "titulo": "Colapsa el Gobierno de Bélgica tras el fracaso presupuestario",
-      "link": "https://actualidad.rt.com/actualidad/642412-gobierno-belga-dimite-fracaso-presupuestario"
+      "titulo": "Fuerte terremoto en China deja más de una decena de muertos",
+      "link": "https://actualidad.rt.com/actualidad/642606-fuerte-terremoto-china-dejar-decena-muertos"
     },
     {
-      "titulo": "Un estado de EE.UU. aprueba prohibir las redes sociales a menores de 14 años y vetar los celulares en escuelas",
-      "link": "https://actualidad.rt.com/actualidad/642461-eeuu-aprueba-prohibir-redes-sociales"
+      "titulo": "\"Crece en silencio\": China advierte sobre el \"veneno persistente del militarismo japonés\"",
+      "link": "https://actualidad.rt.com/actualidad/642574-china-advierte-veneno-persistente-militarismo-japon%C3%A9s"
     },
     {
-      "titulo": "El Senado de EE.UU. aprueba un proyecto de ley provisional para evitar el cierre del Gobierno",
-      "link": "https://actualidad.rt.com/actualidad/642309-senado-eeuu-aprueba-legislacion-evitar-cierre"
+      "titulo": "Putin enumera las armas más modernas que Rusia está perfeccionando y revela su poderío",
+      "link": "https://actualidad.rt.com/actualidad/642526-putin-enumera-armas-modernas-rusia"
     }
   ],
   "Telesur": [
+    {
+      "titulo": "Gobierno y Legislativo de Perú cierran 2026 con desaprobación cercana a 60%",
+      "link": "https://www.telesurtv.net/peru-gobierno-legislativo-desaprobacion-2026/"
+    },
+    {
+      "titulo": "“Escríbeme” y la historia de su autor",
+      "link": "https://www.telesurtv.net/escribeme-y-la-historia-de-su-autor/"
+    },
+    {
+      "titulo": "La Gran Misión Viva Venezuela reunió en el corazón de Caracas a voces emblemáticas de la música tradicional y a las danzas que encarnan la identidad venezolana para cerrar el año con esperanza.",
+      "link": "https://www.telesurtv.net/pregon-navideno-plaza-bolivar-caracas/"
+    },
     {
       "titulo": "Miles de israelíes se manifiestan a favor y contra Gobierno de Eisenkot en Tel Aviv",
       "link": "https://www.telesurtv.net/israel-miles-marchan-por-y-contra-eisenkot/"
@@ -249,41 +261,29 @@
     {
       "titulo": "Serbia declara tres días de luto nacional tras tragedia en fábrica de Barič",
       "link": "https://www.telesurtv.net/serbia-tres-dias-luto-tragedia-baric/"
-    },
-    {
-      "titulo": "Once meses prisionero de guerra el presidente Nicolás Maduro",
-      "link": "https://www.telesurtv.net/blogs/once-meses-prisionero-de-guerra-el-presidente-nicolas-maduro/"
-    },
-    {
-      "titulo": "Con 13 años, un mes y 27 días, el Gran Maestro nacional finalizó invicto en La Plata y superó la marca de precocidad que Hugo Spangenberg mantenía desde 1993.",
-      "link": "https://www.telesurtv.net/faustino-oro-record-campeon-argentino-ajedrez/"
-    },
-    {
-      "titulo": "Duelo histórico entre leyendas de Dominicana y Venezuela en la Liga Monumental",
-      "link": "https://www.telesurtv.net/leyendas-dominicana-venezuela-liga-monumental/"
     }
   ],
   "HispanTV": [],
   "La Voz de Vietnam": [
     {
+      "titulo": "Presidente del Parlamento vietnammita concluye con éxito sus visitas oficiales a Kazajistán y Rusia",
+      "link": "https://vovworld.vn/es-ES/noticias/presidente-del-parlamento-vietnammita-concluye-con-exito-sus-visitas-oficiales-a-kazajistan-y-rusia-2487605.vov5"
+    },
+    {
+      "titulo": "Vietnam y Rusia refuerzan la cooperación en defensa y seguridad, pilar de sus relaciones bilaterales",
+      "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-rusia-refuerzan-la-cooperacion-en-defensa-y-seguridad-pilar-de-sus-relaciones-bilaterales-2487606.vov5"
+    },
+    {
+      "titulo": "Expertos vietnamitas en el extranjero acercan las startups nacionales a los mercados internacionales",
+      "link": "https://vovworld.vn/es-ES/noticias/expertos-vietnamitas-en-el-extranjero-acercan-las-startups-nacionales-a-los-mercados-internacionales-2487675.vov5"
+    },
+    {
+      "titulo": "La Exposición Internacional de Defensa de Vietnam 2026 recibe cerca de 700.000 visitantes",
+      "link": "https://vovworld.vn/es-ES/noticias/la-exposicion-internacional-de-defensa-de-vietnam-2026-recibe-cerca-de-700000-visitantes-2487682.vov5"
+    },
+    {
       "titulo": "Vietnam y Rusia impulsan una Asociación Estratégica Integral más sustancial y sostenible",
       "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-rusia-impulsan-una-asociacion-estrategica-integral-mas-sustancial-y-sostenible-2487440.vov5"
-    },
-    {
-      "titulo": "Trump anuncia que Rusia y Ucrania acuerdan una tregua durante las fiestas de fin de año",
-      "link": "https://vovworld.vn/es-ES/noticias/trump-anuncia-que-rusia-y-ucrania-acuerdan-una-tregua-durante-las-fiestas-de-fin-de-ano-2487472.vov5"
-    },
-    {
-      "titulo": "Vietnam pone oficialmente en marcha el Día Nacional del Comercio Electrónico, el 12 de diciembre",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-pone-oficialmente-en-marcha-el-dia-nacional-del-comercio-electronico-el-12-de-diciembre-2487229.vov5"
-    },
-    {
-      "titulo": "Inauguración de la Exposición Internacional de Defensa de Vietnam 2026: Paz, amistad y cooperación para el desarrollo compartido",
-      "link": "https://vovworld.vn/es-ES/noticias/inauguracion-de-la-exposicion-internacional-de-defensa-de-vietnam-2026-paz-amistad-y-cooperacion-2486873.vov5"
-    },
-    {
-      "titulo": "Vietnam, mil y una historias",
-      "link": "https://vovworld.vn/es-ES/vietnam-mil-y-una-historias"
     }
   ]
 }
