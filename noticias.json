@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
+      "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
+    },
+    {
+      "titulo": "Comuna Patria Nueva ejecuta obras de infraestructura en la EB Saida Socorro de Granda en Lara",
+      "link": "https://www.comunas.gob.ve/2026/12/14/comuna-patria-nueva-ejecuta-obras-de-infraestructura-en-la-eb-saida-socorro-de-granda-en-lara/"
+    },
+    {
       "titulo": "Comunas de La Guaira reciben premiación y financiamiento para sus segundos proyectos ganadores de la Consulta Popular del 18 de octubre",
       "link": "https://www.comunas.gob.ve/2026/12/12/comunas-de-la-guaira-reciben-premiacion-y-financiamiento-para-sus-segundos-proyectos-ganadores-de-la-consulta-popular-del-18-de-octubre/"
     },
@@ -11,14 +19,6 @@
     {
       "titulo": "Sistema de Registro de Consejos Comunales",
       "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
-    },
-    {
-      "titulo": "Comunas en Red Digital",
-      "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
-    },
-    {
-      "titulo": "Comunas evalúan avances en el Encuentro del Plan Agroalimentario Comunal Torrellero",
-      "link": "https://www.comunas.gob.ve/2026/12/11/comunas-evaluan-avances-en-el-encuentro-del-plan-agroalimentario-comunal-torrellero/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,46 +45,46 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "IV Juegos Deportivos Paranacionales 2026: Mérida sobresalió en parataekwondo",
+      "link": "https://www.correodelorinoco.gob.ve/iv-juegos-deportivos-paranacionales-2026-merida-sobresalio-parataekwondo/"
+    },
+    {
+      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
+    },
+    {
+      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
+      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
+    },
+    {
       "titulo": "Paranacionales 2026: Aragua domina a Falcón en el baloncesto sobre silla de ruedas",
       "link": "https://www.correodelorinoco.gob.ve/paranacionales-2026-aragua-domina-a-falcon-en-el-baloncesto-sobre-silla-de-ruedas/"
     },
     {
       "titulo": "La Fundación Casa del Artista acreditó los Saberes Empíricos de 16 artistas nacionales",
       "link": "https://www.correodelorinoco.gob.ve/fundacion-casa-del-artista-acredito-los-saberes-empiricos-de-16-artistas-nacionales/"
-    },
-    {
-      "titulo": "Venezuela y la Unión Europea consolidan canales diplomáticos",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-y-la-union-europea-consolidan-canales-diplomaticos/"
-    },
-    {
-      "titulo": "Venezuela recupera acceso al financiamiento multilateral tras operación con el BID",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-recupera-acceso-al-financiamiento-multilateral-tras-operacion-con-el-bid/"
-    },
-    {
-      "titulo": "Ministerios de Ciencia y Agricultura impulsan la producción agroalimentaria con 119 proyectos de investigación",
-      "link": "https://www.correodelorinoco.gob.ve/ministerios-de-ciencia-y-agricultura-impulsan-la-produccion-agroalimentaria-con-119-proyectos-de-investigacion/"
     }
   ],
   "El Mazo Dando": [
     {
-      "titulo": "13/12/2026 02:25 PM\nPresidenta Delcy y Jorge Rodríguez conquistan III Torneo de Tenis de Mesa Venezuela Renace en dobles mixtos",
-      "link": "https://mazo4f.com/presidenta-delcy-y-jorge-rodriguez-conquistan-iii-torneo-de-tenis-de-mesa-venezuela-renace-en-dobles-mixtos"
+      "titulo": "14/12/2026 10:57 PM\nVenezuela saluda y felicita a los Gobiernos y Pueblos que integran el ALBA-TCP en su 22º Aniversario",
+      "link": "https://mazo4f.com/venezuela-saluda-y-felicita-a-los-gobiernos-y-pueblos-que-integran-el-alba-tcp-en-su-22-aniversario"
     },
     {
-      "titulo": "13/12/2026 07:44 PM\nDespliegue nacional garantiza atención médica especializada a abuelos y abuelas de la patria",
-      "link": "https://mazo4f.com/despliegue-nacional-garantiza-atencion-medica-especializada-a-abuelos-y-abuelas-de-la-patria"
+      "titulo": "14/12/2026 09:19 PM\nMinistro Cabello: El renacer de Venezuela pasa por la paz, la justicia y el reencuentro nacional",
+      "link": "https://mazo4f.com/ministro-cabello-el-renacer-de-venezuela-pasa-por-la-paz-la-justicia-y-el-reencuentro-nacional"
     },
     {
-      "titulo": "13/12/2026 07:05 PM\nGobierno de Paraguay recupera servicio eléctrico mientras lluvias de El Niño azotan al país",
-      "link": "https://mazo4f.com/gobierno-de-paraguay-recupera-servicio-electrico-mientras-lluvias-de-el-nino-azotan-al-pais"
+      "titulo": "14/12/2026 07:24 PM\nPresidenta Delcy Rodríguez firmó indulto que beneficia a más de mil personas por la reconciliación nacional",
+      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-firmo-indulto-que-beneficia-a-mas-de-mil-personas-por-la-reconciliacion-nacional"
     },
     {
-      "titulo": "12/12/2026 07:30 PM\nVenezuela expresó sus condolencias a Serbia tras explosiones en planta de Barič",
-      "link": "https://mazo4f.com/venezuela-expreso-sus-condolencias-a-serbia-tras-explosiones-en-planta-de-baric"
+      "titulo": "14/12/2026 06:55 PM\nJesús Faría: Crecimiento económico de Venezuela depende de la estabilidad política",
+      "link": "https://mazo4f.com/jesus-faria-crecimiento-economico-de-venezuela-depende-de-la-estabilidad-politica"
     },
     {
-      "titulo": "12/12/2026 05:49 PM\nPlan Venezuela Renace despliega inspecciones técnicas tras sismo de magnitud 4,3",
-      "link": "https://mazo4f.com/plan-venezuela-renace-despliega-inspecciones-tecnicas-tras-sismo-de-magnitud-4-3"
+      "titulo": "14/12/2026 06:07 PM\nPrimer ministro Modi instó al G20 a aumentar transparencia de las calificaciones crediticias internacionales",
+      "link": "https://mazo4f.com/primer-ministro-modi-insto-al-g20-a-aumentar-transparencia-de-las-calificaciones-crediticias-internacionales"
     }
   ],
   "VTV": [
@@ -111,46 +111,46 @@
   ],
   "RNV": [
     {
-      "titulo": "Encuentro en ONU Turismo refuerza intercambio técnico para destinos rurales en Venezuela",
-      "link": "https://rnv.gob.ve/venezuela-refuerza-intercambio-tecnico-en-onu-turismo/"
+      "titulo": "Venezuela conmemora tres años de la Declaración Conjunta de Argyle y ratifica el Acuerdo de Ginebra",
+      "link": "https://rnv.gob.ve/declaracion-conjunta-de-argyle-acuerdo-de-ginebra/"
     },
     {
-      "titulo": "Paranatación de Juegos Paranacionales 2026 con dominio",
-      "link": "https://rnv.gob.ve/paranatacion-de-juegos-paranacionales-2026-con-dominio/"
+      "titulo": "Presidenta Delcy Rodríguez expresa solidaridad con China tras sismo en la provincia de Gansu",
+      "link": "https://rnv.gob.ve/presidenta-delcy-rodriguez-expresa-solidaridad-con-chin/"
     },
     {
-      "titulo": "Presidente de la AN Jorge Rodríguez destaca la «hermandad caribeña» durante recepción a leyendas del béisbol dominicano",
-      "link": "https://rnv.gob.ve/jorge-rodriguez-hermandad-caribena-leyendas-beisbol/"
+      "titulo": "Canciller Oliver Blanco destaca indultos como paso para reconciliación nacional",
+      "link": "https://rnv.gob.ve/canciller-oliver-blanco-destaca-indultos-reconciliacion/"
     },
     {
-      "titulo": "Venezuela reanudó relaciones diplomáticas con 7 países y la Unión Europea en 2026",
-      "link": "https://rnv.gob.ve/venezuela-reanuda-relaciones-diplomaticas-con-7-paises/"
+      "titulo": "Diputado Arreaza destaca inclusión de efectivos militares en decretos de indulto hacia la reconciliación nacional",
+      "link": "https://rnv.gob.ve/arreaza-inclusion-militares-decretos-indulto-venezuela/"
     },
     {
-      "titulo": "Venezuela Renace estima cumplir meta de 25.000 viviendas reparadas este año",
-      "link": "https://rnv.gob.ve/venezuela-renace-cumplir-meta-25000-vivienda-reparadas/"
+      "titulo": "El Gobierno Nacional es el único interlocutor válido para garantizar inversiones en el país",
+      "link": "https://rnv.gob.ve/diosdado-cabello-gobierno-unico-garante-inversiones/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "Aragua vence a Falcón en el baloncesto sobre silla de ruedas de los Juegos Paranacionales 2026",
-      "link": "aragua-vence-a-falcon-en-el-baloncesto-sobre-silla-de-ruedas-de-los-juegos-paranacionales-2026/"
+      "titulo": "En el Municipio Antolín del Campo celebran programa cultural navideño con música y danza",
+      "link": "en-el-municipio-antolin-del-campo-celebran-programa-cultural-navideno-con-musica-y-danza/"
     },
     {
-      "titulo": "Plan Venezuela Renace inspecciona estructuras rehabilitadas tras sismo del 10 de diciembre",
-      "link": "plan-venezuela-renace-inspecciona-estructuras-sismo-10-diciembre/"
+      "titulo": "Artistas y docentes culturales del Zulia reciben certificados de saberes",
+      "link": "artistas-y-docentes-culturales-del-zulia-reciben-certificados-de-saberes/"
     },
     {
-      "titulo": "Venezuela conquista los premios a Mejor Stand y Mejor Organización en la feria turística CITM de China",
-      "link": "venezuela-conquista-los-premios-a-mejor-stand-y-mejor-organizacion-en-la-feria-turistica-citm-de-china/"
+      "titulo": "Jornada de registro civil beneficia a comuna El Arañero de Sabaneta",
+      "link": "jornada-de-registro-civil-beneficia-a-comuna-el-aranero-de-sabaneta/"
     },
     {
-      "titulo": "Canciller resalta avances en comercio, turismo e inversiones petroleras durante balance de 2026",
-      "link": "canciller-resalta-avances-en-comercio-turismo-e-inversiones-petroleras-durante-balance-de-2026/"
+      "titulo": "Delcy Rodríguez firma el indulto más grande de la historia: alrededor de 1.200 personas beneficiadas",
+      "link": "jefa-de-estado-firma-decreto-indulto-presidencial-venezuela/"
     },
     {
-      "titulo": "Producto Interno Bruto de Venezuela creció 7,42 % durante el tercer trimestre de 2026",
-      "link": "pib-venezuela-crecio-7-42-por-ciento-tercer-trimestre-2026/"
+      "titulo": "Juan José Ramírez evalúa balance nacional del servicio hídrico junto a Hidroven y VenApp",
+      "link": "juan-jose-ramirez-evalua-balance-nacional-servicio-hidrico-hidroven-venapp/"
     }
   ],
   "La Radio del Sur": [
@@ -177,90 +177,90 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "MPPC y Asamblea Nacional trabajan en la definición del Código de Cultura",
+      "link": "https://www.mincultura.gob.ve/noticias/mppc-y-asamblea-nacional-trabajan-en-la-definicion-del-codigo-de-cultura/"
+    },
+    {
+      "titulo": "Con reconocimientos trabajadores de la Casa del Artista festejan el fin de año",
+      "link": "https://www.mincultura.gob.ve/noticias/con-reconocimientos-trabajadores-de-la-casa-del-artista-festejan-el-fin-de-ano/"
+    },
+    {
+      "titulo": "Con foros y actividades culturales se conmemora en Zulia el bicentenario de la ruta del reencuentro de Simón Bolívar",
+      "link": "https://www.mincultura.gob.ve/noticias/con-foros-y-actividades-culturales-se-conmemora-en-zulia-el-bicentenario-de-la-ruta-del-reencuentro-de-simon-bolivar/"
+    },
+    {
       "titulo": "Ministerio para la Cultura y Miyamoto evalúan rehabilitación de edificaciones culturales",
       "link": "https://www.mincultura.gob.ve/noticias/ministerio-para-la-cultura-y-miyamoto-evaluan-rehabilitacion-de-edificaciones-culturales/"
     },
     {
       "titulo": "María Calcaño: la voz íntima de una mujer que abrió paso a la modernidad poética en Venezuela",
       "link": "https://www.mincultura.gob.ve/noticias/maria-calcano-la-voz-intima-de-una-mujer-que-abrio-paso-a-la-modernidad-poetica-en-venezuela/"
-    },
-    {
-      "titulo": "Venezuela está al día con el BID y recupera acceso al financiamiento multilateral",
-      "link": "https://www.mincultura.gob.ve/noticias/venezuela-esta-al-dia-con-el-bid-y-recupera-acceso-al-financiamiento-multilateral/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez celebra el reconocimiento de Chuao entre los Mejores Pueblos Turísticos de 2026",
-      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-celebra-el-reconocimiento-de-chuao-entre-los-mejores-pueblos-turisticos-de-2026/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez lidera entrega de hospitales y CDI rehabilitados en tres estados de Venezuela",
-      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidera-entrega-de-hospitales-y-cdi-rehabilitados-en-tres-estados-de-venezuela/"
     }
   ],
   "Agencia Xinhua": [
     {
+      "titulo": "Xi se reúne en Miami con presidente francés Macron",
+      "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
+    },
+    {
+      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
+      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
+    },
+    {
+      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
+      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
+    },
+    {
+      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
+    },
+    {
       "titulo": "La cultura detrás del mensaje de China en el G20",
       "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
-    },
-    {
-      "titulo": "Nicaragua y China celebran cinco años de restablecimiento de relaciones diplomáticas",
-      "link": "https://spanish.news.cn/20261214/0efc669f2eb94cff9efa420f7e025793/c.html"
-    },
-    {
-      "titulo": "Celebran en Perú feria artesanal que busca fortalecer la identidad nacional",
-      "link": "https://spanish.news.cn/20261214/d81871769f7f4f87936b8ac5a669b6c8/c.html"
-    },
-    {
-      "titulo": "Emblemático Airshow China registra acuerdos por más de 44.000 millones dólares",
-      "link": "20261213/75dfecb9486c4f31be17d8e48a6bfc00/c.html"
-    },
-    {
-      "titulo": "Muestra culinaria en Camboya celebra gastronomía china inscrita en lista de UNESCO",
-      "link": "20261214/006bd1c52e414d7ca1e8c127288c4997/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "VIDEOS del potente terremoto que dejó muertos y destrozos en China",
-      "link": "https://actualidad-rt.com/actualidad/642607-videos-potente-terremoto-dejo-muertos"
+      "titulo": "Trump señala en el G20 a Zelenski como el principal obstáculo para la paz, y no a Rusia",
+      "link": "https://actualidad.rt.com/actualidad/642872-trump-senala-g20-zelenski-principal"
     },
     {
-      "titulo": "VIDEOS del potente terremoto que dejó muertos y destrozos en China",
-      "link": "https://actualidad.rt.com/actualidad/642607-videos-potente-terremoto-dejo-muertos"
+      "titulo": "\"Siempre tendrán discrepancias\": el afán de aislar a Rusia abre nuevas grietas en Europa",
+      "link": "https://actualidad.rt.com/actualidad/642720-afan-aislar-rusia-abre-nuevas-grietas-europa"
     },
     {
-      "titulo": "Fuerte terremoto en China deja más de una decena de muertos",
-      "link": "https://actualidad.rt.com/actualidad/642606-fuerte-terremoto-china-dejar-decena-muertos"
+      "titulo": "Todo sobre la cumbre del G20 con participación de Rusia (MINUTO A MINUTO)",
+      "link": "https://actualidad.rt.com/actualidad/642667-arranca-cumbre-g20-participacion-rusia"
     },
     {
-      "titulo": "\"Crece en silencio\": China advierte sobre el \"veneno persistente del militarismo japonés\"",
-      "link": "https://actualidad.rt.com/actualidad/642574-china-advierte-veneno-persistente-militarismo-japon%C3%A9s"
+      "titulo": "Como satélites en la estratosfera: China revela sus drones solares CHT-7 y CHT-80 (VIDEO)",
+      "link": "https://actualidad.rt.com/actualidad/642749-estratosfera-china-drones-exposicion"
     },
     {
-      "titulo": "Putin enumera las armas más modernas que Rusia está perfeccionando y revela su poderío",
-      "link": "https://actualidad.rt.com/actualidad/642526-putin-enumera-armas-modernas-rusia"
+      "titulo": "Delcy Rodríguez firma \"el indulto más grande de la historia\" de Venezuela",
+      "link": "https://actualidad.rt.com/actualidad/642847-delcy-rodriguez-firmar-indulto-mas-grande-historia"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Gobierno y Legislativo de Perú cierran 2026 con desaprobación cercana a 60%",
-      "link": "https://www.telesurtv.net/peru-gobierno-legislativo-desaprobacion-2026/"
+      "titulo": "Gobierno de Colombia rompe relaciones con Cuba y Nicaragua",
+      "link": "https://www.telesurtv.net/gobierno-de-colombia-rompe-relaciones-con-cuba-y-nicaragua/"
     },
     {
-      "titulo": "“Escríbeme” y la historia de su autor",
-      "link": "https://www.telesurtv.net/escribeme-y-la-historia-de-su-autor/"
+      "titulo": "Sheinbaum pide ante el G20 respeto a la autodeterminación de los pueblos",
+      "link": "https://www.telesurtv.net/sheinbaum-pide-a-las-potencias-ante-el-g20-respetar-la-autodeterminacion-de-los-pueblos/"
     },
     {
-      "titulo": "La Gran Misión Viva Venezuela reunió en el corazón de Caracas a voces emblemáticas de la música tradicional y a las danzas que encarnan la identidad venezolana para cerrar el año con esperanza.",
-      "link": "https://www.telesurtv.net/pregon-navideno-plaza-bolivar-caracas/"
+      "titulo": "Arreaza destaca indulto presidencial como hito histórico para la convivencia en Venezuela",
+      "link": "https://www.telesurtv.net/arreaza-indulto-hito-convivencia-venezuela/"
     },
     {
-      "titulo": "Miles de israelíes se manifiestan a favor y contra Gobierno de Eisenkot en Tel Aviv",
-      "link": "https://www.telesurtv.net/israel-miles-marchan-por-y-contra-eisenkot/"
+      "titulo": "Venezuela despliega prevención temprana ante pico de El Niño y transición climática",
+      "link": "https://www.telesurtv.net/venezuela-prevencion-temprana-el-nino/"
     },
     {
-      "titulo": "Serbia declara tres días de luto nacional tras tragedia en fábrica de Barič",
-      "link": "https://www.telesurtv.net/serbia-tres-dias-luto-tragedia-baric/"
+      "titulo": "«Estamos ante el indulto más grande de la historia y es del tamaño del nivel de reconciliación y amor que amerita Venezuela», expresó Delcy Rodríguez al anunciar el beneficio para más de 1.000 personas, incluidas más de 300 privadas de libertad.",
+      "link": "https://www.telesurtv.net/presidenta-delcy-rodriguez-indulto/"
     }
   ],
   "HispanTV": [],
@@ -276,14 +276,6 @@
     {
       "titulo": "Expertos vietnamitas en el extranjero acercan las startups nacionales a los mercados internacionales",
       "link": "https://vovworld.vn/es-ES/noticias/expertos-vietnamitas-en-el-extranjero-acercan-las-startups-nacionales-a-los-mercados-internacionales-2487675.vov5"
-    },
-    {
-      "titulo": "La Exposición Internacional de Defensa de Vietnam 2026 recibe cerca de 700.000 visitantes",
-      "link": "https://vovworld.vn/es-ES/noticias/la-exposicion-internacional-de-defensa-de-vietnam-2026-recibe-cerca-de-700000-visitantes-2487682.vov5"
-    },
-    {
-      "titulo": "Vietnam y Rusia impulsan una Asociación Estratégica Integral más sustancial y sostenible",
-      "link": "https://vovworld.vn/es-ES/noticias/vietnam-y-rusia-impulsan-una-asociacion-estrategica-integral-mas-sustancial-y-sostenible-2487440.vov5"
     }
   ]
 }
