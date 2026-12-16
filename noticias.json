@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Escuela Decolonial Comuna o Nada",
+      "link": "https://www.comunas.gob.ve/decolonial/"
+    },
+    {
+      "titulo": "Sistema de Registro de Consejos Comunales",
+      "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
+    },
+    {
       "titulo": "Comunas en Red Digital",
       "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
     },
@@ -11,17 +19,13 @@
     {
       "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
       "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
-    },
-    {
-      "titulo": "Comuna Patria Nueva ejecuta obras de infraestructura en la EB Saida Socorro de Granda en Lara",
-      "link": "https://www.comunas.gob.ve/2026/12/14/comuna-patria-nueva-ejecuta-obras-de-infraestructura-en-la-eb-saida-socorro-de-granda-en-lara/"
-    },
-    {
-      "titulo": "Comunas de La Guaira reciben premiación y financiamiento para sus segundos proyectos ganadores de la Consulta Popular del 18 de octubre",
-      "link": "https://www.comunas.gob.ve/2026/12/12/comunas-de-la-guaira-reciben-premiacion-y-financiamiento-para-sus-segundos-proyectos-ganadores-de-la-consulta-popular-del-18-de-octubre/"
     }
   ],
   "Mippci Medios Comunitarios": [
+    {
+      "titulo": "Impulsan la nanotecnología en jóvenes de la Comuna Cacique Cayaurima en Sucre",
+      "link": "https://mippci.gob.ve/impulsan-la-nanotecnologia-en-jovenes-de-la-comuna-cacique-cayaurima-en-sucre/"
+    },
     {
       "titulo": "Entregan 410 ayudas sociales, técnicas y productivas en Nueva Esparta",
       "link": "https://mippci.gob.ve/entregan-410-ayudas-sociales-tecnicas-y-productivas-en-nueva-esparta/"
@@ -37,13 +41,17 @@
     {
       "titulo": "Carabobo celebro gala municipal del Festival «Artes Vivas Venezuela»",
       "link": "https://mippci.gob.ve/carabobo-celebro-gala-festival-artes-vivas-venezuela/"
-    },
-    {
-      "titulo": "Valera celebra I Expoferia Cultural y de Emprendimiento",
-      "link": "https://mippci.gob.ve/valera-celebra-i-expoferia-cultural-emprendimiento/"
     }
   ],
   "Correo del Orinoco": [
+    {
+      "titulo": "Repsol ratifica compromiso con Venezuela y proyecta ampliar inversiones para impulsar la producción petrolera",
+      "link": "https://www.correodelorinoco.gob.ve/repsol-ratifica-compromiso-con-venezuela-y-proyecta-ampliar-inversiones-para-impulsar-la-produccion-petrolera/"
+    },
+    {
+      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
+      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
+    },
     {
       "titulo": "Avanza la construcción de un Código de Cultura por parte de la AN y el MinCultura",
       "link": "https://www.correodelorinoco.gob.ve/avanza-construccion-codigo-de-cultura-por-parte-de-la-an-y-el-mincultura/"
@@ -55,17 +63,17 @@
     {
       "titulo": "La trayectoria de gobernanza en China: una invitación al mundo",
       "link": "https://www.correodelorinoco.gob.ve/la-trayectoria-de-gobernanza-en-china-una-invitacion-al-mundo/"
-    },
-    {
-      "titulo": "IV Juegos Deportivos Paranacionales 2026: Mérida sobresalió en parataekwondo",
-      "link": "https://www.correodelorinoco.gob.ve/iv-juegos-deportivos-paranacionales-2026-merida-sobresalio-parataekwondo/"
-    },
-    {
-      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "16/12/2026 02:58 PM\nPresidenta Rodríguez reconoce esfuerzo de los trabajadores petroleros y destaca metas del Plan Venezuela Renace",
+      "link": "https://mazo4f.com/presidenta-rodriguez-reconoce-esfuerzo-de-los-trabajadores-petroleros-y-destaca-metas-del-plan-venezuela-renace"
+    },
+    {
+      "titulo": "16/12/2026 03:12 PM\nFuerza laboral de hidrocarburos entregó reconocimiento a la presidenta Delcy Rodríguez",
+      "link": "https://mazo4f.com/fuerza-laboral-de-hidrocarburos-entrego-reconocimiento-a-la-presidenta-delcy-rodriguez"
+    },
     {
       "titulo": "15/12/2026 02:58 PMPresidenta Delcy Rodríguez advirtió a Feijóo: No ponga en riesgo las inversiones españolas en Venezuela",
       "link": "https://mazo4f.com/presidenta-delcy-rodriguez-advirtio-a-feijoo-no-ponga-en-riesgo-las-inversiones-espanolas-en-venezuela"
@@ -77,61 +85,65 @@
     {
       "titulo": "15/12/2026 02:36 PMPresidenta Rodríguez: Indulto presidencial fue firmado por amor a Venezuela y pensando en el presidente Maduro y Cilia Flores",
       "link": "https://mazo4f.com/presidenta-rodriguez-indulto-presidencial-fue-firmado-por-amor-a-venezuela"
-    },
-    {
-      "titulo": "15/12/2026 11:15 PM\nVenezuela y Rusia revisan acuerdos de cooperación científica-tecnológica",
-      "link": "https://mazo4f.com/venezuela-y-rusia-revisan-acuerdos-de-cooperacion-cientifica-tecnologica"
-    },
-    {
-      "titulo": "15/12/2026 11:13 PM\nPlan Venezuela Alimenta distribuye 22 toneladas a más de siete mil familias del Zulia",
-      "link": "https://mazo4f.com/plan-venezuela-alimenta-distribuye-22-toneladas-a-mas-de-siete-mil-familias-del-zulia"
     }
   ],
   "VTV": [
     {
-      "titulo": "Presidenta Rodríguez ordena acompañamiento social y económico para personas liberadas tras indulto",
-      "link": "https://vtv.com.ve/presidenta-rodriguez-ordena-acompanamiento-social-y-economico-liberadas-indulto/"
+      "titulo": "Jefa de Estado: Podemos crear una conciencia distinta sobre el perdón y el reconocimiento del otro",
+      "link": "https://vtv.com.ve/jefa-de-estado-podemos-crear-una-conciencia-distinta-sobre-el-perdon-y-el-reconocimiento-del-otro/"
     },
     {
-      "titulo": "Delcy Rodríguez: El PSUV no es solo una maquinaria electoral, es una estructura política que expresa el sentir del pueblo",
-      "link": "https://vtv.com.ve/delcy-rodriguez-el-psuv-no-es-solo-una-maquinaria-electoral-es-una-estructura-politica-que-expresa-el-sentir-del-pueblo/"
+      "titulo": "Sudamérica tendrá hasta ocho cupos en el Mundial 2030: ¿Qué debe hacer Venezuela para clasificar?",
+      "link": "https://vtv.com.ve/sudamerica-tendra-ocho-cupos-mundial-2030-que-debe-hacer-venezuela-clasificar/"
     },
     {
-      "titulo": "Venezuela reafirma disposición de construir nueva etapa diplomática con la UE basada en el respeto mutuo",
-      "link": "https://vtv.com.ve/venezuela-reafirma-disposicion-construir-etapa-diplomatica-ue/"
+      "titulo": "¿Qué es el virus borealpox y por qué no representa una amenaza para Venezuela?",
+      "link": "https://vtv.com.ve/que-es-el-virus-borealpox-y-por-que-no-representa-una-amenaza-para-venezuela/"
     },
     {
-      "titulo": "Estos son los indultos que se han otorgado en Venezuela y su papel en la consolidación de la paz",
-      "link": "https://vtv.com.ve/indultos-en-venezuela-papel-e-consolidacion-de-la-paz/"
+      "titulo": "El indulto presidencial abre las puertas al reencuentro de Venezuela desde la política y la justicia",
+      "link": "https://www.youtube.com/watch?v=Ukc4Ed79UGk"
     },
     {
-      "titulo": "Cómo tramitar visas en línea en Venezuela: Paso a paso en Cancillería Digital",
-      "link": "https://vtv.com.ve/como-tramitar-visas-venezuela-cancilleria-digital/"
+      "titulo": "Gala Futve 2026 reconoce a los jugadores más destacados de la temporada del fútbol nacional",
+      "link": "https://www.youtube.com/watch?v=Wqq7uEt2vLc"
     }
   ],
   "RNV": [
     {
+      "titulo": "Venezuela afianza agenda de cooperación con Asia tras encuentros con India y Corea",
+      "link": "https://rnv.gob.ve/venezuela-afianza-agenda-de-cooperacion-con-asia-tras-e/"
+    },
+    {
+      "titulo": "La Guaira debate ejes económicos y de inversión del Plan Venezuela Renace",
+      "link": "https://rnv.gob.ve/la-guaira-ejes-economicos-inversion-venezuela-renace/"
+    },
+    {
+      "titulo": "Venezuela vive días de reencuentro 🇻🇪🕊️",
+      "link": "https://www.youtube.com/watch?v=2SOjZcsvM90"
+    },
+    {
+      "titulo": "Lágrimas de alegría en cada esquina de Venezuela 🇻🇪🕊️",
+      "link": "https://www.youtube.com/watch?v=x8xy_masHbI"
+    },
+    {
       "titulo": "Asamblea Nacional sanciona Ley Especial de Endeudamiento Anual para 2027",
       "link": "https://rnv.gob.ve/an-sanciona-ley-endeudamiento-anual-2027/"
-    },
-    {
-      "titulo": "Diputada Génesis Garvett: Indultos presidenciales representan un gesto de grandeza política para la reconciliación nacional",
-      "link": "https://rnv.gob.ve/genesis-garvett-indultos-presidenciales-reconciliacion/"
-    },
-    {
-      "titulo": "Venezuela y Rusia revisan acuerdos de cooperación científica y tecnológica",
-      "link": "https://rnv.gob.ve/venezuela-rusia-revisan-cooperacion-cientifica/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez pide al PSUV sumarse al Plan Venezuela Renace",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-pide-psuv-sumarse-plan-venezuela-renace/"
-    },
-    {
-      "titulo": "Venezuela insta a la Unión Europea a excluir de su agenda sanciones contra la presidenta Delcy Rodríguez",
-      "link": "https://rnv.gob.ve/venezuela-insta-a-la-union-europea-a-excluir-de-su-agenda-sanciones-contra-la-presidenta-delcy-rodriguez/"
     }
   ],
   "Radio Mundial": [
+    {
+      "titulo": "China está dispuesta a profundizar cooperación con Brasil en IA, minerales críticos y finanzas",
+      "link": "china-esta-dispuesta-a-profundizar-cooperacion-con-brasil-en-ia-minerales-criticos-y-finanzas/"
+    },
+    {
+      "titulo": "Presidente Lula celebra inicio de la reducción de la jornada laboral",
+      "link": "presidente-lula-celebra-inicio-de-la-reduccion-de-la-jornada-laboral/"
+    },
+    {
+      "titulo": "Oliver Blanco afirma que ningún gobierno extranjero impondrá una fecha de elecciones en Venezuela",
+      "link": "oliver-blanco-afirma-que-ningun-gobierno-extranjero-impondra-una-fecha-de-elecciones-en-venezuela/"
+    },
     {
       "titulo": "Crean comisión para propuestas culturales alternas en Feria Internacional del Sol",
       "link": "crean-comision-para-propuestas-culturales-alternas-en-feria-internacional-del-sol/"
@@ -139,18 +151,6 @@
     {
       "titulo": "Jorge Rodríguez afirma que en Venezuela llegó la hora del perdón tras indulto presidencial",
       "link": "jorge-rodriguez-afirma-llego-hora-del-perdon-indulto-presidencial-repsol/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez lidera encuentro ampliado para consolidar acuerdos laborales en Venezuela",
-      "link": "presidenta-delcy-rodriguez-lidera-encuentro-ampliado-para-consolidar-acuerdos-laborales-en-venezuela/"
-    },
-    {
-      "titulo": "Presidenta ordena acompañamiento social y económico para personas liberadas tras indulto",
-      "link": "presidenta-ordena-acompanamiento-social-y-economico-para-personas-liberadas-tras-indulto/"
-    },
-    {
-      "titulo": "Despliegue cultural y navideño llena de magia al sur de Valencia",
-      "link": "despliegue-cultural-y-navideno-llena-de-magia-al-sur-de-valencia/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Gobierno Nacional anuncia que el oro retenido en el Banco de Inglaterra será destinado a la clase trabajadora",
+      "link": "https://www.mincultura.gob.ve/noticias/gobierno-nacional-anuncia-que-el-oro-retenido-en-el-banco-de-inglaterra-sera-destinado-a-la-clase-trabajadora/"
+    },
+    {
       "titulo": "Fiscal Larry Devoe Márquez: Decreto presidencial de indultos es un paso muy importante para avanzar hacia un proceso de reconciliación nacional",
       "link": "https://www.mincultura.gob.ve/noticias/fiscal-devoe-indultos-paso-reconciliacion-nacional/"
     },
@@ -191,76 +195,72 @@
     {
       "titulo": "Con foros y actividades culturales se conmemora en Zulia el bicentenario de la ruta del reencuentro de Simón Bolívar",
       "link": "https://www.mincultura.gob.ve/noticias/con-foros-y-actividades-culturales-se-conmemora-en-zulia-el-bicentenario-de-la-ruta-del-reencuentro-de-simon-bolivar/"
-    },
-    {
-      "titulo": "Ministerio para la Cultura y Miyamoto evalúan rehabilitación de edificaciones culturales",
-      "link": "https://www.mincultura.gob.ve/noticias/ministerio-para-la-cultura-y-miyamoto-evaluan-rehabilitacion-de-edificaciones-culturales/"
     }
   ],
   "Agencia Xinhua": [
     {
+      "titulo": "Xi afirma que China y Estados Unidos deben seguir comprometidos con su relación constructiva de estabilidad estratégica",
+      "link": "20261216/66d8a5cab8674d72bdc95dbd8820c2dd/c.html"
+    },
+    {
+      "titulo": "China está dispuesta a profundizar cooperación con Brasil en IA, minerales críticos, comunicación satelital y finanzas, dice Xi",
+      "link": "https://spanish.news.cn/20261216/459c2bf67b874198987b09994e21af7c/c.html"
+    },
+    {
+      "titulo": "Presidente cubano rechaza ruptura diplomática anunciada por Colombia",
+      "link": "https://spanish.news.cn/20261216/13123e965841489fa05e4abe2782159a/c.html"
+    },
+    {
+      "titulo": "Diálogo Transpacífico | Confianza política y cooperación son pilares de asociación estratégica China-Nicaragua, dice asesor presidencial nicaragüense",
+      "link": "https://spanish.news.cn/20261216/363dda0e08dd47508f78f9358c6ed4c6/c.html"
+    },
+    {
       "titulo": "Xi se reúne en Miami con presidente francés Macron",
       "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
-    },
-    {
-      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
-      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
-    },
-    {
-      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
-      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
-    },
-    {
-      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
-      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
-    },
-    {
-      "titulo": "La cultura detrás del mensaje de China en el G20",
-      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
     }
   ],
   "RT en Español": [
     {
+      "titulo": "¿Por qué Rusia dedicó años a desarrollar un misil de 200 toneladas que espera nunca lanzar?",
+      "link": "https://actualidad.rt.com/actualidad/643108-rusia-desarrollar-misil-nunca-lanzar"
+    },
+    {
+      "titulo": "¿Qué hay detrás del choque diplomático entre China y Colombia?",
+      "link": "https://actualidad.rt.com/actualidad/643102-colombia-endurece-tono-considera-embajador"
+    },
+    {
+      "titulo": "Por qué la relación de Rusia con Stalin sigue siendo tan complicada",
+      "link": "https://actualidad.rt.com/a-fondo/643136-churchill-truman-tienen-lugar-historia"
+    },
+    {
+      "titulo": "Musk hace una audaz predicción sobre China",
+      "link": "https://actualidad.rt.com/actualidad/643126-musk-hace-audaz-prediccion-china"
+    },
+    {
       "titulo": "\"El derecho internacional es claro\": Nicaragua responde al anuncio de ruptura de relaciones de Colombia",
       "link": "https://actualidad.rt.com/actualidad/643035-derecho-internacional-nicaragua-responder-colombia"
-    },
-    {
-      "titulo": "Enviados presidenciales de EE.UU. facilitarán canje masivo de prisioneros entre Rusia y Ucrania",
-      "link": "https://actualidad.rt.com/actualidad/643033-eeuu-envia-delegados-facilitar-canje"
-    },
-    {
-      "titulo": "¿Qué mensaje envía Rusia a Occidente con el despliegue del Sarmat?",
-      "link": "https://actualidad.rt.com/actualidad/642950-mensaje-envia-rusia-occidente-despliegue-sarmat"
-    },
-    {
-      "titulo": "\"Encontramos otros compradores\": Lavrov explica cómo terminó el acuerdo energético entre Rusia y EE.UU.",
-      "link": "https://actualidad.rt.com/actualidad/643016-encontramos-compradores-lavrov-explica-termino"
-    },
-    {
-      "titulo": "Embajada de China contradice a Petro y revela cómo es la relación de Pekín con De la Espriella",
-      "link": "https://actualidad.rt.com/actualidad/643067-embajada-china-contradice-petro-defiende-relacion"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Venezuela pide a la UE retirar de su agenda las sanciones contra Delcy Rodríguez",
-      "link": "https://www.telesurtv.net/venezuela-ue-retirar-sancion-delcy-rodriguez/"
+      "titulo": "Presidenta (E) de Venezuela lideró firma de contrato de participación productiva con las energéticas Repsol, ONGC y Reliance",
+      "link": "https://www.telesurtv.net/venezuela-pdvsa-repsol-ongc-reliance/"
     },
     {
-      "titulo": "Fiscal general de Venezuela resaltó que el indulto «sienta las bases para la reconciliación»",
-      "link": "https://www.telesurtv.net/fiscal-general-de-venezuela-larry-dovoe-resalto-que-el-indulto-sienta-las-bases-para-la-reconciliacion/"
+      "titulo": "«Progreso social y un hito civilizatorio relevante”: entra en vigor en Brasil la escala laboral 5×2",
+      "link": "https://www.telesurtv.net/progreso-social-brasil-escala-laboral-5x2/"
     },
     {
-      "titulo": "Venezuela: Jorge Rodríguez insta a presidente entrante de España a velar por intereses de su país",
-      "link": "https://www.telesurtv.net/venezuela-jorge-rodriguez-espana/"
+      "titulo": "Chile: un Gobierno distanciado del pueblo avisa que bloqueará bono de emergencia familiar",
+      "link": "https://www.telesurtv.net/chile-gobierno-bloqueara-bono-emergencia/"
     },
     {
-      "titulo": "Más de 32.000 empresas cerraron bajo el Gobierno de Milei en Argentina",
-      "link": "https://www.telesurtv.net/mas-32-mil-empresas-cerraron-argentina-milei/"
+      "titulo": "Canciller de Venezuela destaca importancia de los indultos para la reconciliación nacional",
+      "link": "https://www.telesurtv.net/canciller-venezuela-indultos-reconciliacion/"
     },
     {
-      "titulo": "Para respaldar a quienes han salido en libertad, Delcy Rodríguez solicitó al Programa de Convivencia, al Gabinete Social y al Gabinete Económico medidas de acompañamiento en materia de trabajo, créditos para vivienda, atención social y salud.",
-      "link": "https://www.telesurtv.net/presidenta-venezuela-expediente-indulto/"
+      "titulo": "Gobierno cubano anuncia indulto presidencial para 709 personas",
+      "link": "https://www.telesurtv.net/gobierno-cubano-anuncia-indulto-presidencial-para-709-personas/"
     }
   ],
   "HispanTV": [],
