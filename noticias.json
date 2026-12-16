@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Comunas en Red Digital",
+      "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
+    },
+    {
+      "titulo": "Más de 17 Comunas debaten sobre el papel del Poder Popular en la coyuntura actual",
+      "link": "https://www.comunas.gob.ve/2026/12/15/mas-17-comunas-debaten-sobre-papel-poder-popular-coyuntura-actual/"
+    },
+    {
       "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
       "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
     },
@@ -11,14 +19,6 @@
     {
       "titulo": "Comunas de La Guaira reciben premiación y financiamiento para sus segundos proyectos ganadores de la Consulta Popular del 18 de octubre",
       "link": "https://www.comunas.gob.ve/2026/12/12/comunas-de-la-guaira-reciben-premiacion-y-financiamiento-para-sus-segundos-proyectos-ganadores-de-la-consulta-popular-del-18-de-octubre/"
-    },
-    {
-      "titulo": "Escuela Decolonial Comuna o Nada",
-      "link": "https://www.comunas.gob.ve/decolonial/"
-    },
-    {
-      "titulo": "Sistema de Registro de Consejos Comunales",
-      "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,112 +45,112 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Avanza la construcción de un Código de Cultura por parte de la AN y el MinCultura",
+      "link": "https://www.correodelorinoco.gob.ve/avanza-construccion-codigo-de-cultura-por-parte-de-la-an-y-el-mincultura/"
+    },
+    {
+      "titulo": "Díaz-Canel: Red de sanciones contra Cuba se está convirtiendo en un genocidio del pueblo cubano",
+      "link": "https://www.correodelorinoco.gob.ve/diaz-canel-red-sanciones-contra-cuba-se-esta-convirtiendo-en-un-genocidio-del-pueblo-cubano/"
+    },
+    {
+      "titulo": "La trayectoria de gobernanza en China: una invitación al mundo",
+      "link": "https://www.correodelorinoco.gob.ve/la-trayectoria-de-gobernanza-en-china-una-invitacion-al-mundo/"
+    },
+    {
       "titulo": "IV Juegos Deportivos Paranacionales 2026: Mérida sobresalió en parataekwondo",
       "link": "https://www.correodelorinoco.gob.ve/iv-juegos-deportivos-paranacionales-2026-merida-sobresalio-parataekwondo/"
     },
     {
       "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
-    },
-    {
-      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
-      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
-    },
-    {
-      "titulo": "Paranacionales 2026: Aragua domina a Falcón en el baloncesto sobre silla de ruedas",
-      "link": "https://www.correodelorinoco.gob.ve/paranacionales-2026-aragua-domina-a-falcon-en-el-baloncesto-sobre-silla-de-ruedas/"
-    },
-    {
-      "titulo": "La Fundación Casa del Artista acreditó los Saberes Empíricos de 16 artistas nacionales",
-      "link": "https://www.correodelorinoco.gob.ve/fundacion-casa-del-artista-acredito-los-saberes-empiricos-de-16-artistas-nacionales/"
     }
   ],
   "El Mazo Dando": [
     {
-      "titulo": "14/12/2026 10:57 PM\nVenezuela saluda y felicita a los Gobiernos y Pueblos que integran el ALBA-TCP en su 22º Aniversario",
-      "link": "https://mazo4f.com/venezuela-saluda-y-felicita-a-los-gobiernos-y-pueblos-que-integran-el-alba-tcp-en-su-22-aniversario"
+      "titulo": "15/12/2026 02:58 PMPresidenta Delcy Rodríguez advirtió a Feijóo: No ponga en riesgo las inversiones españolas en Venezuela",
+      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-advirtio-a-feijoo-no-ponga-en-riesgo-las-inversiones-espanolas-en-venezuela"
     },
     {
-      "titulo": "14/12/2026 09:19 PM\nMinistro Cabello: El renacer de Venezuela pasa por la paz, la justicia y el reencuentro nacional",
-      "link": "https://mazo4f.com/ministro-cabello-el-renacer-de-venezuela-pasa-por-la-paz-la-justicia-y-el-reencuentro-nacional"
+      "titulo": "15/12/2026 02:45 PMDelcy Rodríguez: El oro secuestrado por el Banco de Inglaterra es para los trabajadores de Venezuela",
+      "link": "https://mazo4f.com/delcy-rodriguez-el-oro-secuestrado-por-el-banco-de-inglaterra-es-para-los-trabajadores-de-venezuela"
     },
     {
-      "titulo": "14/12/2026 07:24 PM\nPresidenta Delcy Rodríguez firmó indulto que beneficia a más de mil personas por la reconciliación nacional",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-firmo-indulto-que-beneficia-a-mas-de-mil-personas-por-la-reconciliacion-nacional"
+      "titulo": "15/12/2026 02:36 PMPresidenta Rodríguez: Indulto presidencial fue firmado por amor a Venezuela y pensando en el presidente Maduro y Cilia Flores",
+      "link": "https://mazo4f.com/presidenta-rodriguez-indulto-presidencial-fue-firmado-por-amor-a-venezuela"
     },
     {
-      "titulo": "14/12/2026 06:55 PM\nJesús Faría: Crecimiento económico de Venezuela depende de la estabilidad política",
-      "link": "https://mazo4f.com/jesus-faria-crecimiento-economico-de-venezuela-depende-de-la-estabilidad-politica"
+      "titulo": "15/12/2026 11:15 PM\nVenezuela y Rusia revisan acuerdos de cooperación científica-tecnológica",
+      "link": "https://mazo4f.com/venezuela-y-rusia-revisan-acuerdos-de-cooperacion-cientifica-tecnologica"
     },
     {
-      "titulo": "14/12/2026 06:07 PM\nPrimer ministro Modi instó al G20 a aumentar transparencia de las calificaciones crediticias internacionales",
-      "link": "https://mazo4f.com/primer-ministro-modi-insto-al-g20-a-aumentar-transparencia-de-las-calificaciones-crediticias-internacionales"
+      "titulo": "15/12/2026 11:13 PM\nPlan Venezuela Alimenta distribuye 22 toneladas a más de siete mil familias del Zulia",
+      "link": "https://mazo4f.com/plan-venezuela-alimenta-distribuye-22-toneladas-a-mas-de-siete-mil-familias-del-zulia"
     }
   ],
   "VTV": [
     {
-      "titulo": "Delcy y Jorge Rodríguez conquistan III Torneo de Tenis de Mesa Venezuela Renace en dobles mixtos",
-      "link": "https://vtv.com.ve/delcy-jorge-rodriguez-conquistan-torneo-tenis-mesa-dobles-mixtos/"
+      "titulo": "Presidenta Rodríguez ordena acompañamiento social y económico para personas liberadas tras indulto",
+      "link": "https://vtv.com.ve/presidenta-rodriguez-ordena-acompanamiento-social-y-economico-liberadas-indulto/"
     },
     {
-      "titulo": "Convocatoria abierta: XXII Premio Internacional de Novela Rómulo Gallegos 2027",
-      "link": "https://www.youtube.com/watch?v=OrItaPFv8UQ"
+      "titulo": "Delcy Rodríguez: El PSUV no es solo una maquinaria electoral, es una estructura política que expresa el sentir del pueblo",
+      "link": "https://vtv.com.ve/delcy-rodriguez-el-psuv-no-es-solo-una-maquinaria-electoral-es-una-estructura-politica-que-expresa-el-sentir-del-pueblo/"
     },
     {
-      "titulo": "Leyendas del béisbol de Venezuela y Dominicana hicieron vibrar el Monumental",
-      "link": "https://www.youtube.com/watch?v=jdaZW7iX5Ao"
+      "titulo": "Venezuela reafirma disposición de construir nueva etapa diplomática con la UE basada en el respeto mutuo",
+      "link": "https://vtv.com.ve/venezuela-reafirma-disposicion-construir-etapa-diplomatica-ue/"
     },
     {
-      "titulo": "Gobierno nacional impulsa estabilización de los servicios públicos en todo el territorio nacional",
-      "link": "https://vtv.com.ve/gobierno-impulsa-estabilizacion-servicios-publicos-territorio-nacional/"
+      "titulo": "Estos son los indultos que se han otorgado en Venezuela y su papel en la consolidación de la paz",
+      "link": "https://vtv.com.ve/indultos-en-venezuela-papel-e-consolidacion-de-la-paz/"
     },
     {
-      "titulo": "Despliegue nacional garantiza atención médica especializada a abuelos y abuelas de la patria",
-      "link": "https://vtv.com.ve/abuelos-abuelas-reciben-atencion-medica-gratuita/"
+      "titulo": "Cómo tramitar visas en línea en Venezuela: Paso a paso en Cancillería Digital",
+      "link": "https://vtv.com.ve/como-tramitar-visas-venezuela-cancilleria-digital/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Venezuela conmemora tres años de la Declaración Conjunta de Argyle y ratifica el Acuerdo de Ginebra",
-      "link": "https://rnv.gob.ve/declaracion-conjunta-de-argyle-acuerdo-de-ginebra/"
+      "titulo": "Asamblea Nacional sanciona Ley Especial de Endeudamiento Anual para 2027",
+      "link": "https://rnv.gob.ve/an-sanciona-ley-endeudamiento-anual-2027/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez expresa solidaridad con China tras sismo en la provincia de Gansu",
-      "link": "https://rnv.gob.ve/presidenta-delcy-rodriguez-expresa-solidaridad-con-chin/"
+      "titulo": "Diputada Génesis Garvett: Indultos presidenciales representan un gesto de grandeza política para la reconciliación nacional",
+      "link": "https://rnv.gob.ve/genesis-garvett-indultos-presidenciales-reconciliacion/"
     },
     {
-      "titulo": "Canciller Oliver Blanco destaca indultos como paso para reconciliación nacional",
-      "link": "https://rnv.gob.ve/canciller-oliver-blanco-destaca-indultos-reconciliacion/"
+      "titulo": "Venezuela y Rusia revisan acuerdos de cooperación científica y tecnológica",
+      "link": "https://rnv.gob.ve/venezuela-rusia-revisan-cooperacion-cientifica/"
     },
     {
-      "titulo": "Diputado Arreaza destaca inclusión de efectivos militares en decretos de indulto hacia la reconciliación nacional",
-      "link": "https://rnv.gob.ve/arreaza-inclusion-militares-decretos-indulto-venezuela/"
+      "titulo": "Presidenta Delcy Rodríguez pide al PSUV sumarse al Plan Venezuela Renace",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-pide-psuv-sumarse-plan-venezuela-renace/"
     },
     {
-      "titulo": "El Gobierno Nacional es el único interlocutor válido para garantizar inversiones en el país",
-      "link": "https://rnv.gob.ve/diosdado-cabello-gobierno-unico-garante-inversiones/"
+      "titulo": "Venezuela insta a la Unión Europea a excluir de su agenda sanciones contra la presidenta Delcy Rodríguez",
+      "link": "https://rnv.gob.ve/venezuela-insta-a-la-union-europea-a-excluir-de-su-agenda-sanciones-contra-la-presidenta-delcy-rodriguez/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "En el Municipio Antolín del Campo celebran programa cultural navideño con música y danza",
-      "link": "en-el-municipio-antolin-del-campo-celebran-programa-cultural-navideno-con-musica-y-danza/"
+      "titulo": "Crean comisión para propuestas culturales alternas en Feria Internacional del Sol",
+      "link": "crean-comision-para-propuestas-culturales-alternas-en-feria-internacional-del-sol/"
     },
     {
-      "titulo": "Artistas y docentes culturales del Zulia reciben certificados de saberes",
-      "link": "artistas-y-docentes-culturales-del-zulia-reciben-certificados-de-saberes/"
+      "titulo": "Jorge Rodríguez afirma que en Venezuela llegó la hora del perdón tras indulto presidencial",
+      "link": "jorge-rodriguez-afirma-llego-hora-del-perdon-indulto-presidencial-repsol/"
     },
     {
-      "titulo": "Jornada de registro civil beneficia a comuna El Arañero de Sabaneta",
-      "link": "jornada-de-registro-civil-beneficia-a-comuna-el-aranero-de-sabaneta/"
+      "titulo": "Presidenta Delcy Rodríguez lidera encuentro ampliado para consolidar acuerdos laborales en Venezuela",
+      "link": "presidenta-delcy-rodriguez-lidera-encuentro-ampliado-para-consolidar-acuerdos-laborales-en-venezuela/"
     },
     {
-      "titulo": "Delcy Rodríguez firma el indulto más grande de la historia: alrededor de 1.200 personas beneficiadas",
-      "link": "jefa-de-estado-firma-decreto-indulto-presidencial-venezuela/"
+      "titulo": "Presidenta ordena acompañamiento social y económico para personas liberadas tras indulto",
+      "link": "presidenta-ordena-acompanamiento-social-y-economico-para-personas-liberadas-tras-indulto/"
     },
     {
-      "titulo": "Juan José Ramírez evalúa balance nacional del servicio hídrico junto a Hidroven y VenApp",
-      "link": "juan-jose-ramirez-evalua-balance-nacional-servicio-hidrico-hidroven-venapp/"
+      "titulo": "Despliegue cultural y navideño llena de magia al sur de Valencia",
+      "link": "despliegue-cultural-y-navideno-llena-de-magia-al-sur-de-valencia/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Fiscal Larry Devoe Márquez: Decreto presidencial de indultos es un paso muy importante para avanzar hacia un proceso de reconciliación nacional",
+      "link": "https://www.mincultura.gob.ve/noticias/fiscal-devoe-indultos-paso-reconciliacion-nacional/"
+    },
+    {
       "titulo": "MPPC y Asamblea Nacional trabajan en la definición del Código de Cultura",
       "link": "https://www.mincultura.gob.ve/noticias/mppc-y-asamblea-nacional-trabajan-en-la-definicion-del-codigo-de-cultura/"
     },
@@ -191,10 +195,6 @@
     {
       "titulo": "Ministerio para la Cultura y Miyamoto evalúan rehabilitación de edificaciones culturales",
       "link": "https://www.mincultura.gob.ve/noticias/ministerio-para-la-cultura-y-miyamoto-evaluan-rehabilitacion-de-edificaciones-culturales/"
-    },
-    {
-      "titulo": "María Calcaño: la voz íntima de una mujer que abrió paso a la modernidad poética en Venezuela",
-      "link": "https://www.mincultura.gob.ve/noticias/maria-calcano-la-voz-intima-de-una-mujer-que-abrio-paso-a-la-modernidad-poetica-en-venezuela/"
     }
   ],
   "Agencia Xinhua": [
@@ -221,46 +221,46 @@
   ],
   "RT en Español": [
     {
-      "titulo": "Trump señala en el G20 a Zelenski como el principal obstáculo para la paz, y no a Rusia",
-      "link": "https://actualidad.rt.com/actualidad/642872-trump-senala-g20-zelenski-principal"
+      "titulo": "\"El derecho internacional es claro\": Nicaragua responde al anuncio de ruptura de relaciones de Colombia",
+      "link": "https://actualidad.rt.com/actualidad/643035-derecho-internacional-nicaragua-responder-colombia"
     },
     {
-      "titulo": "\"Siempre tendrán discrepancias\": el afán de aislar a Rusia abre nuevas grietas en Europa",
-      "link": "https://actualidad.rt.com/actualidad/642720-afan-aislar-rusia-abre-nuevas-grietas-europa"
+      "titulo": "Enviados presidenciales de EE.UU. facilitarán canje masivo de prisioneros entre Rusia y Ucrania",
+      "link": "https://actualidad.rt.com/actualidad/643033-eeuu-envia-delegados-facilitar-canje"
     },
     {
-      "titulo": "Todo sobre la cumbre del G20 con participación de Rusia (MINUTO A MINUTO)",
-      "link": "https://actualidad.rt.com/actualidad/642667-arranca-cumbre-g20-participacion-rusia"
+      "titulo": "¿Qué mensaje envía Rusia a Occidente con el despliegue del Sarmat?",
+      "link": "https://actualidad.rt.com/actualidad/642950-mensaje-envia-rusia-occidente-despliegue-sarmat"
     },
     {
-      "titulo": "Como satélites en la estratosfera: China revela sus drones solares CHT-7 y CHT-80 (VIDEO)",
-      "link": "https://actualidad.rt.com/actualidad/642749-estratosfera-china-drones-exposicion"
+      "titulo": "\"Encontramos otros compradores\": Lavrov explica cómo terminó el acuerdo energético entre Rusia y EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/643016-encontramos-compradores-lavrov-explica-termino"
     },
     {
-      "titulo": "Delcy Rodríguez firma \"el indulto más grande de la historia\" de Venezuela",
-      "link": "https://actualidad.rt.com/actualidad/642847-delcy-rodriguez-firmar-indulto-mas-grande-historia"
+      "titulo": "Embajada de China contradice a Petro y revela cómo es la relación de Pekín con De la Espriella",
+      "link": "https://actualidad.rt.com/actualidad/643067-embajada-china-contradice-petro-defiende-relacion"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Gobierno de Colombia rompe relaciones con Cuba y Nicaragua",
-      "link": "https://www.telesurtv.net/gobierno-de-colombia-rompe-relaciones-con-cuba-y-nicaragua/"
+      "titulo": "Venezuela pide a la UE retirar de su agenda las sanciones contra Delcy Rodríguez",
+      "link": "https://www.telesurtv.net/venezuela-ue-retirar-sancion-delcy-rodriguez/"
     },
     {
-      "titulo": "Sheinbaum pide ante el G20 respeto a la autodeterminación de los pueblos",
-      "link": "https://www.telesurtv.net/sheinbaum-pide-a-las-potencias-ante-el-g20-respetar-la-autodeterminacion-de-los-pueblos/"
+      "titulo": "Fiscal general de Venezuela resaltó que el indulto «sienta las bases para la reconciliación»",
+      "link": "https://www.telesurtv.net/fiscal-general-de-venezuela-larry-dovoe-resalto-que-el-indulto-sienta-las-bases-para-la-reconciliacion/"
     },
     {
-      "titulo": "Arreaza destaca indulto presidencial como hito histórico para la convivencia en Venezuela",
-      "link": "https://www.telesurtv.net/arreaza-indulto-hito-convivencia-venezuela/"
+      "titulo": "Venezuela: Jorge Rodríguez insta a presidente entrante de España a velar por intereses de su país",
+      "link": "https://www.telesurtv.net/venezuela-jorge-rodriguez-espana/"
     },
     {
-      "titulo": "Venezuela despliega prevención temprana ante pico de El Niño y transición climática",
-      "link": "https://www.telesurtv.net/venezuela-prevencion-temprana-el-nino/"
+      "titulo": "Más de 32.000 empresas cerraron bajo el Gobierno de Milei en Argentina",
+      "link": "https://www.telesurtv.net/mas-32-mil-empresas-cerraron-argentina-milei/"
     },
     {
-      "titulo": "«Estamos ante el indulto más grande de la historia y es del tamaño del nivel de reconciliación y amor que amerita Venezuela», expresó Delcy Rodríguez al anunciar el beneficio para más de 1.000 personas, incluidas más de 300 privadas de libertad.",
-      "link": "https://www.telesurtv.net/presidenta-delcy-rodriguez-indulto/"
+      "titulo": "Para respaldar a quienes han salido en libertad, Delcy Rodríguez solicitó al Programa de Convivencia, al Gabinete Social y al Gabinete Económico medidas de acompañamiento en materia de trabajo, créditos para vivienda, atención social y salud.",
+      "link": "https://www.telesurtv.net/presidenta-venezuela-expediente-indulto/"
     }
   ],
   "HispanTV": [],
