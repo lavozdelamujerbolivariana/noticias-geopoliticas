@@ -1,6 +1,10 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
+      "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
+    },
+    {
       "titulo": "Mérida: Poder Popular del municipio Miranda renueva vocerías del Consejo Comunal Libertadores de América",
       "link": "https://www.comunas.gob.ve/2026/12/16/merida-poder-popular-del-municipio-miranda-renueva-vocerias-del-consejo-comunal-libertadores-de-america/"
     },
@@ -15,13 +19,17 @@
     {
       "titulo": "Comunas en Red Digital",
       "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
-    },
-    {
-      "titulo": "Más de 17 Comunas debaten sobre el papel del Poder Popular en la coyuntura actual",
-      "link": "https://www.comunas.gob.ve/2026/12/15/mas-17-comunas-debaten-sobre-papel-poder-popular-coyuntura-actual/"
     }
   ],
   "Mippci Medios Comunitarios": [
+    {
+      "titulo": "Corpoelec atiende 2.221 reportes de 1×10 del Buen Gobierno en Portuguesa",
+      "link": "https://mippci.gob.ve/corpoelec-atiende-2-221-reportes-de-1x10-del-buen-gobierno-en-portuguesa/"
+    },
+    {
+      "titulo": "Realizan más de 60 jornadas sociales integrales en 16 comunas de Carabobo",
+      "link": "https://mippci.gob.ve/realizan-mas-de-60-jornadas-sociales-integrales-en-16-comunas-de-carabobo/"
+    },
     {
       "titulo": "Plan Nacional de Salud Cardiológica entregó 200 marcapasos en Bolívar durante 2026",
       "link": "https://mippci.gob.ve/plan-nacional-de-salud-cardiologica-entrego-200-marcapasos-en-bolivar-durante-2026/"
@@ -33,17 +41,17 @@
     {
       "titulo": "Entregan 410 ayudas sociales, técnicas y productivas en Nueva Esparta",
       "link": "https://mippci.gob.ve/entregan-410-ayudas-sociales-tecnicas-y-productivas-en-nueva-esparta/"
-    },
-    {
-      "titulo": "Realizan Pregón de la Feria Internacional del Sol en Mérida este viernes",
-      "link": "https://mippci.gob.ve/realizan-pregon-de-la-feria-internacional-del-sol-en-merida-este-viernes/"
-    },
-    {
-      "titulo": "Jornada Venezuela Alimenta beneficia 7.600 familias en Cojedes",
-      "link": "https://mippci.gob.ve/jornada-venezuela-alimenta-7-600-familias-cojedes/"
     }
   ],
   "Correo del Orinoco": [
+    {
+      "titulo": "Ministerio de Cultura invita a descargar aplicación «Leer con el Libertador»",
+      "link": "https://www.correodelorinoco.gob.ve/ministerio-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador/"
+    },
+    {
+      "titulo": "Clara Fuentes competirá en los IV Juegos Deportivos Paranacionales 2026.",
+      "link": "https://www.correodelorinoco.gob.ve/clara-fuentes-competira-iv-juegos-deportivos-paranacionales-2026/"
+    },
     {
       "titulo": "Venezuela y Brasil avanzan en agenda de trabajo sobre transformación digital",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-brasil-avanzan-en-agenda-de-trabajo-sobre-transformacion-digital/"
@@ -55,39 +63,43 @@
     {
       "titulo": "Gobierno Nacional abre convocatoria para financiar proyectos de investigación estratégica en 2027",
       "link": "https://www.correodelorinoco.gob.ve/gobierno-nacional-abre-convocatoria-financiar-proyectos-de-investigacion-estrategica-en-2027/"
-    },
-    {
-      "titulo": "Inicia quinto ciclo de diálogo entre el Gobierno nacional y exdiputados de la AN 2015",
-      "link": "https://www.correodelorinoco.gob.ve/inicia-quinto-ciclo-de-dialogo-entre-el-gobierno-nacional-y-exdiputados-de-la-an-2015/"
-    },
-    {
-      "titulo": "Repsol ratifica compromiso con Venezuela y proyecta ampliar inversiones para impulsar la producción petrolera",
-      "link": "https://www.correodelorinoco.gob.ve/repsol-ratifica-compromiso-con-venezuela-y-proyecta-ampliar-inversiones-para-impulsar-la-produccion-petrolera/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "17/12/2026 08:21 PM\nPresidenta Delcy Rodríguez invita al Pueblo a visitar la Casa Natal del Libertador integralmente recuperada",
+      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-invita-al-pueblo-a-visitar-la-casa-natal-del-libertador-integralmente-recuperada"
+    },
+    {
+      "titulo": "17/12/2026 01:23 PMJefa de Estado: Bolívar siempre, en cada paso de nuestra historia, marca el rumbo",
+      "link": "https://mazo4f.com/jefa-de-estado-bolivar-siempre-en-cada-paso-de-nuestra-historia-marca-el-rumbo"
+    },
+    {
+      "titulo": "18/12/2026 09:54 AM\nMinisterio de Cultura invita a descargar aplicación \"Leer con el Libertador\"",
+      "link": "https://mazo4f.com/ministerio-de-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador"
+    },
+    {
+      "titulo": "18/12/2026 09:53 AM\nJosé Rafael Pocaterra: Maestro del realismo mágico en Venezuela (+natalicio)",
+      "link": "https://mazo4f.com/jose-rafael-pocaterra-maestro-del-realismo-magico-en-venezuela-natalicio-346583"
+    },
+    {
       "titulo": "16/12/2026 10:28 PMVenezuela extiende sus felicitaciones al primer ministro de Dominica, Roosevelt Skerrit por su victoria electoral",
       "link": "https://mazo4f.com/venezuela-extiende-sus-felicitaciones-al-primer-ministro-de-dominica-roosevelt-skerrit-por-su-victoria-electoral"
-    },
-    {
-      "titulo": "16/12/2026 10:10 PMPresidenta Delcy Rodríguez: Fortalecer nuestro Sistema Eléctrico Nacional es una prioridad",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-fortalecer-nuestro-sistema-electrico-nacional-es-una-prioridad"
-    },
-    {
-      "titulo": "16/12/2026 07:51 PMANZOÁTEGUI - BARCELONA / Pueblo anzoatiguense marchó por la paz  (+Fotos)",
-      "link": "https://mazo4f.com/anzoategui-barcelona-pueblo-anzoatiguense-marcho-por-la-paz-fotos"
-    },
-    {
-      "titulo": "17/12/2026 10:20 AM\nGobierno Bolivariano conmemoró 196 años del paso a la inmortalidad del Libertador",
-      "link": "https://mazo4f.com/gobierno-bolivariano-conmemoro-196-anos-del-paso-a-la-inmortalidad-del-libertador"
-    },
-    {
-      "titulo": "17/12/2026 08:11 AM\nCompañía Nacional de Danza presentará \"Tiempos de Amor y Bondad\" el 19 de diciembre",
-      "link": "https://mazo4f.com/compania-nacional-de-danza-presentara-tiempos-de-amor-y-bondad-el-19-de-diciembre"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Delcy Rodríguez: Hoy en Venezuela vivimos horas de perdón",
+      "link": "https://vtv.com.ve/delcy-rodriguez-hoy-en-venezuela-vivimos-horas-de-perdon/"
+    },
+    {
+      "titulo": "Indultos apuestan por la unión y entendimiento entre sectores políticos en Venezuela",
+      "link": "https://www.youtube.com/watch?v=OH_WJvZvSf8"
+    },
+    {
+      "titulo": "Politólogo Walter Ortíz: Indultos en Venezuela constituyen un nuevo momento de paz y unión familiar",
+      "link": "https://www.youtube.com/watch?v=MLNZA3i5wa0"
+    },
     {
       "titulo": "Venezuela felicita a Roosevelt Skerrit por su victoria electoral en Dominica y ratifica alianza bilateral",
       "link": "https://vtv.com.ve/venezuela-felicita-skerrit-victoria-electoral-dominica-alianza/"
@@ -95,62 +107,50 @@
     {
       "titulo": "Venezuela conmemora 196 años de la siembra de El Libertador Simón Bolívar",
       "link": "https://vtv.com.ve/venezuela-conmemora-196-siembra-libertador/"
-    },
-    {
-      "titulo": "Analista Jesús David Rojas: El indulto busca reconciliar, pero exige reconocer la historia",
-      "link": "https://vtv.com.ve/analista-jesus-david-rojas-el-indulto-busca-reconciliar-pero-exige-reconocer-la-historia/"
-    },
-    {
-      "titulo": "Interpretar a Simón Bolívar destaca grandes emociones y legado que dejó en Venezuela",
-      "link": "https://vtv.com.ve/interpretar-bolivar-emociones-legado-dejo-venezuela/"
-    },
-    {
-      "titulo": "Jefa de Estado: Podemos crear una conciencia distinta sobre el perdón y el reconocimiento del otro",
-      "link": "https://vtv.com.ve/jefa-de-estado-podemos-crear-una-conciencia-distinta-sobre-el-perdon-y-el-reconocimiento-del-otro/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Presidenta Delcy Rodríguez: «Fortalecer nuestro Sistema Eléctrico Nacional es una prioridad»",
-      "link": "https://rnv.gob.ve/corpoelec-karpowership-barcazas-generacion-electrica/"
+      "titulo": "Asamblea Nacional convoca a sesión extraordinaria este viernes para debatir dos proyectos de ley en materia tributaria",
+      "link": "https://rnv.gob.ve/asamblea-nacional-debatira-leyes-tributarias/"
     },
     {
-      "titulo": "Inicia quinto ciclo de diálogo entre la Asamblea Nacional de 2015 y el Gobierno",
-      "link": "https://rnv.gob.ve/inicia-quinto-ciclo-mesa-de-dialogo/"
+      "titulo": "Presidenta Rodríguez: Venezuela construye futuro con el ejemplo de Simón Bolívar",
+      "link": "https://rnv.gob.ve/venezuela-construye-futuro-ejemplo-simon-bolivar/"
     },
     {
-      "titulo": "Honran al Libertador en el Panteón Nacional a 196 años de su partida",
-      "link": "https://rnv.gob.ve/honran-al-libertador-en-el-panteon-nacional-a-196-anos/"
+      "titulo": "Embajador Maniglia destaca convenios de Venezuela en materia de hidrocarburos",
+      "link": "https://rnv.gob.ve/maniglia-acuerdos-hidrocarburos-ecopetrol/"
     },
     {
-      "titulo": "Llegan repuestos a Termozulia para sumar 600 megavatios al Sistema Eléctrico Nacional",
-      "link": "https://rnv.gob.ve/llegan-repuestos-a-termozulia-para-sumar-600-megavatio/"
+      "titulo": "OPS destaca avances sanitarios en las Américas y cooperación ante emergencias en Venezuela",
+      "link": "https://rnv.gob.ve/ops-destaca-avances-sanitarios-apoyo-venezuela/"
     },
     {
-      "titulo": "Corpoelec y Karpowership acuerdan incorporar 200 MW al Sistema Eléctrico Nacional",
-      "link": "https://rnv.gob.ve/corpoelec-y-karpowership-acuerdan-incorporar-200-mw-al/"
+      "titulo": "Venezuela lidera crecimiento económico regional en 2026",
+      "link": "https://rnv.gob.ve/venezuela-lidera-crecimiento-economico-regional-2026/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
-      "link": "plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-del-rubro-en-nueve-estados-del-pais/"
+      "titulo": "Concejo Municipal de San Francisco celebra 17 años de la Policía Nacional Bolivariana",
+      "link": "concejo-municipal-de-san-francisco-celebra-17-anos-de-la-policia-nacional-bolivariana/"
     },
     {
-      "titulo": "Jefa de Estado destaca vía redes sociales acuerdos entre Corpoelec y Karpowership",
-      "link": "delcy-rodriguez-destaca-redes-sociales-acuerdos-corpoelec-karpowership/"
+      "titulo": "Venezuela y Brasil amplían cooperación tecnológica para impulsar la transformación digital pública",
+      "link": "venezuela-y-brasil-amplian-cooperacion-tecnologica-para-impulsar-la-transformacion-digital-publica/"
     },
     {
-      "titulo": "Diosdado Cabello destaca en Anzoátegui que la paz une a Venezuela",
-      "link": "diosdado-cabello-anzoategui-paz-une-venezolanos-delcy-rodriguez-psuv/"
+      "titulo": "Venezuela y Egipto trazan hoja de ruta de cooperación estratégica en II Reunión de Consultas Políticas",
+      "link": "venezuela-y-egipto-trazan-hoja-de-ruta-de-cooperacion-estrategica-en-ii-reunion-de-consultas-politicas/"
     },
     {
-      "titulo": "Gobierno nacional y AN de 2015 inician quinto ciclo de conversaciones en Venezuela",
-      "link": "gobierno-nacional-an-2015-quinto-ciclo-conversaciones-dialogo-venezuela/"
+      "titulo": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
+      "link": "ley-de-presupuesto-2027-refuerza-garantias-economicas-modernizacion-tributaria-y-proteccion-social/"
     },
     {
-      "titulo": "Presidenta anuncia nuevas designaciones en el equipo de Gobierno nacional",
-      "link": "presidenta-anuncia-nuevas-designaciones-en-el-equipo-de-gobierno-nacional/"
+      "titulo": "Pueblos indígenas y afrodescendientes cuentan con oficina SAOI en el municipio Tulio Febres Cordero",
+      "link": "pueblos-indigenas-y-afrodescendientes-cuentan-con-oficina-saoi-en-el-municipio-tulio-febres-cordero/"
     }
   ],
   "La Radio del Sur": [
@@ -199,49 +199,61 @@
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Momentos en acción | Momentos del presidente Xi en la cumbre del G20",
-      "link": "https://spanish.news.cn/20261217/b2feda096d90479f856e6b1dd19f9029/c.html"
+      "titulo": "Xi se reúne en Miami con presidente francés Macron",
+      "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
     },
     {
-      "titulo": "Trenes turísticos procedentes de diversas partes de China se dan cita en Harbin para mostrar características culturales locales",
-      "link": "https://spanish.news.cn/20261217/9d7dc8be8a0b4c519f414ffe562a10ec/c.html"
+      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
+      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
     },
     {
-      "titulo": "China y Nicaragua impulsan intercambio mediático por quinto aniversario de restablecimiento de relaciones diplomáticas",
-      "link": "https://spanish.news.cn/20261217/fbb55098b8bd4938bf2177dd60c8c98f/c.html"
+      "titulo": "La cultura detrás del mensaje de China en el G20",
+      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
     },
     {
-      "titulo": "Perú recupera más de 500 bienes culturales repatriados desde seis países",
-      "link": "https://spanish.news.cn/20261217/e28d8050b54d4c32b8afac1adfa7ab14/c.html"
+      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
+      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
     },
     {
-      "titulo": "Especial: \"El Cascanueces\" llega a su temporada 30 en Venezuela",
-      "link": "20261217/a6f42fc764c24c93a1c7d324de4bdaca/c.html"
+      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "Ministro de Defensa ruso: la OTAN se prepara para una guerra con Rusia a comienzos de la década de 2030",
-      "link": "https://actualidad.rt.com/actualidad/643345-ministro-defensa-rusia-otan-guerra-decada-2030"
+      "titulo": "Jefe militar ruso: OTAN podría concentrar hasta 300.000 soldados en un mes cerca de las fronteras de Rusia",
+      "link": "https://actualidad.rt.com/actualidad/643502-jefe-mayor-ruso-advierte-otan"
     },
     {
-      "titulo": "Putin se dirige a Occidente: \"No provoquen a Rusia\"",
-      "link": "https://actualidad.rt.com/actualidad/643355-putin-dirige-occidente-provoquen-rusia"
+      "titulo": "Putin aumenta el número de efectivos en las Fuerzas Armadas de Rusia",
+      "link": "https://actualidad.rt.com/actualidad/643459-putin-aumenta-numero-efectivos-fuerzas"
     },
     {
-      "titulo": "\"Han surgido nuevos miembros de la OTAN\": Putin anuncia qué medidas tomará Rusia",
-      "link": "https://actualidad.rt.com/actualidad/643348-surgir-nuevos-miembros-otan-medidas-tomar-putin"
+      "titulo": "Jefe del Estado Mayor ruso: EE.UU. apuesta por la formación de gobiernos controlados en América Latina",
+      "link": "https://actualidad.rt.com/actualidad/643503-estado-mayor-ruso-eeuu-america-latina"
     },
     {
-      "titulo": "Bonos panda: el hito sin precedentes que acerca a Brasil con China",
-      "link": "https://actualidad.rt.com/actualidad/643303-bonos-panda-hito-precedentes-sella-brasil-china"
+      "titulo": "\"Permanece inconmovible\": Europa intenta persuadir a Trump sobre Rusia y fracasa",
+      "link": "https://actualidad.rt.com/actualidad/643449-perdida-tiempo-europa-persuadir-trump"
     },
     {
-      "titulo": "¿Por qué Rusia dedicó años a desarrollar un misil de 200 toneladas que espera nunca lanzar?",
-      "link": "https://actualidad.rt.com/actualidad/643108-rusia-desarrollar-misil-nunca-lanzar"
+      "titulo": "¿Por qué Latinoamérica juega un rol crucial en la conmemoración del Día Internacional del Migrante?",
+      "link": "https://actualidad.rt.com/actualidad/643026-latinoamerica-jugo-rol-crucial-conmemorar-migrante"
     }
   ],
   "Telesur": [
+    {
+      "titulo": "Presidente de Cuba supervisa preparación para la defensa con participación popular",
+      "link": "https://www.telesurtv.net/presidente-cuba-defensa-participacion-popular/"
+    },
+    {
+      "titulo": "Pareja presidencial de Venezuela presenta pruebas de inmunidad soberana durante audiencia en Nueva York",
+      "link": "https://www.telesurtv.net/pareja-presidencial-venezuela-inmunidad/"
+    },
+    {
+      "titulo": "Congreso de Brasil aprueba presupuesto 2027 respaldado por Gobierno de Lula",
+      "link": "https://www.telesurtv.net/congreso-brasil-aprueba-presupuesto-2027-respaldado-por-lula/"
+    },
     {
       "titulo": "Parlamento cubano debate leyes para impulsar las transformaciones económicas y sociales",
       "link": "https://www.telesurtv.net/parlamento-cuban-transformaciones-economicas/"
@@ -249,18 +261,6 @@
     {
       "titulo": "Presidente Maduro y Cilia Flores comparecerán este jueves ante nueva jueza en EE.UU.",
       "link": "https://www.telesurtv.net/presidente-maduro-cilia-flores-jueza-eeuu/"
-    },
-    {
-      "titulo": "Venezuela reporta exportación mensual de 22 millones de barriles de petróleo",
-      "link": "https://www.telesurtv.net/venezuela-exportacion-mensual-22-millones-barriles-petroleo/"
-    },
-    {
-      "titulo": "Venezuela y Türkiye firman acuerdos para optimizar el Sistema Eléctrico Nacional",
-      "link": "https://www.telesurtv.net/venezuela-turkiye-acuerdos-sistema-electrico/"
-    },
-    {
-      "titulo": "Rusia promete garantizar seguridad de Kaliningrado ante hostilidad de Occidente",
-      "link": "https://www.telesurtv.net/rusia-seguridad-kaliningrado-occidente/"
     }
   ],
   "HispanTV": [],
