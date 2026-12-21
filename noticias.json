@@ -45,27 +45,35 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Venezuela establece alianzas internacionales para reconstruir zonas afectadas por el doble sismo",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-establece-alianzas-internacionales-para-reconstruir-zonas-afectadas-por-el-doble-sismo/"
+    },
+    {
+      "titulo": "Venezuela retornará al sistema de preferencias arancelarias de la UE desde enero de 2027",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-retornara-al-sistema-de-preferencias-arancelarias-de-la-ue-desde-enero-de-2027/"
+    },
+    {
+      "titulo": "Delegación venezolana participó en la II Olimpiada Internacional de Nanotecnología",
+      "link": "https://www.correodelorinoco.gob.ve/delegacion-venezolana-participo-ii-olimpiada-internacional-de-nanotecnologia/"
+    },
+    {
+      "titulo": "Advierte China: EEUU debe poner fin de inmediato a las amenazas de uso de la fuerza contra Cuba",
+      "link": "https://www.correodelorinoco.gob.ve/advierte-china-eeuu-debe-poner-fin-de-inmediato-a-las-amenazas-de-uso-de-la-fuerza-contra-cuba/"
+    },
+    {
       "titulo": "Gobierno Nacional abre convocatoria para financiar proyectos de investigación estratégica en 2027",
       "link": "https://www.correodelorinoco.gob.ve/gobierno-nacional-abre-convocatoria-financiar-proyectos-de-investigacion-estrategica-en-2027/"
-    },
-    {
-      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
-      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
-    },
-    {
-      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
-    },
-    {
-      "titulo": "Ministerio de Cultura invita a descargar aplicación «Leer con el Libertador»",
-      "link": "https://www.correodelorinoco.gob.ve/ministerio-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador/"
-    },
-    {
-      "titulo": "Clara Fuentes competirá en los IV Juegos Deportivos Paranacionales 2026.",
-      "link": "https://www.correodelorinoco.gob.ve/clara-fuentes-competira-iv-juegos-deportivos-paranacionales-2026/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "21/12/2026 02:57 PM\nDiosdado Cabello: ¡Venezuela está en paz y tranquilidad!",
+      "link": "https://mazo4f.com/diosdado-cabello-venezuela-esta-en-paz-y-tranquilidad"
+    },
+    {
+      "titulo": "20/12/2026 11:04 AMPresidenta Rodríguez felicitó a la Policía Nacional Bolivariana por su 17.º aniversario",
+      "link": "https://mazo4f.com/presidenta-rodriguez-felicito-a-la-policia-nacional-bolivariana-por-su-17-aniversario"
+    },
     {
       "titulo": "19/12/2026 11:42 PM\nPresidenta Rodríguez: Queremos que el mundo conozca las maravillas turísticas de Venezuela",
       "link": "https://mazo4f.com/presidenta-rodriguez-queremos-que-el-mundo-conozca-las-maravillas-turisticas-de-venezuela"
@@ -77,17 +85,21 @@
     {
       "titulo": "20/12/2026 08:03 AM\nAristóbulo Istúriz: El Profe de la Revolución Bolivariana (+natalicio)",
       "link": "https://mazo4f.com/aristobulo-isturiz-el-profe-de-la-revolucion-bolivariana-natalicio-346634"
-    },
-    {
-      "titulo": "19/12/2026 10:13 AM\nVenezuela y agencias de la ONU impulsan reintegración sostenible",
-      "link": "https://mazo4f.com/venezuela-y-agencias-de-la-onu-impulsan-reintegracion-sostenible"
-    },
-    {
-      "titulo": "19/12/2026 09:26 AM\nViceministro Pimentel presentó en Egipto el Plan Venezuela Renace y nueva agenda de cooperación económica",
-      "link": "https://mazo4f.com/viceministro-pimentel-presento-en-egipto-el-plan-venezuela-renace-y-nueva-agenda-de-cooperacion-economica"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Presidenta Rodríguez: ¡Hoy gana el baloncesto, gana Venezuela!",
+      "link": "https://vtv.com.ve/presidenta-rodriguez-hoy-gana-el-baloncesto-gana-venezuela/"
+    },
+    {
+      "titulo": "Delegación venezolana participó en la II Olimpiada Internacional de Nanotecnología",
+      "link": "https://vtv.com.ve/delegacion-venezolana-olimpiada-internacional-nanotecnologia-bachillerato/"
+    },
+    {
+      "titulo": "Tradiciones de Venezuela para darle la bienvenida al Espíritu de la Navidad",
+      "link": "https://www.youtube.com/watch?v=uZxeLb_TQZw"
+    },
     {
       "titulo": "Delcy Rodríguez felicita a la PNB por su aniversario: Trabajamos por una policía al servicio del pueblo",
       "link": "https://vtv.com.ve/delcy-rodriguez-felicita-a-la-pnb-por-su-aniversario-trabajamos-por-una-policia-al-servicio-del-pueblo/"
@@ -95,62 +107,50 @@
     {
       "titulo": "El Cascanueces llega en vivo este domingo a las salas de cine y pantallas internacionales",
       "link": "https://vtv.com.ve/el-cascanueces-llega-vivo-cine-pantallas-internacionales/"
-    },
-    {
-      "titulo": "Gobierno nacional construirá nueva cinta costera de Playa Guacuco en Nueva Esparta",
-      "link": "https://vtv.com.ve/gobierno-construira-nueva-cinta-costera-playa-guacuco-nueva-esparta/"
-    },
-    {
-      "titulo": "Leer a Bolívar en Navidad: claves de su pensamiento para entender la Venezuela actual",
-      "link": "https://www.youtube.com/watch?v=dUh6SOptSzs"
-    },
-    {
-      "titulo": "¿Por qué leer el ideario de Bolívar ayuda a descifrar la Venezuela actual?",
-      "link": "https://www.youtube.com/watch?v=KMPFwCNwHYQ"
     }
   ],
   "RNV": [
     {
-      "titulo": "Entregan 152 motores nuevos para fortalecer la pesca y el turismo en Los Roques",
-      "link": "https://rnv.gob.ve/entregan-152-motores-para-pesca-y-turismo-en-los-roques/"
+      "titulo": "Presidenta Delcy Rodríguez felicita a Guaiqueríes de Margarita por conquistar la Copa Venezuela Renace",
+      "link": "https://rnv.gob.ve/presidenta-delcy-rodriguez-felicita-a-guaiqueries-de-ma/"
     },
     {
-      "titulo": "Impulsan expansión de rutas aéreas internacionales para el año 2027",
-      "link": "https://rnv.gob.ve/impulsan-expansion-de-rutas-aereas-para-el-2027/"
+      "titulo": "Presidenta Delcy Rodríguez felicitó y reconoció el esfuerzo de los atletas en los IV Juegos Deportivos Paranacionales Juveniles",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-felicito-atletas-juegos-paranacionales/"
     },
     {
-      "titulo": "Clara Fuentes impone récord nacional en parapotencia",
-      "link": "https://rnv.gob.ve/clara-fuentes-impone-record-nacional-en-parapotencia/"
+      "titulo": "Guaiqueríes de Margarita campeón de la Copa Venezuela Renace de la Liga Superior de Baloncesto",
+      "link": "https://rnv.gob.ve/guaiqueries-de-margarita-campeon-copa-venezuela-renace/"
     },
     {
-      "titulo": "Alianza Científico-Campesina fortalece la agricultura campesina en Mérida",
-      "link": "https://rnv.gob.ve/alianza-cientifico-campesina-impulsa-el-agro-en-merida/"
+      "titulo": "Cinco estudiantes venezolanos participan en Olimpiada Internacional de Nanotecnología",
+      "link": "https://rnv.gob.ve/cinco-estudiantes-venezolanos-participan-en-olimpiada-i/"
     },
     {
-      "titulo": "Plan Nacional de Formación Docente registra 160.000 participantes en su primera fase",
-      "link": "https://rnv.gob.ve/plan-nacional-de-formacion-docente-registra-160-000-per/"
+      "titulo": "Asamblea Nacional retoma debate de reformas tributarias en sesión extraordinaria",
+      "link": "https://rnv.gob.ve/an-debate-reformas-tributarias-sesion-extraordinaria/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "Delcy Rodríguez destaca entrega de obras y apoyo al turismo en Los Roques, Pampatar y La Vela de Coro",
-      "link": "delcy-rodriguez-destaca-entrega-de-obras-y-apoyo-al-turismo-en-los-roques-pampatar-y-la-vela-de-coro/"
+      "titulo": "Delegación venezolana participó en la II Olimpiada Internacional de Nanotecnología (Inohs)",
+      "link": "delegacion-venezolana-participo-en-la-ii-olimpiada-internacional-de-nanotecnologia-inohs/"
     },
     {
-      "titulo": "Venezuela sella alianza con el consorcio italiano GKSD Investment Holding para proyectos de infraestructura",
-      "link": "venezuela-sella-alianza-con-el-consorcio-italiano-gksd-investment-holding-para-proyectos-de-infraestructura/"
+      "titulo": "Luigi Pisella afirma que la reforma tributaria fortalecerá la confianza de inversionistas internacionales",
+      "link": "luigi-pisella-afirma-que-la-reforma-tributaria-fortalecera-la-confianza-de-inversionistas-internacionales/"
     },
     {
-      "titulo": "El Gobierno de Australia sufre «incidente cibernético»",
-      "link": "el-gobierno-de-australia-sufre-incidente-cibernetico/"
+      "titulo": "Venezuela expresa su solidaridad con el Gobierno y el pueblo de India ante la explosión de mina",
+      "link": "venezuela-expresa-su-solidaridad-con-el-gobierno-y-el-pueblo-de-india-ante-la-explosion-de-mina/"
     },
     {
-      "titulo": "Lara, Guárico y Cojedes brillan en la boccia de los Paranacionales 2026",
-      "link": "lara-guarico-y-cojedes-brillan-en-la-boccia-de-los-paranacionales-2026/"
+      "titulo": "Caracas recibe el reconocimiento de Delcy Rodríguez por triunfo en los IV Juegos Paranacionales Juveniles 2026",
+      "link": "caracas-recibe-el-reconocimiento-de-delcy-rodriguez-por-triunfo-en-los-iv-juegos-paranacionales-juveniles-2026/"
     },
     {
-      "titulo": "Venezuela conquista el título del Panamericano U10 de Béisbol tras vencer a República Dominicana",
-      "link": "venezuela-conquista-el-titulo-del-panamericano-u10-de-beisbol-tras-vencer-a-republica-dominicana/"
+      "titulo": "Presidenta Delcy Rodríguez felicita al Cuerpo de Policía Nacional Bolivariana en su 17.º aniversario",
+      "link": "presidenta-delcy-rodriguez-felicita-al-cuerpo-de-policia-nacional-bolivariana-en-su-17-o-aniversario/"
     }
   ],
   "La Radio del Sur": [
@@ -177,90 +177,90 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "‎El Gaitazo Filarmónico 2026 llenó de música y alegría la Galería de Arte Nacional",
+      "link": "https://www.mincultura.gob.ve/noticias/el-gaitazo-filarmonico-2026-lleno-de-musica-y-alegria-la-galeria-de-arte-nacional/"
+    },
+    {
+      "titulo": "Presidenta Delcy Rodríguez lideró ceremonia en Panteón Nacional a 196 años de la siembra del Libertador Simón Bolívar",
+      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidero-ceremonia-en-panteon-nacional-a-196-anos-de-la-siembra-del-libertador-simon-bolivar/"
+    },
+    {
+      "titulo": "Venezuela renace con el Gaitazo Filarmónico 2026 en la Galería de Arte Nacional",
+      "link": "https://www.mincultura.gob.ve/noticias/venezuela-renace-con-el-gaitazo-filarmonico-2026-en-la-galeria-de-arte-nacional/"
+    },
+    {
       "titulo": "Gala cultural “Un canto por la unidad” celebra el bicentenario del regreso del Libertador en Maracaibo",
       "link": "https://www.mincultura.gob.ve/noticias/gala-cultural-un-canto-por-la-unidad-celebra-el-bicentenario-del-regreso-del-libertador-en-maracaibo/"
     },
     {
       "titulo": "Autoridades rinden honores al Libertador en Maracaibo a 200 años de su regreso a Venezuela",
       "link": "https://www.mincultura.gob.ve/noticias/autoridades-rinden-honores-al-libertador-en-maracaibo-a-200-anos-de-su-regreso-a-venezuela/"
-    },
-    {
-      "titulo": "Gobierno Nacional anuncia que el oro retenido en el Banco de Inglaterra será destinado a la clase trabajadora",
-      "link": "https://www.mincultura.gob.ve/noticias/gobierno-nacional-anuncia-que-el-oro-retenido-en-el-banco-de-inglaterra-sera-destinado-a-la-clase-trabajadora/"
-    },
-    {
-      "titulo": "Fiscal Larry Devoe Márquez: Decreto presidencial de indultos es un paso muy importante para avanzar hacia un proceso de reconciliación nacional",
-      "link": "https://www.mincultura.gob.ve/noticias/fiscal-devoe-indultos-paso-reconciliacion-nacional/"
-    },
-    {
-      "titulo": "MPPC y Asamblea Nacional trabajan en la definición del Código de Cultura",
-      "link": "https://www.mincultura.gob.ve/noticias/mppc-y-asamblea-nacional-trabajan-en-la-definicion-del-codigo-de-cultura/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "China Eastern Airlines lanza primer servicio regular de pasajeros a Macao usando C919 desarrollado por China",
-      "link": "20261220/123e01f1a81243ff906625dd8d691c3f/c.html"
+      "titulo": "Xi se reúne en Miami con presidente francés Macron",
+      "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
     },
     {
-      "titulo": "Comienza examen nacional de China para ingreso a estudios de posgrado",
-      "link": "https://spanish.news.cn/20261220/945ff133b7d34cc0befdc7174cf508f2/c.html"
+      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
+      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
     },
     {
-      "titulo": "Libro de historiador panameño acercará a lectores chinos a historia del comercio entre Panamá y China",
-      "link": "https://spanish.news.cn/20261220/09133f96a3be4475936c68d72f52c180/c.html"
+      "titulo": "La cultura detrás del mensaje de China en el G20",
+      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
     },
     {
-      "titulo": "Escala del PIB de China alcanzaría un nuevo máximo en 2026, según funcionario",
-      "link": "20261220/f99aba279cb24215b8dc928cfcb5a8b9/c.html"
+      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
+      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
     },
     {
-      "titulo": "Asociación panameña destaca nexos diplomáticos con China y oportunidades de cooperación",
-      "link": "20261220/e14e923ce9fb499ea97aa95abad702a4/c.html"
+      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "El presidente del Parlamento iraní se reúne con jóvenes y les da un consejo",
-      "link": "https://actualidad.rt.com/actualidad/643766-presidente-parlamento-irani-reune-jovenes"
+      "titulo": "2030, el año que obsesiona a Europa: ¿quién inició la cuenta atrás para una guerra contra Rusia?",
+      "link": "https://actualidad.rt.com/actualidad/643912-2030-ano-obsesiona-europa-inicio-cuenta-atras-guerra-contra-rusia"
     },
     {
-      "titulo": "\"Navidad del Pueblo\": Francia afronta nuevas protestas con 70.000 uniformados en las calles",
-      "link": "https://actualidad.rt.com/actualidad/643649-navidad-pueblo-francia-vive-jornada-protestas"
+      "titulo": "\"Uno de los mayores del mundo\": Rusia pone en marcha un nuevo yacimiento de gas en el Ártico",
+      "link": "https://actualidad.rt.com/actualidad/643935-rusia-pone-marcha-nuevo-yacimiento-gas-artico"
     },
     {
-      "titulo": "El golpe definitivo de Rusia contra el corazón militar de Kiev (que Zelenski provocó)",
-      "link": "https://actualidad.rt.com/actualidad/643599-golpe-definitivo-ruso-corazon-militar"
+      "titulo": "Los seis pueblos que conquistan el trono del turismo rural en Latinoamérica",
+      "link": "https://actualidad.rt.com/actualidad/643933-seis-pueblos-conquistan-trono-turismo-latinoamerica"
     },
     {
-      "titulo": "China arremete contra EE.UU. por sancionar a empresa mixta que ayuda a Cuba frente a crisis energética",
-      "link": "https://actualidad.rt.com/actualidad/643592-china-acusar-eeuu-recurrir-sanciones"
+      "titulo": "Reaparece en China un mortal virus respiratorio tras una década sin casos",
+      "link": "https://actualidad.rt.com/actualidad/643908-reaparece-china-mortal-virus-respiratorio"
     },
     {
-      "titulo": "\"Una guerra que vamos a perder\": Tucker Carlson lanza una dura advertencia sobre China",
-      "link": "https://actualidad.rt.com/actualidad/643594-guerra-vamos-perder-tucker-carlson"
+      "titulo": "El lujo 'made in China' desafía a Europa en un terreno donde se creía invencible",
+      "link": "https://actualidad.rt.com/actualidad/643922-lujo-made-in-china-desafia-europa"
     }
   ],
   "Telesur": [
     {
+      "titulo": "Argentina: CGT encabeza nueva jornada de protestas contra Gobierno de Javier Milei",
+      "link": "https://www.telesurtv.net/argentina-cgt-protestas-contra-javier-milei/"
+    },
+    {
+      "titulo": "Reunión de cancilleres China-Asia Central aborda cooperación multilateral e IA",
+      "link": "https://www.telesurtv.net/reunion-cancilleres-china-asia-central-ia/"
+    },
+    {
+      "titulo": "Venezuela se quedó con la medalla de oro tras vencer a R. Dominicana, mientras que Panamá se impuso con el bronce luego de derrotar a México.",
+      "link": "https://www.telesurtv.net/venezuela-campeon-panamericano-beisbol-sub10/"
+    },
+    {
+      "titulo": "Venezuela reporta exportación mensual de 22 millones de barriles de petróleo",
+      "link": "https://www.telesurtv.net/venezuela-exportacion-mensual-22-millones-barriles-petroleo/"
+    },
+    {
       "titulo": "Putin advierte: «Quien pruebe a Rusia tendrá una respuesta adecuada”",
       "link": "https://www.telesurtv.net/putin-advierte-quien-pruebe-a-rusia-tendra-una-respuesta-adecuada/"
-    },
-    {
-      "titulo": "Cubanos en China celebran encuentro por la unidad y la soberanía",
-      "link": "https://www.telesurtv.net/cubanos-en-china-celebran-encuentro-por-la-unidad-y-la-soberania/"
-    },
-    {
-      "titulo": "Sheinbaum firma decreto para restituir 7.000 hectáreas más al pueblo yaqui en Sonora, México",
-      "link": "https://www.telesurtv.net/sheinbaum-firma-decreto-para-restituir-7-000-hectareas-mas-al-pueblo-yaqui-en-sonora-mexico/"
-    },
-    {
-      "titulo": "Gobierno de EE.UU. aprueba ventas de armas a Israel por unos 7.000 millones de dólares",
-      "link": "https://www.telesurtv.net/eeuu-israel-venta-armas-7000-millones/"
-    },
-    {
-      "titulo": "Tribunal peruano confirma condena de 14 años de prisión contra el expresidente Martín Vizcarra",
-      "link": "https://www.telesurtv.net/tribunal-peruano-confirma-condena-de-14-anos-de-prision-contra-el-expresidente-martin-vizcarra/"
     }
   ],
   "HispanTV": [],
