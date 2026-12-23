@@ -1,6 +1,10 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Mincomunas abastece a su fuerza laboral con víveres y proteínas",
+      "link": "https://www.comunas.gob.ve/2026/12/23/mincomunas-abastece-a-su-fuerza-laboral-con-viveres-y-proteinas/"
+    },
+    {
       "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
       "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
     },
@@ -15,13 +19,13 @@
     {
       "titulo": "Sistema de Registro de Consejos Comunales",
       "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
-    },
-    {
-      "titulo": "Comunas en Red Digital",
-      "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
     }
   ],
   "Mippci Medios Comunitarios": [
+    {
+      "titulo": "Portuguesa intensifica protocolos de salud cardiovascular en la red comunal",
+      "link": "https://mippci.gob.ve/portuguesa-intensifica-protocolos-de-salud-cardiovascular-en-la-red-comunal/"
+    },
     {
       "titulo": "Inauguran torrefactora de café en Comuna Yubán Ortega de Mérida",
       "link": "https://mippci.gob.ve/inauguran-torrefactora-de-cafe-en-comuna-yuban-ortega-de-merida/"
@@ -37,13 +41,17 @@
     {
       "titulo": "Plan Nacional de Salud Cardiológica entregó 200 marcapasos en Bolívar durante 2026",
       "link": "https://mippci.gob.ve/plan-nacional-de-salud-cardiologica-entrego-200-marcapasos-en-bolivar-durante-2026/"
-    },
-    {
-      "titulo": "Impulsan la nanotecnología en jóvenes de la Comuna Cacique Cayaurima en Sucre",
-      "link": "https://mippci.gob.ve/impulsan-la-nanotecnologia-en-jovenes-de-la-comuna-cacique-cayaurima-en-sucre/"
     }
   ],
   "Correo del Orinoco": [
+    {
+      "titulo": "EEUU: Líder católico pide a Trump dialogar con Cuba y dejar de infligir sufrimiento a su pueblo",
+      "link": "https://www.correodelorinoco.gob.ve/eeuu-lider-catolico-trump-dialogar-con-cuba-y-dejar-de-infligir-sufrimiento-a-su-pueblo/"
+    },
+    {
+      "titulo": "Venezuela y Rusia fortalecen lazos con intercambio cultural por llegada del Año Nuevo 2027",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-rusia-fortalecen-lazos-con-intercambio-cultural-por-llegada-del-ano-nuevo-2027/"
+    },
     {
       "titulo": "Asamblea Nacional designará en enero a los nuevos magistrados del TSJ",
       "link": "https://www.correodelorinoco.gob.ve/asamblea-nacional-designara-enero-a-los-nuevos-magistrados-del-tsj/"
@@ -55,102 +63,94 @@
     {
       "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
-    },
-    {
-      "titulo": "Venezuela establece alianzas internacionales para reconstruir zonas afectadas por el doble sismo",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-establece-alianzas-internacionales-para-reconstruir-zonas-afectadas-por-el-doble-sismo/"
-    },
-    {
-      "titulo": "Venezuela retornará al sistema de preferencias arancelarias de la UE desde enero de 2027",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-retornara-al-sistema-de-preferencias-arancelarias-de-la-ue-desde-enero-de-2027/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "22/12/2026 04:56 PM\nPresidenta Delcy Rodríguez llamó al Pueblo venezolano a ahorrar agua y electricidad",
+      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-llamo-al-pueblo-venezolano-a-ahorrar-agua-y-electricidad"
+    },
+    {
+      "titulo": "22/12/2026 03:37 PMDelcy Rodríguez tras firma de dos instrumentos en hidrocarburos: Cada acuerdo suscrito es para el bienestar de nuestro Pueblo",
+      "link": "https://mazo4f.com/delcy-rodriguez-tras-firma-de-dos-instrumentos-en-hidrocarburos-cada-acuerdo-suscrito-es-para-el-bienestar-de-nuestro-pueblo"
+    },
+    {
+      "titulo": "23/12/2026 10:47 AM\nGobierno Bolivariano de Delta Amacuro dotó de insumos dos escuelas de Tucupita",
+      "link": "https://mazo4f.com/gobierno-bolivariano-de-delta-amacuro-doto-de-insumos-dos-escuelas-de-tucupita"
+    },
+    {
+      "titulo": "23/12/2026 10:30 AM\nRusia y Ucrania establecen tregua navideña y suspenden hostilidades",
+      "link": "https://mazo4f.com/rusia-y-ucrania-establecen-tregua-navidena-y-suspenden-hostilidades"
+    },
+    {
       "titulo": "21/12/2026 06:42 PMPresidenta Delcy Rodríguez reiteró el llamado a la reconciliación en esta nueva etapa para Venezuela",
       "link": "https://mazo4f.com/presidenta-delcy-rodriguez-reitero-el-llamado-a-la-reconciliacion-en-esta-nueva-etapa-para-venezuela"
-    },
-    {
-      "titulo": "21/12/2026 05:57 PMJefa de Estado celebra en La Pastora la Navidad comunal con hallacazo, juguetes y rehabilitación urbana",
-      "link": "https://mazo4f.com/jefa-de-estado-celebra-en-la-pastora-la-navidad-comunal-con-hallacazo-juguetes-y-rehabilitacion-urbana"
-    },
-    {
-      "titulo": "21/12/2026 04:54 PMPresidenta Rodríguez recibe a firmas internacionales de arquitectura para la reconstrucción de La Guaira",
-      "link": "https://mazo4f.com/presidenta-rodriguez-recibe-a-firmas-internacionales-de-arquitectura-para-la-reconstruccion-de-la-guaira"
-    },
-    {
-      "titulo": "22/12/2026 11:35 AM\nConsulado General de Venezuela en Dominicana entregó 500 pasaportes en jornada especial",
-      "link": "https://mazo4f.com/consulado-general-de-venezuela-en-dominicana-entrego-500-pasaportes-en-jornada-especial"
-    },
-    {
-      "titulo": "22/12/2026 10:29 AM\nVenezuela tiene una proyección de exportaciones no petroleras de 12 mil 800 millones para el 2031",
-      "link": "https://mazo4f.com/venezuela-tiene-una-proyeccion-de-exportaciones-no-petroleras-de-12-mil-800-millones-para-el-2031"
     }
   ],
   "VTV": [
     {
-      "titulo": "Jefa de Estado celebra Navidad comunal con hallacazo, juguetes y rehabilitación urbana en la parroquia La Pastora",
-      "link": "https://vtv.com.ve/jefa-estado-celebra-navidad-comunal-hallacazo-juguetes/"
+      "titulo": "Ejecutivo Nacional refuerza la generación termoeléctrica del país",
+      "link": "https://vtv.com.ve/ejecutivo-nacional-refuerza-generacion-termoelectrica-pais/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez lidera encuentro con directivos de firmas internacionales de ingeniería y arquitectura",
-      "link": "https://vtv.com.ve/presidenta-delcyrodriguez-encuentro-firmas-internacionales-ingenieria/"
+      "titulo": "Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026 con empresas nacionales e internacionales",
+      "link": "https://vtv.com.ve/venezuela-suscrito-92contratos-participacion-productiva-2026/"
     },
     {
-      "titulo": "Autoridades evalúan agenda deportiva de Venezuela para 2027",
-      "link": "https://vtv.com.ve/autoridades-evaluan-agenda-deportiva-venezuela-2027/"
+      "titulo": "Actos culturales conmemoran 200.° aniversario del paso de Bolívar por Coro",
+      "link": "https://vtv.com.ve/actos-culturales-aniversario-paso-bolivar-coro/"
     },
     {
-      "titulo": "Venezuela retorna al Sistema Generalizado de Preferencias (SGP) de la Unión Europea",
-      "link": "https://vtv.com.ve/venezuela-retorna-sistema-generalizado-preferencias-unioneuropea/"
+      "titulo": "SpaceX hace historia al recuperar por primera vez las dos etapas de su cohete Starship",
+      "link": "https://vtv.com.ve/spacex-capturar-dos-etapas-starship-primera-vez/"
     },
     {
-      "titulo": "Gobierno de Bolivia despliega personal ante emergencia en Mapiri",
-      "link": "https://vtv.com.ve/gobierno-bolivia-despliega-personal-emergencia-mapiri/"
+      "titulo": "Ejes estratégicos para atender los efectos climáticos de El Niño en Venezuela",
+      "link": "https://www.youtube.com/watch?v=l5oAhvjLLY8"
     }
   ],
   "RNV": [
     {
-      "titulo": "Asamblea Nacional cierra el ejercicio legislativo 2026 con 26 leyes aprobadas",
-      "link": "https://rnv.gob.ve/asamblea-nacional-cierra-2026-26-leyes-aprobadas/"
+      "titulo": "Venezuela alcanza 92 contratos de participación productiva suscritos en hidrocarburos",
+      "link": "https://rnv.gob.ve/venezuela-alcanza-92-contratos-productiva-hidrocarburos/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez celebró Navidad comunal con hallacazo, juguetes y rehabilitación urbana en La Pastora",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-lanza-plan-pinta-tu-vivienda/"
+      "titulo": "Entregan 1.700 juguetes en el territorio comunal Morreños Bolivarianos de Valencia",
+      "link": "https://rnv.gob.ve/entregan-juguetes-morrenos-bolivarianos-valencia/"
     },
     {
-      "titulo": "Asamblea Nacional designará en enero a los nuevos magistrados del TSJ",
-      "link": "https://rnv.gob.ve/asamblea-nacional-designara-en-enero-a-los-nuevos-magis/"
+      "titulo": "Dra. Isabel Iturria: Gobierno Nacional refuerza prevención vial, triplica inmunización antirrábica e impulsa la donación voluntaria de sangre",
+      "link": "https://rnv.gob.ve/dra-isabel-iturria-gobierno-nacional-refuerza-prevenc/"
     },
     {
-      "titulo": "Concejo Municipal de Valencia impulsará ordenanzas para consolidar la economía comunal en 2027",
-      "link": "https://rnv.gob.ve/valencia-impulsara-ordenanzas-economia-comunal-2027/"
+      "titulo": "Ejecutivo nacional insta al ahorro eléctrico ante altas temperaturas",
+      "link": "https://rnv.gob.ve/ejecutivo-nacional-ahorro-electrico-altas-temperaturas/"
     },
     {
-      "titulo": "Ministerio de Industrias y Comercio presenta balance productivo y social en 11 entidades",
-      "link": "https://rnv.gob.ve/ministerio-industrias-comercio-balance-11-entidades/"
+      "titulo": "Presidenta Delcy Rodríguez activa plan de prevención y despliegue nacional ante llegada de El Niño en 2027",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-activa-plan-el-nino-2027/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "MinSalud y UNICEF suscriben Plan de Trabajo 2027-2028 para fortalecer la salud infantil en Venezuela",
+      "link": "minsalud-y-unicef-suscriben-plan-de-trabajo-2027-2028-para-fortalecer-la-salud-infantil-en-venezuela/"
+    },
+    {
+      "titulo": "Plan Venezuela Alimenta distribuye 75.000 toneladas en Caracas durante temporada decembrina",
+      "link": "plan-venezuela-alimenta-distribuye-75-000-toneladas-en-caracas-durante-temporada-decembrina/"
+    },
+    {
+      "titulo": "Venezuela define líneas de base en archipiélago Los Testigos de cara a delimitación marítima con Grenada",
+      "link": "venezuela-define-lineas-de-base-en-archipielago-los-testigos-de-cara-a-delimitacion-maritima-con-grenada/"
+    },
+    {
+      "titulo": "China anuncia contramedidas enérgicas contra ley de chips de Estados Unidos",
+      "link": "china-anuncia-contramedidas-energicas-contra-ley-de-chips-de-estados-unidos/"
+    },
+    {
       "titulo": "Consulado de Venezuela en República Dominicana entrega 500 pasaportes a connacionales",
       "link": "consulado-venezuela-republica-dominicana-entrega-pasaportes/"
-    },
-    {
-      "titulo": "INTT restringe tránsito de carga pesada en Venezuela por asueto navideño",
-      "link": "intt-restringe-transito-carga-pesada-navidad-2026/"
-    },
-    {
-      "titulo": "Dra. Isabel Iturria: Gobierno Nacional refuerza prevención vial, triplica inmunización antirrábica e impulsa la donación voluntaria de sangre",
-      "link": "dra-isabel-iturria-gobierno-nacional-refuerza-prevencion-vial-triplica-inmunizacion-antirrabica-e-impulsa-la-donacion-voluntaria-de-sangre/"
-    },
-    {
-      "titulo": "Asamblea Nacional cierra 2026 con 26 leyes sancionadas",
-      "link": "asamblea-nacional-cierra-2026-con-26-leyes-sancionadas/"
-    },
-    {
-      "titulo": "«Vamos a reconstruir La Guaira» aseguró la presidenta Rodríguez tras encuentro con empresas internacionales",
-      "link": "vamos-a-reconstruir-la-guaira-aseguro-la-presidenta-rodriguez-tras-encuentro-con-empresas-internacionales/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,14 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Presidenta Delcy Rodríguez activa plan de prevención y despliegue nacional ante fenómeno de «El Niño»",
+      "link": "https://www.mincultura.gob.ve/noticias/delcy-rodriguez-activa-plan-de-prevencion-ante-fenomeno-el-nino/"
+    },
+    {
+      "titulo": "Presidenta Delcy Rodríguez lideró firma de instrumentos de cooperación en hidrocarburos con inversionistas internacionales",
+      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidero-firma-de-instrumentos-de-cooperacion-en-hidrocarburos-con-inversionistas-internacionales/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez celebró Navidad comunal con hallacazo, juguetes y rehabilitación urbana en La Pastora",
       "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-celebro-navidad-comunal-con-hallacazo-juguetes-y-rehabilitacion-urbana-en-la-pastora/"
     },
@@ -187,14 +195,6 @@
     {
       "titulo": "‎El Gaitazo Filarmónico 2026 llenó de música y alegría la Galería de Arte Nacional",
       "link": "https://www.mincultura.gob.ve/noticias/el-gaitazo-filarmonico-2026-lleno-de-musica-y-alegria-la-galeria-de-arte-nacional/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez lideró ceremonia en Panteón Nacional a 196 años de la siembra del Libertador Simón Bolívar",
-      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidero-ceremonia-en-panteon-nacional-a-196-anos-de-la-siembra-del-libertador-simon-bolivar/"
-    },
-    {
-      "titulo": "Venezuela renace con el Gaitazo Filarmónico 2026 en la Galería de Arte Nacional",
-      "link": "https://www.mincultura.gob.ve/noticias/venezuela-renace-con-el-gaitazo-filarmonico-2026-en-la-galeria-de-arte-nacional/"
     }
   ],
   "Agencia Xinhua": [
@@ -221,46 +221,46 @@
   ],
   "RT en Español": [
     {
-      "titulo": "La condición de Washington sobre Rusia que pone a Europa contra las cuerdas",
-      "link": "https://actualidad.rt.com/actualidad/644036-condicion-washington-rusia-pone-europa"
+      "titulo": "La advertencia militar de Rusia a Ucrania si viola la tregua navideña",
+      "link": "https://actualidad.rt.com/actualidad/643906-advertencia-militar-rusia-ucrania-tregua-navidad"
     },
     {
-      "titulo": "China a EE.UU.: Latinoamérica y el Caribe no son \"el patio trasero de nadie\"",
-      "link": "https://actualidad.rt.com/actualidad/644056-china-eeuu-latinoamerica-caribe-no-son-patio-trasero-nadie"
+      "titulo": "¿Qué se sabe del mortal virus respiratorio que reapareció en China después de una década?",
+      "link": "https://actualidad.rt.com/actualidad/644205-mortal-virus-respiratorio-reaparecer-china"
     },
     {
-      "titulo": "La firme respuesta de China al endurecimiento de los controles de exportación de EE.UU.",
-      "link": "https://actualidad.rt.com/actualidad/644048-firme-respuesta-china-endurecimiento-controles"
+      "titulo": "VIDEO: Perro sube a un autobús para huir del frío de -50 °C en Rusia",
+      "link": "https://actualidad.rt.com/viral/644287-perro-subir-autobus-huir-frio-rusia"
     },
     {
-      "titulo": "Cofundador de Palantir señala la mayor ventaja económica y militar de China",
-      "link": "https://actualidad.rt.com/actualidad/644096-cofundador-palantir-senala-mayor-ventaja-economica-militar-%D1%81hina"
+      "titulo": "Ucrania lanza masivo ataque de drones contra civiles en Rusia",
+      "link": "https://actualidad.rt.com/actualidad/644209-ucrania-lanza-masivo-ataque-drones"
     },
     {
-      "titulo": "El Kremlin tacha de \"acusaciones absolutamente vacías\" vincular a Rusia con la explosión en Serbia",
-      "link": "https://actualidad.rt.com/actualidad/644066-kremlin-tacha-acusaciones-vacias-vincular-rusia-explosion-serbia"
+      "titulo": "Soberanía monetaria, autosuficiencia alimentaria y energía: el bloque euroasiático afianza su espacio único",
+      "link": "https://actualidad.rt.com/actualidad/644129-soberania-monetaria-autosuficiencia-alimentaria-energia-bloque-euroasiatico"
     }
   ],
   "Telesur": [
     {
-      "titulo": "China defiende lazos con América Latina y el Caribe ante presiones de Estados Unidos",
-      "link": "https://www.telesurtv.net/china-defiende-lazos-america-latina-el-caribe-presiones-eeuu/"
+      "titulo": "Rusia rechaza amenazas militares de EE.UU. y exige fin del bloqueo contra Cuba",
+      "link": "https://www.telesurtv.net/rusia-amenazas-militares-eeuu-bloqueo-cuba/"
     },
     {
-      "titulo": "Asamblea Nacional de Venezuela cierra 2026 con 26 leyes aprobadas",
-      "link": "https://www.telesurtv.net/asamblea-nacional-de-venezuela-cierra-2026-con-26-leyes-aprobadas/"
+      "titulo": "China lleva robots y economía digital desde Daxing a Brasil y Latinoamérica",
+      "link": "https://www.telesurtv.net/china-robots-economia-digital-daxing-brasil-latinoamerica/"
     },
     {
-      "titulo": "Estado de excepción en Bolivia agudizó la conflictividad social, advierte la Defensoría",
-      "link": "https://www.telesurtv.net/estado-excepcion-bolivia-conflictividad-social/"
+      "titulo": "China anuncia contramedidas enérgicas contra ley de chips de EE.UU.",
+      "link": "https://www.telesurtv.net/china-contramedidas-ley-chips-eeuu/"
     },
     {
-      "titulo": "Desde la parroquia caraqueña La Pastora, anuncia la entrega de kits y pintura para 700.000 hogares y convoca a la reconciliación nacional. Más temprano, en Miraflores, examina con expertos internacionales el Plan La Guaira.",
-      "link": "https://www.telesurtv.net/venezuela-delcy-rodriguez-unidad-paz-vivienda/"
+      "titulo": "¿Qué piensa el pueblo norteamericano sobre una agresión contra Cuba?",
+      "link": "https://www.telesurtv.net/opinion/que-piensa-el-pueblo-norteamericano-sobre-una-agresion-contra-cuba/"
     },
     {
-      "titulo": "Argentina: CGT encabeza nueva jornada de protestas contra Gobierno de Javier Milei",
-      "link": "https://www.telesurtv.net/argentina-cgt-protestas-contra-javier-milei/"
+      "titulo": "La jueza estableció el próximo lunes 28 de diciembre como fecha límite para la presentación de nuevas solicitudes de intervención sobre inmunidad en el proceso que se desarrolla en contra del presidente de Venezuela.",
+      "link": "https://www.telesurtv.net/fijan-nueva-fecha-expedientes-inmunidad-presidente-venezolano-nicolas-maduro/"
     }
   ],
   "HispanTV": [],
