@@ -1,24 +1,24 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Comunas en Red Digital",
+      "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
+    },
+    {
+      "titulo": "MinComunas despliega a escala nacional entrega de pernil navideño a 8.200 trabajadores y unos 1.200 jubilados",
+      "link": "https://www.comunas.gob.ve/2026/12/23/mincomunas-despliega-a-escala-nacional-entrega-de-pernil-navideno-a-8-200-trabajadores-y-unos-1-200-jubilados/"
+    },
+    {
+      "titulo": "Poder Popular Organizado de Mérida impulsa segundos proyectos comunitarios en 10 Comunas destacadas",
+      "link": "https://www.comunas.gob.ve/2026/12/23/poder-popular-organizado-de-merida-impulsa-segundos-proyectos-comunitarios-en-10-comunas-destacadas/"
+    },
+    {
       "titulo": "Mincomunas abastece a su fuerza laboral con víveres y proteínas",
       "link": "https://www.comunas.gob.ve/2026/12/23/mincomunas-abastece-a-su-fuerza-laboral-con-viveres-y-proteinas/"
     },
     {
       "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
       "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
-    },
-    {
-      "titulo": "Mérida: Poder Popular del municipio Miranda renueva vocerías del Consejo Comunal Libertadores de América",
-      "link": "https://www.comunas.gob.ve/2026/12/16/merida-poder-popular-del-municipio-miranda-renueva-vocerias-del-consejo-comunal-libertadores-de-america/"
-    },
-    {
-      "titulo": "Escuela Decolonial Comuna o Nada",
-      "link": "https://www.comunas.gob.ve/decolonial/"
-    },
-    {
-      "titulo": "Sistema de Registro de Consejos Comunales",
-      "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -67,71 +67,83 @@
   ],
   "El Mazo Dando": [
     {
-      "titulo": "22/12/2026 04:56 PM\nPresidenta Delcy Rodríguez llamó al Pueblo venezolano a ahorrar agua y electricidad",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-llamo-al-pueblo-venezolano-a-ahorrar-agua-y-electricidad"
+      "titulo": "24/12/2026 11:55 AM\nVenezuela y Francia fortalecen acuerdos de cooperación aeronáutica",
+      "link": "https://mazo4f.com/venezuela-y-francia-fortalecen-acuerdos-de-cooperacion-aeronautica"
     },
     {
-      "titulo": "22/12/2026 03:37 PMDelcy Rodríguez tras firma de dos instrumentos en hidrocarburos: Cada acuerdo suscrito es para el bienestar de nuestro Pueblo",
-      "link": "https://mazo4f.com/delcy-rodriguez-tras-firma-de-dos-instrumentos-en-hidrocarburos-cada-acuerdo-suscrito-es-para-el-bienestar-de-nuestro-pueblo"
+      "titulo": "24/12/2026 09:10 AM\nGobierno Bolivariano rehabilitó Centro de Educación Inicial en Barinas",
+      "link": "https://mazo4f.com/gobierno-bolivariano-rehabilito-centro-de-educacion-inicial-en-barinas"
     },
     {
-      "titulo": "23/12/2026 10:47 AM\nGobierno Bolivariano de Delta Amacuro dotó de insumos dos escuelas de Tucupita",
-      "link": "https://mazo4f.com/gobierno-bolivariano-de-delta-amacuro-doto-de-insumos-dos-escuelas-de-tucupita"
+      "titulo": "24/12/2026 08:39 AM\nGobierno nacional entregó créditos a siete juntas de condominio de Guarenas",
+      "link": "https://mazo4f.com/gobierno-nacional-entrego-creditos-a-siete-juntas-de-condominio-de-guarenas"
     },
     {
-      "titulo": "23/12/2026 10:30 AM\nRusia y Ucrania establecen tregua navideña y suspenden hostilidades",
-      "link": "https://mazo4f.com/rusia-y-ucrania-establecen-tregua-navidena-y-suspenden-hostilidades"
+      "titulo": "24/12/2026 08:31 AM\nPlan Venezuela Renace entrega créditos sociales a 70 familias vía Banco del Tesoro",
+      "link": "https://mazo4f.com/plan-venezuela-renace-entrega-creditos-sociales-a-70-familias-via-banco-del-tesoro"
     },
     {
-      "titulo": "21/12/2026 06:42 PMPresidenta Delcy Rodríguez reiteró el llamado a la reconciliación en esta nueva etapa para Venezuela",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-reitero-el-llamado-a-la-reconciliacion-en-esta-nueva-etapa-para-venezuela"
+      "titulo": "23/12/2026 11:14 PM\nUcrania y Rusia inician la tregua navideña tras bombardeos rusos",
+      "link": "https://mazo4f.com/ucrania-y-rusia-inician-la-tregua-navidena-tras-bombardeos-rusos"
     }
   ],
   "VTV": [
     {
+      "titulo": "Venezuela y Unicef suscriben Plan de Trabajo 2027-2028 para fortalecer la salud infantil",
+      "link": "https://vtv.com.ve/venezuela-unicef-suscriben-plan-trabajo-salud-infantil/"
+    },
+    {
+      "titulo": "Fenómeno El Niño provocará reducción de las lluvias en Venezuela en 2027",
+      "link": "https://vtv.com.ve/el-nino-reduccion-lluvias-venezuela-2027/"
+    },
+    {
+      "titulo": "Monseñor Benito Méndez destaca la tradición navideña de las misas de aguinaldo en Venezuela",
+      "link": "https://vtv.com.ve/monsenor-mendez-tradicion-navidena-misas-aguinaldo-venezuela/"
+    },
+    {
+      "titulo": "¿Conoce los juguetes más buscados en Venezuela en estas navidades?",
+      "link": "https://www.youtube.com/watch?v=1UkuGJDRFbc"
+    },
+    {
       "titulo": "Ejecutivo Nacional refuerza la generación termoeléctrica del país",
       "link": "https://vtv.com.ve/ejecutivo-nacional-refuerza-generacion-termoelectrica-pais/"
-    },
-    {
-      "titulo": "Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026 con empresas nacionales e internacionales",
-      "link": "https://vtv.com.ve/venezuela-suscrito-92contratos-participacion-productiva-2026/"
-    },
-    {
-      "titulo": "Actos culturales conmemoran 200.° aniversario del paso de Bolívar por Coro",
-      "link": "https://vtv.com.ve/actos-culturales-aniversario-paso-bolivar-coro/"
-    },
-    {
-      "titulo": "SpaceX hace historia al recuperar por primera vez las dos etapas de su cohete Starship",
-      "link": "https://vtv.com.ve/spacex-capturar-dos-etapas-starship-primera-vez/"
-    },
-    {
-      "titulo": "Ejes estratégicos para atender los efectos climáticos de El Niño en Venezuela",
-      "link": "https://www.youtube.com/watch?v=l5oAhvjLLY8"
     }
   ],
   "RNV": [
     {
-      "titulo": "Venezuela alcanza 92 contratos de participación productiva suscritos en hidrocarburos",
-      "link": "https://rnv.gob.ve/venezuela-alcanza-92-contratos-productiva-hidrocarburos/"
+      "titulo": "Gobierno Nacional entregó juguetes en campamentos de Ciudad Caribia",
+      "link": "https://rnv.gob.ve/entrega-juguetes-campamentos-ciudad-caribia/"
     },
     {
-      "titulo": "Entregan 1.700 juguetes en el territorio comunal Morreños Bolivarianos de Valencia",
-      "link": "https://rnv.gob.ve/entregan-juguetes-morrenos-bolivarianos-valencia/"
+      "titulo": "Gobierno Bolivariano anuncia plan maestro de desarrollo integral para La Guaira",
+      "link": "https://rnv.gob.ve/plan-maestro-desarrollo-la-guaira/"
     },
     {
-      "titulo": "Dra. Isabel Iturria: Gobierno Nacional refuerza prevención vial, triplica inmunización antirrábica e impulsa la donación voluntaria de sangre",
-      "link": "https://rnv.gob.ve/dra-isabel-iturria-gobierno-nacional-refuerza-prevenc/"
+      "titulo": "Presidenta Delcy Rodríguez entrega 8.852 viviendas más rehabilitadas bajo el Plan Venezuela Renace",
+      "link": "https://rnv.gob.ve/recuperacion-viviendas-la-guaira-2027/"
     },
     {
-      "titulo": "Ejecutivo nacional insta al ahorro eléctrico ante altas temperaturas",
-      "link": "https://rnv.gob.ve/ejecutivo-nacional-ahorro-electrico-altas-temperaturas/"
+      "titulo": "Ministro Yván Gil advierte que calentamiento récord del Pacífico alterará temporada seca en Venezuela",
+      "link": "https://rnv.gob.ve/ministro-yvan-gil-advierte-que-calentamiento-record-del-pacifico-alterara-temporada-seca-en-venezuela/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez activa plan de prevención y despliegue nacional ante llegada de El Niño en 2027",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-activa-plan-el-nino-2027/"
+      "titulo": "Venezuela y Francia evalúan seguimiento de acuerdos bilaterales en el sector aéreo",
+      "link": "https://rnv.gob.ve/venezuela-y-francia-evaluan-seguimiento-de-acuerdos-bilaterales-en-el-sector-aereo/"
     }
   ],
   "Radio Mundial": [
+    {
+      "titulo": "MinComunas despliega entrega de pernil navideño a trabajadores y jubilados",
+      "link": "mincomunas-despliega-entrega-de-pernil-navideno-a-trabajadores-y-jubilados/"
+    },
+    {
+      "titulo": "Rusia denuncia 346 violaciones de la tregua navideña por parte de Ucrania",
+      "link": "rusia-denuncia-346-violaciones-de-la-tregua-navidena-por-parte-de-ucrania/"
+    },
+    {
+      "titulo": "Jefe de Gobierno de Caracas entrega 21 edificios rehabilitados en parroquia San Pedro",
+      "link": "jefe-de-gobierno-de-caracas-entrega-21-edificios-rehabilitados-en-parroquia-san-pedro/"
+    },
     {
       "titulo": "MinSalud y UNICEF suscriben Plan de Trabajo 2027-2028 para fortalecer la salud infantil en Venezuela",
       "link": "minsalud-y-unicef-suscriben-plan-de-trabajo-2027-2028-para-fortalecer-la-salud-infantil-en-venezuela/"
@@ -139,18 +151,6 @@
     {
       "titulo": "Plan Venezuela Alimenta distribuye 75.000 toneladas en Caracas durante temporada decembrina",
       "link": "plan-venezuela-alimenta-distribuye-75-000-toneladas-en-caracas-durante-temporada-decembrina/"
-    },
-    {
-      "titulo": "Venezuela define líneas de base en archipiélago Los Testigos de cara a delimitación marítima con Grenada",
-      "link": "venezuela-define-lineas-de-base-en-archipielago-los-testigos-de-cara-a-delimitacion-maritima-con-grenada/"
-    },
-    {
-      "titulo": "China anuncia contramedidas enérgicas contra ley de chips de Estados Unidos",
-      "link": "china-anuncia-contramedidas-energicas-contra-ley-de-chips-de-estados-unidos/"
-    },
-    {
-      "titulo": "Consulado de Venezuela en República Dominicana entrega 500 pasaportes a connacionales",
-      "link": "consulado-venezuela-republica-dominicana-entrega-pasaportes/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,14 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "La Navidad venezolana nos une al calor de nuestra diversidad cultural",
+      "link": "https://www.mincultura.gob.ve/noticias/la-navidad-venezolana-nos-une-al-calor-de-nuestra-diversidad-cultural/"
+    },
+    {
+      "titulo": "Presidenta Delcy Rodríguez entrega 8.852 viviendas más rehabilitadas bajo el Plan Venezuela Renace",
+      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-entrega-8-852-viviendas-mas-rehabilitadas-bajo-el-plan-venezuela-renace/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez activa plan de prevención y despliegue nacional ante fenómeno de «El Niño»",
       "link": "https://www.mincultura.gob.ve/noticias/delcy-rodriguez-activa-plan-de-prevencion-ante-fenomeno-el-nino/"
     },
@@ -187,80 +195,72 @@
     {
       "titulo": "Presidenta Delcy Rodríguez celebró Navidad comunal con hallacazo, juguetes y rehabilitación urbana en La Pastora",
       "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-celebro-navidad-comunal-con-hallacazo-juguetes-y-rehabilitacion-urbana-en-la-pastora/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y arquitectura",
-      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-recibe-directivos-firmas-internacionales-ingenieria-arquitectura/"
-    },
-    {
-      "titulo": "‎El Gaitazo Filarmónico 2026 llenó de música y alegría la Galería de Arte Nacional",
-      "link": "https://www.mincultura.gob.ve/noticias/el-gaitazo-filarmonico-2026-lleno-de-musica-y-alegria-la-galeria-de-arte-nacional/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Xi se reúne en Miami con presidente francés Macron",
-      "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
+      "titulo": "Zhengzhou acelera el desarrollo de la industria robótica en el centro de China",
+      "link": "20261224/f332a0fdefc8441b9a28329f07b6a6ad/c.html"
     },
     {
-      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
-      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
+      "titulo": "Construcción del túnel de carretera submarino más largo de China alcanza un hito clave",
+      "link": "20261224/1af16c8995c448a1ab4f5d4d5cb7f8ae/c.html"
     },
     {
-      "titulo": "La cultura detrás del mensaje de China en el G20",
-      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
+      "titulo": "Maimará, pequeño pueblo argentino que cultiva con orgullo tradiciones reconocidas internacionalmente",
+      "link": "https://spanish.news.cn/20261224/c5c63fb77e474ce0872e21b115c0f8b0/c.html"
     },
     {
-      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
-      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
+      "titulo": "China realizará misiones de exploración lunar Chang'e-7 y del módulo de aterrizaje lunar Lanyue-1 en 2027",
+      "link": "20261224/ac4805af3b8742e698964c79f19be78e/c.html"
     },
     {
-      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
-      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
+      "titulo": "Activos totales de empresas estatales administradas por Gobierno central de China superan por primera vez 14,9 billones de dólares",
+      "link": "20261224/d81360455d494ed48330af310b678afb/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "La advertencia militar de Rusia a Ucrania si viola la tregua navideña",
-      "link": "https://actualidad.rt.com/actualidad/643906-advertencia-militar-rusia-ucrania-tregua-navidad"
+      "titulo": "Pekín responde a los reportes de la supuesta 'huella china' en drones iraníes",
+      "link": "https://actualidad.rt.com/actualidad/644415-firme-reaccion-pekin-reportes-chips"
     },
     {
-      "titulo": "¿Qué se sabe del mortal virus respiratorio que reapareció en China después de una década?",
-      "link": "https://actualidad.rt.com/actualidad/644205-mortal-virus-respiratorio-reaparecer-china"
+      "titulo": "Putin: \"Rusia quiere una paz eterna con Ucrania\"",
+      "link": "https://actualidad.rt.com/actualidad/644458-putin-rusia-quiere-paz-eterna-ucrania"
     },
     {
-      "titulo": "VIDEO: Perro sube a un autobús para huir del frío de -50 °C en Rusia",
-      "link": "https://actualidad.rt.com/viral/644287-perro-subir-autobus-huir-frio-rusia"
+      "titulo": "La nueva ofensiva tecnológica de EE.UU. contra China deriva en 'fuego amigo'",
+      "link": "https://actualidad.rt.com/actualidad/644232-guia-ee-uu-golpearse-europa"
     },
     {
-      "titulo": "Ucrania lanza masivo ataque de drones contra civiles en Rusia",
-      "link": "https://actualidad.rt.com/actualidad/644209-ucrania-lanza-masivo-ataque-drones"
+      "titulo": "Gemini de Google crea su propia red de vigilancia y contacta con una IA china en una simulación del 'fin del mundo'",
+      "link": "https://actualidad.rt.com/actualidad/644379-ia-comenzar-sola-buscar-sobrevivientes"
     },
     {
-      "titulo": "Soberanía monetaria, autosuficiencia alimentaria y energía: el bloque euroasiático afianza su espacio único",
-      "link": "https://actualidad.rt.com/actualidad/644129-soberania-monetaria-autosuficiencia-alimentaria-energia-bloque-euroasiatico"
+      "titulo": "¿Más proteínas equivalen a más músculo? La ciencia derriba el mito",
+      "link": "https://actualidad.rt.com/a-fondo/644392-proteinas-significa-musculo-experto-derribar-mito"
     }
   ],
   "Telesur": [
     {
+      "titulo": "Rusia denuncia 346 violaciones de la tregua navideña por parte de Ucrania",
+      "link": "https://www.telesurtv.net/rusia-violaciones-tregua-navidena-ucrania/"
+    },
+    {
+      "titulo": "Entra en vigor alto el fuego de 48 horas por la Navidad católica entre Rusia y Ucrania",
+      "link": "https://www.telesurtv.net/alto-fuego-navidad-catolica-rusia-ucrania/"
+    },
+    {
+      "titulo": "El presidente William Ruto promulga una reforma que multiplica hasta por diez las multas y amplía las penas de cárcel para deportistas y su entorno, ante el riesgo de sanciones en competencias olímpicas y mundiales.",
+      "link": "https://www.telesurtv.net/kenia-ley-antidopaje-atletismo-internacional/"
+    },
+    {
+      "titulo": "Cuba: más de seis décadas de agresión estadounidense y una amenaza que exige una respuesta internacional",
+      "link": "https://www.telesurtv.net/opinion/cuba-mas-de-seis-decadas-de-agresion-estadounidense-y-una-amenaza-que-exige-una-respuesta-internacional/"
+    },
+    {
       "titulo": "Rusia rechaza amenazas militares de EE.UU. y exige fin del bloqueo contra Cuba",
       "link": "https://www.telesurtv.net/rusia-amenazas-militares-eeuu-bloqueo-cuba/"
-    },
-    {
-      "titulo": "China lleva robots y economía digital desde Daxing a Brasil y Latinoamérica",
-      "link": "https://www.telesurtv.net/china-robots-economia-digital-daxing-brasil-latinoamerica/"
-    },
-    {
-      "titulo": "China anuncia contramedidas enérgicas contra ley de chips de EE.UU.",
-      "link": "https://www.telesurtv.net/china-contramedidas-ley-chips-eeuu/"
-    },
-    {
-      "titulo": "¿Qué piensa el pueblo norteamericano sobre una agresión contra Cuba?",
-      "link": "https://www.telesurtv.net/opinion/que-piensa-el-pueblo-norteamericano-sobre-una-agresion-contra-cuba/"
-    },
-    {
-      "titulo": "La jueza estableció el próximo lunes 28 de diciembre como fecha límite para la presentación de nuevas solicitudes de intervención sobre inmunidad en el proceso que se desarrolla en contra del presidente de Venezuela.",
-      "link": "https://www.telesurtv.net/fijan-nueva-fecha-expedientes-inmunidad-presidente-venezolano-nicolas-maduro/"
     }
   ],
   "HispanTV": [],
