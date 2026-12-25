@@ -1,6 +1,14 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Escuela Decolonial Comuna o Nada",
+      "link": "https://www.comunas.gob.ve/decolonial/"
+    },
+    {
+      "titulo": "Sistema de Registro de Consejos Comunales",
+      "link": "https://www.comunas.gob.ve/consejos-comunales-vocerias/"
+    },
+    {
       "titulo": "Comunas en Red Digital",
       "link": "https://www.comunas.gob.ve/numeros-poder-popular/comunas-en-red-digital/"
     },
@@ -11,14 +19,6 @@
     {
       "titulo": "Poder Popular Organizado de Mérida impulsa segundos proyectos comunitarios en 10 Comunas destacadas",
       "link": "https://www.comunas.gob.ve/2026/12/23/poder-popular-organizado-de-merida-impulsa-segundos-proyectos-comunitarios-en-10-comunas-destacadas/"
-    },
-    {
-      "titulo": "Mincomunas abastece a su fuerza laboral con víveres y proteínas",
-      "link": "https://www.comunas.gob.ve/2026/12/23/mincomunas-abastece-a-su-fuerza-laboral-con-viveres-y-proteinas/"
-    },
-    {
-      "titulo": "Plan Comunal del Cacao fortalece conocimientos sobre manejo integral del rubro en nueve estados del país",
-      "link": "https://www.comunas.gob.ve/2026/12/14/plan-comunal-del-cacao-fortalece-conocimientos-sobre-manejo-integral-rubro-nueve-estados-pais/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,6 +45,10 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
+      "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
+    },
+    {
       "titulo": "EEUU: Líder católico pide a Trump dialogar con Cuba y dejar de infligir sufrimiento a su pueblo",
       "link": "https://www.correodelorinoco.gob.ve/eeuu-lider-catolico-trump-dialogar-con-cuba-y-dejar-de-infligir-sufrimiento-a-su-pueblo/"
     },
@@ -59,35 +63,39 @@
     {
       "titulo": "Ministerio de Cultura invita a descargar aplicación «Leer con el Libertador»",
       "link": "https://www.correodelorinoco.gob.ve/ministerio-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador/"
-    },
-    {
-      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
     }
   ],
   "El Mazo Dando": [
     {
+      "titulo": "24/12/2026 07:05 PM\nPresidenta Delcy Rodríguez ofreció un mensaje navideño al Pueblo: ¡Feliz Navidad, Venezuela!",
+      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-ofrecio-un-mensaje-navideno-al-pueblo-feliz-navidad-venezuela"
+    },
+    {
+      "titulo": "24/12/2026 02:51 PM¡Píldoras del Mazo! Cabello: Mi cariño y respeto al Pueblo de Venezuela ¡Feliz Navidad!",
+      "link": "https://mazo4f.com/pildoras-del-mazo-cabello-mi-carino-y-respeto-al-pueblo-de-venezuela-feliz-navidad"
+    },
+    {
+      "titulo": "25/12/2026 12:00 PM\nGobierno Bolivariano inicia trabajos finales de la rehabilitación del puente El Cuño en Caracas",
+      "link": "https://mazo4f.com/gobierno-bolivariano-inicia-trabajos-finales-de-la-rehabilitacion-del-puente-el-cuno-en-caracas"
+    },
+    {
+      "titulo": "25/12/2026 10:08 AM\nMinisterio de Defensa de Rusia denuncia más de 3 mil violaciones ucranianas al alto el fuego",
+      "link": "https://mazo4f.com/ministerio-de-defensa-de-rusia-denuncia-mas-de-3-mil-violaciones-ucranianas-al-alto-el-fuego"
+    },
+    {
       "titulo": "24/12/2026 11:55 AM\nVenezuela y Francia fortalecen acuerdos de cooperación aeronáutica",
       "link": "https://mazo4f.com/venezuela-y-francia-fortalecen-acuerdos-de-cooperacion-aeronautica"
-    },
-    {
-      "titulo": "24/12/2026 09:10 AM\nGobierno Bolivariano rehabilitó Centro de Educación Inicial en Barinas",
-      "link": "https://mazo4f.com/gobierno-bolivariano-rehabilito-centro-de-educacion-inicial-en-barinas"
-    },
-    {
-      "titulo": "24/12/2026 08:39 AM\nGobierno nacional entregó créditos a siete juntas de condominio de Guarenas",
-      "link": "https://mazo4f.com/gobierno-nacional-entrego-creditos-a-siete-juntas-de-condominio-de-guarenas"
-    },
-    {
-      "titulo": "24/12/2026 08:31 AM\nPlan Venezuela Renace entrega créditos sociales a 70 familias vía Banco del Tesoro",
-      "link": "https://mazo4f.com/plan-venezuela-renace-entrega-creditos-sociales-a-70-familias-via-banco-del-tesoro"
-    },
-    {
-      "titulo": "23/12/2026 11:14 PM\nUcrania y Rusia inician la tregua navideña tras bombardeos rusos",
-      "link": "https://mazo4f.com/ucrania-y-rusia-inician-la-tregua-navidena-tras-bombardeos-rusos"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Presidenta Delcy Rodríguez envía al pueblo un mensaje navideño de esperanza, crecimiento económico y unión familiar",
+      "link": "https://vtv.com.ve/presidenta-delcy-rodriguez-envia-pueblo-mensaje-navideno/"
+    },
+    {
+      "titulo": "Así se vive y se saborea la Navidad en Venezuela entre hallacas, dulces y tradiciones",
+      "link": "https://vtv.com.ve/navidad-venezuela-hallacas-dulces-tradiciones/"
+    },
     {
       "titulo": "Venezuela y Unicef suscriben Plan de Trabajo 2027-2028 para fortalecer la salud infantil",
       "link": "https://vtv.com.ve/venezuela-unicef-suscriben-plan-trabajo-salud-infantil/"
@@ -99,39 +107,39 @@
     {
       "titulo": "Monseñor Benito Méndez destaca la tradición navideña de las misas de aguinaldo en Venezuela",
       "link": "https://vtv.com.ve/monsenor-mendez-tradicion-navidena-misas-aguinaldo-venezuela/"
-    },
-    {
-      "titulo": "¿Conoce los juguetes más buscados en Venezuela en estas navidades?",
-      "link": "https://www.youtube.com/watch?v=1UkuGJDRFbc"
-    },
-    {
-      "titulo": "Ejecutivo Nacional refuerza la generación termoeléctrica del país",
-      "link": "https://vtv.com.ve/ejecutivo-nacional-refuerza-generacion-termoelectrica-pais/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Gobierno Nacional entregó juguetes en campamentos de Ciudad Caribia",
-      "link": "https://rnv.gob.ve/entrega-juguetes-campamentos-ciudad-caribia/"
+      "titulo": "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-envia-mensaje-navideno-a-venezuela/"
     },
     {
-      "titulo": "Gobierno Bolivariano anuncia plan maestro de desarrollo integral para La Guaira",
-      "link": "https://rnv.gob.ve/plan-maestro-desarrollo-la-guaira/"
+      "titulo": "Más de 404 mil personas se han movilizado por vía terrestre durante navidades en Venezuela",
+      "link": "https://rnv.gob.ve/mas-de-404-mil-personas-se-movilizan-por-via-terrestre/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez entrega 8.852 viviendas más rehabilitadas bajo el Plan Venezuela Renace",
-      "link": "https://rnv.gob.ve/recuperacion-viviendas-la-guaira-2027/"
+      "titulo": "Ministro Cabello envía mensaje de Navidad y unión a Venezuela",
+      "link": "https://rnv.gob.ve/cabello-envia-mensaje-de-navidad-y-union-a-venezuela/"
     },
     {
-      "titulo": "Ministro Yván Gil advierte que calentamiento récord del Pacífico alterará temporada seca en Venezuela",
-      "link": "https://rnv.gob.ve/ministro-yvan-gil-advierte-que-calentamiento-record-del-pacifico-alterara-temporada-seca-en-venezuela/"
+      "titulo": "Tradiciones y mesa compartida marcan la Navidad del pueblo venezolano",
+      "link": "https://rnv.gob.ve/tradiciones-y-mesa-compartida-marcan-navidad-venezuela/"
     },
     {
-      "titulo": "Venezuela y Francia evalúan seguimiento de acuerdos bilaterales en el sector aéreo",
-      "link": "https://rnv.gob.ve/venezuela-y-francia-evaluan-seguimiento-de-acuerdos-bilaterales-en-el-sector-aereo/"
+      "titulo": "Observación espacial para proteger las cuencas hidrográficas de Venezuela",
+      "link": "https://rnv.gob.ve/observacion-espacial-protege-cuencas-hidrograficas/"
     }
   ],
   "Radio Mundial": [
+    {
+      "titulo": "León XIV llama a “despertar” las conciencias y a actuar con humanidad",
+      "link": "leon-xiv-llama-a-despertar-las-conciencias-y-a-actuar-con-humanidad/"
+    },
+    {
+      "titulo": "Gobierno nacional activa despliegue preventivo y de contingencia para afrontar fenómeno climático El Niño",
+      "link": "gobierno-nacional-activa-despliegue-preventivo-y-de-contingencia-para-afrontar-fenomeno-climatico-el-nino/"
+    },
     {
       "titulo": "MinComunas despliega entrega de pernil navideño a trabajadores y jubilados",
       "link": "mincomunas-despliega-entrega-de-pernil-navideno-a-trabajadores-y-jubilados/"
@@ -143,14 +151,6 @@
     {
       "titulo": "Jefe de Gobierno de Caracas entrega 21 edificios rehabilitados en parroquia San Pedro",
       "link": "jefe-de-gobierno-de-caracas-entrega-21-edificios-rehabilitados-en-parroquia-san-pedro/"
-    },
-    {
-      "titulo": "MinSalud y UNICEF suscriben Plan de Trabajo 2027-2028 para fortalecer la salud infantil en Venezuela",
-      "link": "minsalud-y-unicef-suscriben-plan-de-trabajo-2027-2028-para-fortalecer-la-salud-infantil-en-venezuela/"
-    },
-    {
-      "titulo": "Plan Venezuela Alimenta distribuye 75.000 toneladas en Caracas durante temporada decembrina",
-      "link": "plan-venezuela-alimenta-distribuye-75-000-toneladas-en-caracas-durante-temporada-decembrina/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela",
+      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-dirige-mensaje-navideno-de-esperanza-reencuentro-y-crecimiento-para-venezuela/"
+    },
+    {
       "titulo": "La Navidad venezolana nos une al calor de nuestra diversidad cultural",
       "link": "https://www.mincultura.gob.ve/noticias/la-navidad-venezolana-nos-une-al-calor-de-nuestra-diversidad-cultural/"
     },
@@ -191,57 +195,65 @@
     {
       "titulo": "Presidenta Delcy Rodríguez lideró firma de instrumentos de cooperación en hidrocarburos con inversionistas internacionales",
       "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidero-firma-de-instrumentos-de-cooperacion-en-hidrocarburos-con-inversionistas-internacionales/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez celebró Navidad comunal con hallacazo, juguetes y rehabilitación urbana en La Pastora",
-      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-celebro-navidad-comunal-con-hallacazo-juguetes-y-rehabilitacion-urbana-en-la-pastora/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Zhengzhou acelera el desarrollo de la industria robótica en el centro de China",
-      "link": "20261224/f332a0fdefc8441b9a28329f07b6a6ad/c.html"
+      "titulo": "IED de alta tecnología de China registra sólido crecimiento del 26,5% en primeros 11 meses de 2026",
+      "link": "20261225/0ff7acb127e54c4f9c55327bcf0ecd7e/c.html"
     },
     {
-      "titulo": "Construcción del túnel de carretera submarino más largo de China alcanza un hito clave",
-      "link": "20261224/1af16c8995c448a1ab4f5d4d5cb7f8ae/c.html"
+      "titulo": "Enfoque de China: China planea 8 misiones espaciales para 2027, incluyendo pruebas de naves tripuladas, cohetes y módulos de aterrizaje lunar",
+      "link": "20261225/3106987cc25f4462903b28301819114b/c.html"
     },
     {
-      "titulo": "Maimará, pequeño pueblo argentino que cultiva con orgullo tradiciones reconocidas internacionalmente",
-      "link": "https://spanish.news.cn/20261224/c5c63fb77e474ce0872e21b115c0f8b0/c.html"
+      "titulo": "Volkswagen exporta su primer vehículo de nueva energía desarrollado en China",
+      "link": "20261225/b86fdf17e857483ea81b9280bf242af3/c.html"
     },
     {
-      "titulo": "China realizará misiones de exploración lunar Chang'e-7 y del módulo de aterrizaje lunar Lanyue-1 en 2027",
-      "link": "20261224/ac4805af3b8742e698964c79f19be78e/c.html"
+      "titulo": "China ampliará gasto fiscal en 2027, afirma ministro de Hacienda",
+      "link": "20261225/e535357170384106a2bb300b36874f1a/c.html"
     },
     {
-      "titulo": "Activos totales de empresas estatales administradas por Gobierno central de China superan por primera vez 14,9 billones de dólares",
-      "link": "20261224/d81360455d494ed48330af310b678afb/c.html"
+      "titulo": "China rescata a cuatro marineros de Malasia en Mar Meridional de China",
+      "link": "20261224/a69ef4c27ecb47c5bc9ac29e973fbc48/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "Pekín responde a los reportes de la supuesta 'huella china' en drones iraníes",
-      "link": "https://actualidad.rt.com/actualidad/644415-firme-reaccion-pekin-reportes-chips"
+      "titulo": "Rusia da una \"respuesta adecuada\" a las violaciones del alto el fuego por Ucrania",
+      "link": "https://actualidad.rt.com/actualidad/644561-rusia-respuesta-violaciones-alto-fuego-ucrania"
     },
     {
-      "titulo": "Putin: \"Rusia quiere una paz eterna con Ucrania\"",
-      "link": "https://actualidad.rt.com/actualidad/644458-putin-rusia-quiere-paz-eterna-ucrania"
+      "titulo": "China expresa su apoyo a Cuba y lanza un llamado a EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/644550-china-apoyo-cuba-llamado-eeuu"
     },
     {
-      "titulo": "La nueva ofensiva tecnológica de EE.UU. contra China deriva en 'fuego amigo'",
-      "link": "https://actualidad.rt.com/actualidad/644232-guia-ee-uu-golpearse-europa"
+      "titulo": "Putin: Rusia mantiene con firmeza el cuarto puesto entre las mayores economías del mundo",
+      "link": "https://actualidad.rt.com/actualidad/644591-putin-rusia-mantiene-firmeza-cuarto-puesto-economias-mundiales"
     },
     {
-      "titulo": "Gemini de Google crea su propia red de vigilancia y contacta con una IA china en una simulación del 'fin del mundo'",
-      "link": "https://actualidad.rt.com/actualidad/644379-ia-comenzar-sola-buscar-sobrevivientes"
+      "titulo": "Bruselas se blinda contra el 'enemigo interno' con la mirada puesta en Rusia",
+      "link": "https://actualidad.rt.com/actualidad/644567-bruselas-blinda-enemigo-interno-mirada-puesta-rusia"
     },
     {
-      "titulo": "¿Más proteínas equivalen a más músculo? La ciencia derriba el mito",
-      "link": "https://actualidad.rt.com/a-fondo/644392-proteinas-significa-musculo-experto-derribar-mito"
+      "titulo": "¿Está Kiev dispuesto a que resurja Al Qaeda para herir a Rusia?",
+      "link": "https://actualidad.rt.com/actualidad/644481-esta-kiev-dispuesto-arriesgar-resurgimiento"
     }
   ],
   "Telesur": [
+    {
+      "titulo": "China exige a EE.UU. cesar amenazas militares contra Cuba",
+      "link": "https://www.telesurtv.net/china-exige-eeuu-cesar-amenazas-cuba/"
+    },
+    {
+      "titulo": "Rusia denuncia más de 3.500 violaciones ucranianas durante la tregua navideña",
+      "link": "https://www.telesurtv.net/rusia-violaciones-ucranianas-tregua-navidena/"
+    },
+    {
+      "titulo": "China responderá con firmeza si EE.UU. promulga nuevas restricciones a la exportación de chips de IA",
+      "link": "https://www.telesurtv.net/china-eeuu-restricciones-exportacion-chips-ia/"
+    },
     {
       "titulo": "Rusia denuncia 346 violaciones de la tregua navideña por parte de Ucrania",
       "link": "https://www.telesurtv.net/rusia-violaciones-tregua-navidena-ucrania/"
@@ -249,18 +261,6 @@
     {
       "titulo": "Entra en vigor alto el fuego de 48 horas por la Navidad católica entre Rusia y Ucrania",
       "link": "https://www.telesurtv.net/alto-fuego-navidad-catolica-rusia-ucrania/"
-    },
-    {
-      "titulo": "El presidente William Ruto promulga una reforma que multiplica hasta por diez las multas y amplía las penas de cárcel para deportistas y su entorno, ante el riesgo de sanciones en competencias olímpicas y mundiales.",
-      "link": "https://www.telesurtv.net/kenia-ley-antidopaje-atletismo-internacional/"
-    },
-    {
-      "titulo": "Cuba: más de seis décadas de agresión estadounidense y una amenaza que exige una respuesta internacional",
-      "link": "https://www.telesurtv.net/opinion/cuba-mas-de-seis-decadas-de-agresion-estadounidense-y-una-amenaza-que-exige-una-respuesta-internacional/"
-    },
-    {
-      "titulo": "Rusia rechaza amenazas militares de EE.UU. y exige fin del bloqueo contra Cuba",
-      "link": "https://www.telesurtv.net/rusia-amenazas-militares-eeuu-bloqueo-cuba/"
     }
   ],
   "HispanTV": [],
