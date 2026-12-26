@@ -45,6 +45,10 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
+      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
+    },
+    {
       "titulo": "Luis Alberto Pérez, presidente del BCV: El Plan Económico Venezuela Renace dará el comienzo de la estabilización en el país",
       "link": "https://www.correodelorinoco.gob.ve/luis-alberto-perez-presidente-bcv-el-plan-economico-venezuela-renace-dara-el-comienzo-de-la-estabilizacion-en-el-pais/"
     },
@@ -59,13 +63,17 @@
     {
       "titulo": "Asamblea Nacional designará en enero a los nuevos magistrados del TSJ",
       "link": "https://www.correodelorinoco.gob.ve/asamblea-nacional-designara-enero-a-los-nuevos-magistrados-del-tsj/"
-    },
-    {
-      "titulo": "Ministerio de Cultura invita a descargar aplicación «Leer con el Libertador»",
-      "link": "https://www.correodelorinoco.gob.ve/ministerio-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "26/12/2026 11:02 AM\nGobierno Bolivariano de Carabobo entregó seis quirófanos a la Ciudad Hospitalaria Enrique Tejera",
+      "link": "https://mazo4f.com/gobierno-bolivariano-de-carabobo-entrego-seis-quirofanos-a-la-ciudad-hospitalaria-enrique-tejera"
+    },
+    {
+      "titulo": "26/12/2026 10:20 AM\nPlan nacional controla más de 1 mil 700 incendios forestales en 2026",
+      "link": "https://mazo4f.com/plan-nacional-controla-mas-de-1-mil-700-incendios-forestales-en-2026"
+    },
     {
       "titulo": "24/12/2026 07:05 PM\nPresidenta Delcy Rodríguez ofreció un mensaje navideño al Pueblo: ¡Feliz Navidad, Venezuela!",
       "link": "https://mazo4f.com/presidenta-delcy-rodriguez-ofrecio-un-mensaje-navideno-al-pueblo-feliz-navidad-venezuela"
@@ -77,14 +85,6 @@
     {
       "titulo": "25/12/2026 12:00 PM\nGobierno Bolivariano inicia trabajos finales de la rehabilitación del puente El Cuño en Caracas",
       "link": "https://mazo4f.com/gobierno-bolivariano-inicia-trabajos-finales-de-la-rehabilitacion-del-puente-el-cuno-en-caracas"
-    },
-    {
-      "titulo": "25/12/2026 10:08 AM\nMinisterio de Defensa de Rusia denuncia más de 3 mil violaciones ucranianas al alto el fuego",
-      "link": "https://mazo4f.com/ministerio-de-defensa-de-rusia-denuncia-mas-de-3-mil-violaciones-ucranianas-al-alto-el-fuego"
-    },
-    {
-      "titulo": "24/12/2026 11:55 AM\nVenezuela y Francia fortalecen acuerdos de cooperación aeronáutica",
-      "link": "https://mazo4f.com/venezuela-y-francia-fortalecen-acuerdos-de-cooperacion-aeronautica"
     }
   ],
   "VTV": [
@@ -111,6 +111,14 @@
   ],
   "RNV": [
     {
+      "titulo": "Mensaje navideño del presidente de la AN Jorge Rodríguez a los venezolanos",
+      "link": "https://rnv.gob.ve/jorge-rodriguez-envia-mensaje-navideno-a-venezolanos/"
+    },
+    {
+      "titulo": "Ministro Yván Gil advierte que calentamiento récord del Pacífico alterará temporada seca en Venezuela",
+      "link": "https://rnv.gob.ve/ministro-yvan-gil-advierte-que-calentamiento-record-del-pacifico-alterara-temporada-seca-en-venezuela/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela",
       "link": "https://rnv.gob.ve/delcy-rodriguez-envia-mensaje-navideno-a-venezuela/"
     },
@@ -121,36 +129,28 @@
     {
       "titulo": "Ministro Cabello envía mensaje de Navidad y unión a Venezuela",
       "link": "https://rnv.gob.ve/cabello-envia-mensaje-de-navidad-y-union-a-venezuela/"
-    },
-    {
-      "titulo": "Tradiciones y mesa compartida marcan la Navidad del pueblo venezolano",
-      "link": "https://rnv.gob.ve/tradiciones-y-mesa-compartida-marcan-navidad-venezuela/"
-    },
-    {
-      "titulo": "Observación espacial para proteger las cuencas hidrográficas de Venezuela",
-      "link": "https://rnv.gob.ve/observacion-espacial-protege-cuencas-hidrograficas/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "León XIV llama a “despertar” las conciencias y a actuar con humanidad",
-      "link": "leon-xiv-llama-a-despertar-las-conciencias-y-a-actuar-con-humanidad/"
+      "titulo": "Mérida entrega financiamiento retornable a unidades productivas y empresas comunales",
+      "link": "merida-entrega-financiamiento-retornable-a-unidades-productivas-y-empresas-comunales/"
     },
     {
-      "titulo": "Gobierno nacional activa despliegue preventivo y de contingencia para afrontar fenómeno climático El Niño",
-      "link": "gobierno-nacional-activa-despliegue-preventivo-y-de-contingencia-para-afrontar-fenomeno-climatico-el-nino/"
+      "titulo": "Parque Nacional Sierra Nevada destaca su biodiversidad y legado andino entre Mérida y Barinas",
+      "link": "parque-nacional-sierra-nevada-destaca-su-biodiversidad-y-legado-andino-entre-merida-y-barinas/"
     },
     {
-      "titulo": "MinComunas despliega entrega de pernil navideño a trabajadores y jubilados",
-      "link": "mincomunas-despliega-entrega-de-pernil-navideno-a-trabajadores-y-jubilados/"
+      "titulo": "Plan Venezuela Renace beneficia a 1.500 habitantes con la recuperación del Edificio San Carlos",
+      "link": "plan-venezuela-renace-beneficia-a-1-500-habitantes-con-la-recuperacion-del-edificio-san-carlos/"
     },
     {
-      "titulo": "Rusia denuncia 346 violaciones de la tregua navideña por parte de Ucrania",
-      "link": "rusia-denuncia-346-violaciones-de-la-tregua-navidena-por-parte-de-ucrania/"
+      "titulo": "Cifras históricas: Venezuela lidera en 2026 la digitalización financiera en América Latina",
+      "link": "cifras-historicas-venezuela-lidera-en-2026-la-digitalizacion-financiera-en-america-latina/"
     },
     {
-      "titulo": "Jefe de Gobierno de Caracas entrega 21 edificios rehabilitados en parroquia San Pedro",
-      "link": "jefe-de-gobierno-de-caracas-entrega-21-edificios-rehabilitados-en-parroquia-san-pedro/"
+      "titulo": "Vicepresidente Miguel Ángel Pérez Pirela envía mensaje de Navidad a Venezuela",
+      "link": "vicepresidente-miguel-angel-perez-pirela-envia-mensaje-de-navidad-a-venezuela/"
     }
   ],
   "La Radio del Sur": [
@@ -199,68 +199,68 @@
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "IED de alta tecnología de China registra sólido crecimiento del 26,5% en primeros 11 meses de 2026",
-      "link": "20261225/0ff7acb127e54c4f9c55327bcf0ecd7e/c.html"
+      "titulo": "Distrito cultural reconvertido de una antigua central eléctrica en Anhui",
+      "link": "https://spanish.news.cn/20261226/9a1cd198bef348c69f397652d46a9ca3/c.html"
     },
     {
-      "titulo": "Enfoque de China: China planea 8 misiones espaciales para 2027, incluyendo pruebas de naves tripuladas, cohetes y módulos de aterrizaje lunar",
-      "link": "20261225/3106987cc25f4462903b28301819114b/c.html"
+      "titulo": "China señala que EEUU debe asumir plena responsabilidad por conmociones y caos si se implementa legislación de control de exportaciones",
+      "link": "20261225/e294299b0a1d47cf9aa8ea73f75dfc75/c.html"
     },
     {
-      "titulo": "Volkswagen exporta su primer vehículo de nueva energía desarrollado en China",
-      "link": "20261225/b86fdf17e857483ea81b9280bf242af3/c.html"
+      "titulo": "China adopta un enfoque más flexible para formación de talento de alto nivel y demanda urgente",
+      "link": "20261225/5d23883a57514cea8a783cddb4fe60dd/c.html"
     },
     {
-      "titulo": "China ampliará gasto fiscal en 2027, afirma ministro de Hacienda",
-      "link": "20261225/e535357170384106a2bb300b36874f1a/c.html"
+      "titulo": "China critica promoción de monumentos conmemorativos para Ejército Imperial Japonés por parte de Japón",
+      "link": "20261225/cf556b56b05b4f67b273990110633038/c.html"
     },
     {
-      "titulo": "China rescata a cuatro marineros de Malasia en Mar Meridional de China",
-      "link": "20261224/a69ef4c27ecb47c5bc9ac29e973fbc48/c.html"
+      "titulo": "Policía de China, Myanmar y Tailandia arresta a 478 sospechosos en operación contra fraude de telecomunicaciones",
+      "link": "20261226/c5ab96c494954ae29ff2aa62c67dda1c/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "Rusia da una \"respuesta adecuada\" a las violaciones del alto el fuego por Ucrania",
-      "link": "https://actualidad.rt.com/actualidad/644561-rusia-respuesta-violaciones-alto-fuego-ucrania"
+      "titulo": "China advierte de un \"caos\" global por acciones de EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/644683-china-advierte-caos-global-acciones-eeuu"
     },
     {
-      "titulo": "China expresa su apoyo a Cuba y lanza un llamado a EE.UU.",
-      "link": "https://actualidad.rt.com/actualidad/644550-china-apoyo-cuba-llamado-eeuu"
+      "titulo": "VIDEO: Rusia lanza con éxito un potente cohete con un satélite militar",
+      "link": "https://actualidad.rt.com/actualidad/644705-video-rusia-lanzar-espacio-potente-cohete"
     },
     {
-      "titulo": "Putin: Rusia mantiene con firmeza el cuarto puesto entre las mayores economías del mundo",
-      "link": "https://actualidad.rt.com/actualidad/644591-putin-rusia-mantiene-firmeza-cuarto-puesto-economias-mundiales"
+      "titulo": "El frío que podría calentar las relaciones entre Rusia y EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/644592-deshielo-artico-potencial-alianza-dos-gigantes"
     },
     {
-      "titulo": "Bruselas se blinda contra el 'enemigo interno' con la mirada puesta en Rusia",
-      "link": "https://actualidad.rt.com/actualidad/644567-bruselas-blinda-enemigo-interno-mirada-puesta-rusia"
+      "titulo": "FOTOS: China refuerza su escudo láser contra drones con dos modernos sistemas",
+      "link": "https://actualidad.rt.com/actualidad/644655-china-revela-nuevo-escudo-laser-contra-drones"
     },
     {
-      "titulo": "¿Está Kiev dispuesto a que resurja Al Qaeda para herir a Rusia?",
-      "link": "https://actualidad.rt.com/actualidad/644481-esta-kiev-dispuesto-arriesgar-resurgimiento"
+      "titulo": "¿Por qué uno de los principales aliados de EE.UU. busca protección en China?",
+      "link": "https://actualidad.rt.com/actualidad/644605-principales-aliados-eeuu-busca-proteccion-china"
     }
   ],
   "Telesur": [
     {
-      "titulo": "China exige a EE.UU. cesar amenazas militares contra Cuba",
-      "link": "https://www.telesurtv.net/china-exige-eeuu-cesar-amenazas-cuba/"
+      "titulo": "Cuba afirma que jamás renunciará a ser un Estado soberano ni a promover la justicia social y equidad",
+      "link": "https://www.telesurtv.net/cuba-jamas-renunciara-estado-soberano-justicia-social-equidad/"
     },
     {
-      "titulo": "Rusia denuncia más de 3.500 violaciones ucranianas durante la tregua navideña",
-      "link": "https://www.telesurtv.net/rusia-violaciones-ucranianas-tregua-navidena/"
+      "titulo": "Cuba solicita la adhesión a periodistas y comunicadores contra agresión militar del Gobierno de EE.UU.",
+      "link": "https://www.telesurtv.net/cuba-solicita-adhesion-periodistas-comunicadores-agresion-militar-eeuu/"
     },
     {
-      "titulo": "China responderá con firmeza si EE.UU. promulga nuevas restricciones a la exportación de chips de IA",
-      "link": "https://www.telesurtv.net/china-eeuu-restricciones-exportacion-chips-ia/"
+      "titulo": "China alerta que nueva ley de EE.UU. desatará caos comercial global",
+      "link": "https://www.telesurtv.net/china-alerta-nueva-ley-ee-uu-desatara-caos-comercial-global/"
     },
     {
-      "titulo": "Rusia denuncia 346 violaciones de la tregua navideña por parte de Ucrania",
-      "link": "https://www.telesurtv.net/rusia-violaciones-tregua-navidena-ucrania/"
+      "titulo": "Rusia reanuda operaciones en Ucrania tras el fin de la tregua navideña",
+      "link": "https://www.telesurtv.net/rusia-operaciones-ucrania-fin-tregua-navidena/"
     },
     {
-      "titulo": "Entra en vigor alto el fuego de 48 horas por la Navidad católica entre Rusia y Ucrania",
-      "link": "https://www.telesurtv.net/alto-fuego-navidad-catolica-rusia-ucrania/"
+      "titulo": "Rusia defiende la soberanía tecnológica y acceso igualitario a la IA",
+      "link": "https://www.telesurtv.net/rusia-soberania-acceso-igualitario-ia/"
     }
   ],
   "HispanTV": [],
