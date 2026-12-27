@@ -45,6 +45,14 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Gobierno nacional entregó 166 viviendas en Yaracuy",
+      "link": "https://www.correodelorinoco.gob.ve/gobierno-nacional-entrego-166-viviendas-en-yaracuy/"
+    },
+    {
+      "titulo": "Ministerio de Cultura invita a descargar aplicación «Leer con el Libertador»",
+      "link": "https://www.correodelorinoco.gob.ve/ministerio-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador/"
+    },
+    {
       "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
     },
@@ -55,17 +63,21 @@
     {
       "titulo": "EEUU: Líder católico pide a Trump dialogar con Cuba y dejar de infligir sufrimiento a su pueblo",
       "link": "https://www.correodelorinoco.gob.ve/eeuu-lider-catolico-trump-dialogar-con-cuba-y-dejar-de-infligir-sufrimiento-a-su-pueblo/"
-    },
-    {
-      "titulo": "Venezuela y Rusia fortalecen lazos con intercambio cultural por llegada del Año Nuevo 2027",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-rusia-fortalecen-lazos-con-intercambio-cultural-por-llegada-del-ano-nuevo-2027/"
-    },
-    {
-      "titulo": "Asamblea Nacional designará en enero a los nuevos magistrados del TSJ",
-      "link": "https://www.correodelorinoco.gob.ve/asamblea-nacional-designara-enero-a-los-nuevos-magistrados-del-tsj/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "27/12/2026 12:15 PM\nGobernación de Aragua entregó nuevo espacio cultural y recreativo en honor al cacao de Chuao",
+      "link": "https://mazo4f.com/gobernacion-de-aragua-entrego-nuevo-espacio-cultural-y-recreativo-en-honor-al-cacao-de-chuao"
+    },
+    {
+      "titulo": "27/12/2026 10:17 AM\nEfectivos del Sistema Nacional de Gestión de Riesgo controlaron y extinguieron siete incendios en Trujillo",
+      "link": "https://mazo4f.com/efectivos-del-sistema-nacional-de-gestion-de-riesgo-controlaron-y-extinguieron-siete-incendios-en-trujillo"
+    },
+    {
+      "titulo": "27/12/2026 10:09 AM\nPutin manifiesta disposición de Rusia para restaurar relaciones con Europa y lograr la paz en Ucrania",
+      "link": "https://mazo4f.com/putin-manifiesta-disposicion-de-rusia-para-restaurar-relaciones-con-europa-y-lograr-la-paz-en-ucrania"
+    },
     {
       "titulo": "26/12/2026 11:02 AM\nGobierno Bolivariano de Carabobo entregó seis quirófanos a la Ciudad Hospitalaria Enrique Tejera",
       "link": "https://mazo4f.com/gobierno-bolivariano-de-carabobo-entrego-seis-quirofanos-a-la-ciudad-hospitalaria-enrique-tejera"
@@ -73,84 +85,72 @@
     {
       "titulo": "26/12/2026 10:20 AM\nPlan nacional controla más de 1 mil 700 incendios forestales en 2026",
       "link": "https://mazo4f.com/plan-nacional-controla-mas-de-1-mil-700-incendios-forestales-en-2026"
-    },
-    {
-      "titulo": "24/12/2026 07:05 PM\nPresidenta Delcy Rodríguez ofreció un mensaje navideño al Pueblo: ¡Feliz Navidad, Venezuela!",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-ofrecio-un-mensaje-navideno-al-pueblo-feliz-navidad-venezuela"
-    },
-    {
-      "titulo": "24/12/2026 02:51 PM¡Píldoras del Mazo! Cabello: Mi cariño y respeto al Pueblo de Venezuela ¡Feliz Navidad!",
-      "link": "https://mazo4f.com/pildoras-del-mazo-cabello-mi-carino-y-respeto-al-pueblo-de-venezuela-feliz-navidad"
-    },
-    {
-      "titulo": "25/12/2026 12:00 PM\nGobierno Bolivariano inicia trabajos finales de la rehabilitación del puente El Cuño en Caracas",
-      "link": "https://mazo4f.com/gobierno-bolivariano-inicia-trabajos-finales-de-la-rehabilitacion-del-puente-el-cuno-en-caracas"
     }
   ],
   "VTV": [
     {
+      "titulo": "Gobierno nacional ha entregado 27 mil viviendas para atender a familias afectadas por el evento sísmico",
+      "link": "https://vtv.com.ve/gobierno-entregado-27mil-viviendas-atender-familias-afectadas-evento-sismico/"
+    },
+    {
+      "titulo": "Barcaza Powership de 75 MW sale de Curazao rumbo a Venezuela para el fortalecimiento del SEN (+FOTOS)",
+      "link": "https://vtv.com.ve/barcaza-powership-curazao-venezuela-fortalecimiento-sen/"
+    },
+    {
+      "titulo": "Entérate sobre los logros del Plan Agroalimentario Comunal 2026",
+      "link": "https://vtv.com.ve/enterate-logros-plan-agroalimentario-comunal/"
+    },
+    {
+      "titulo": "Netflix estrenará adaptación de Las crónicas de Narnia en 2027 en medio de críticas",
+      "link": "https://vtv.com.ve/netflix-estrenara-adaptacion-cronicas-narnia/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez envía al pueblo un mensaje navideño de esperanza, crecimiento económico y unión familiar",
       "link": "https://vtv.com.ve/presidenta-delcy-rodriguez-envia-pueblo-mensaje-navideno/"
-    },
-    {
-      "titulo": "Así se vive y se saborea la Navidad en Venezuela entre hallacas, dulces y tradiciones",
-      "link": "https://vtv.com.ve/navidad-venezuela-hallacas-dulces-tradiciones/"
-    },
-    {
-      "titulo": "Venezuela y Unicef suscriben Plan de Trabajo 2027-2028 para fortalecer la salud infantil",
-      "link": "https://vtv.com.ve/venezuela-unicef-suscriben-plan-trabajo-salud-infantil/"
-    },
-    {
-      "titulo": "Fenómeno El Niño provocará reducción de las lluvias en Venezuela en 2027",
-      "link": "https://vtv.com.ve/el-nino-reduccion-lluvias-venezuela-2027/"
-    },
-    {
-      "titulo": "Monseñor Benito Méndez destaca la tradición navideña de las misas de aguinaldo en Venezuela",
-      "link": "https://vtv.com.ve/monsenor-mendez-tradicion-navidena-misas-aguinaldo-venezuela/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Mensaje navideño del presidente de la AN Jorge Rodríguez a los venezolanos",
-      "link": "https://rnv.gob.ve/jorge-rodriguez-envia-mensaje-navideno-a-venezolanos/"
+      "titulo": "Presidente de la AN: Al 31 de diciembre no quedará ningún campamento transitorio con personas albergadas",
+      "link": "https://rnv.gob.ve/jorge-rodriguez-al-31-de-diciembre-cerraran-campamentos/"
     },
     {
-      "titulo": "Ministro Yván Gil advierte que calentamiento récord del Pacífico alterará temporada seca en Venezuela",
-      "link": "https://rnv.gob.ve/ministro-yvan-gil-advierte-que-calentamiento-record-del-pacifico-alterara-temporada-seca-en-venezuela/"
+      "titulo": "Protección social continuará en nuevos urbanismos para familias afectadas por los sismos",
+      "link": "https://rnv.gob.ve/proteccion-social-continuara-en-nuevos-urbanismos/"
     },
     {
-      "titulo": "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-envia-mensaje-navideno-a-venezuela/"
+      "titulo": "Presidenta Delcy Rodríguez lidera entrega nacional de viviendas desde urbanismo Sueños Azules en La Guaira",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-lidera-entrega-viviendas-en-la-guaira/"
     },
     {
-      "titulo": "Más de 404 mil personas se han movilizado por vía terrestre durante navidades en Venezuela",
-      "link": "https://rnv.gob.ve/mas-de-404-mil-personas-se-movilizan-por-via-terrestre/"
+      "titulo": "Plan Venezuela Renace entrega 84 viviendas en el estado Portuguesa",
+      "link": "https://rnv.gob.ve/plan-venezuela-renace-entrega-84-viviendas-portuguesa/"
     },
     {
-      "titulo": "Ministro Cabello envía mensaje de Navidad y unión a Venezuela",
-      "link": "https://rnv.gob.ve/cabello-envia-mensaje-de-navidad-y-union-a-venezuela/"
+      "titulo": "Aragua consolida entregas de viviendas del Plan Venezuela Renace en Maracay",
+      "link": "https://rnv.gob.ve/aragua-consolida-entregas-de-viviendas-en-maracay/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "!Faltan cinco pa’ las doce¡: Tradición y rituales que encienden el Año Nuevo en Venezuela",
+      "link": "faltan-cinco-pa-las-doce-tradicion-y-rituales-que-enciende-el-ano-nuevo-en-venezuela/"
+    },
+    {
+      "titulo": "Rusia anuncia la toma de tres localidades en las regiones ucranianas Donetsk y Zaporiyia",
+      "link": "rusia-anuncia-la-toma-de-tres-localidades-en-las-regiones-ucranianas-donetsk-y-zaporiyia/"
+    },
+    {
+      "titulo": "Gobierno Nacional entrega 166 viviendas equipadas en el estado Yaracuy",
+      "link": "gobierno-nacional-entrega-166-viviendas-equipadas-en-el-estado-yaracuy/"
+    },
+    {
+      "titulo": "Gobierno nacional entrega 188 nuevas viviendas en Carabobo tras sismos de junio",
+      "link": "gobierno-nacional-entrega-188-nuevas-viviendas-en-carabobo-tras-sismos-de-junio/"
+    },
+    {
       "titulo": "Mérida entrega financiamiento retornable a unidades productivas y empresas comunales",
       "link": "merida-entrega-financiamiento-retornable-a-unidades-productivas-y-empresas-comunales/"
-    },
-    {
-      "titulo": "Parque Nacional Sierra Nevada destaca su biodiversidad y legado andino entre Mérida y Barinas",
-      "link": "parque-nacional-sierra-nevada-destaca-su-biodiversidad-y-legado-andino-entre-merida-y-barinas/"
-    },
-    {
-      "titulo": "Plan Venezuela Renace beneficia a 1.500 habitantes con la recuperación del Edificio San Carlos",
-      "link": "plan-venezuela-renace-beneficia-a-1-500-habitantes-con-la-recuperacion-del-edificio-san-carlos/"
-    },
-    {
-      "titulo": "Cifras históricas: Venezuela lidera en 2026 la digitalización financiera en América Latina",
-      "link": "cifras-historicas-venezuela-lidera-en-2026-la-digitalizacion-financiera-en-america-latina/"
-    },
-    {
-      "titulo": "Vicepresidente Miguel Ángel Pérez Pirela envía mensaje de Navidad a Venezuela",
-      "link": "vicepresidente-miguel-angel-perez-pirela-envia-mensaje-de-navidad-a-venezuela/"
     }
   ],
   "La Radio del Sur": [
@@ -177,6 +177,10 @@
   ],
   "Ministerio de Cultura": [
     {
+      "titulo": "Presidenta Delcy Rodríguez lidera entrega nacional de viviendas desde urbanismo Sueños Azules en La Guaira",
+      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidera-entrega-nacional-de-viviendas-desde-urbanismo-suenos-azules-en-la-guaira/"
+    },
+    {
       "titulo": "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela",
       "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-dirige-mensaje-navideno-de-esperanza-reencuentro-y-crecimiento-para-venezuela/"
     },
@@ -191,76 +195,72 @@
     {
       "titulo": "Presidenta Delcy Rodríguez activa plan de prevención y despliegue nacional ante fenómeno de «El Niño»",
       "link": "https://www.mincultura.gob.ve/noticias/delcy-rodriguez-activa-plan-de-prevencion-ante-fenomeno-el-nino/"
-    },
-    {
-      "titulo": "Presidenta Delcy Rodríguez lideró firma de instrumentos de cooperación en hidrocarburos con inversionistas internacionales",
-      "link": "https://www.mincultura.gob.ve/noticias/presidenta-delcy-rodriguez-lidero-firma-de-instrumentos-de-cooperacion-en-hidrocarburos-con-inversionistas-internacionales/"
     }
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Distrito cultural reconvertido de una antigua central eléctrica en Anhui",
-      "link": "https://spanish.news.cn/20261226/9a1cd198bef348c69f397652d46a9ca3/c.html"
+      "titulo": "China lanza satélites desde el mar",
+      "link": "https://spanish.news.cn/20261227/e830b8bf70a640739f1bd74e9b1eb7ee/c.html"
     },
     {
-      "titulo": "China señala que EEUU debe asumir plena responsabilidad por conmociones y caos si se implementa legislación de control de exportaciones",
-      "link": "20261225/e294299b0a1d47cf9aa8ea73f75dfc75/c.html"
+      "titulo": "China recupera último volumen de manuscritos de seda más antiguos que se conservan",
+      "link": "20261226/cf4da61b49f545f482a7c14b477155ea/c.html"
     },
     {
-      "titulo": "China adopta un enfoque más flexible para formación de talento de alto nivel y demanda urgente",
-      "link": "20261225/5d23883a57514cea8a783cddb4fe60dd/c.html"
+      "titulo": "Especial Fin de Año: Cooperación entre China y América Latina en 2026 avanza con pasos firmes y mirada de futuro",
+      "link": "https://spanish.news.cn/20261227/0f4f46a44f5d4065aae3e169d6afd5fc/c.html"
     },
     {
-      "titulo": "China critica promoción de monumentos conmemorativos para Ejército Imperial Japonés por parte de Japón",
-      "link": "20261225/cf556b56b05b4f67b273990110633038/c.html"
+      "titulo": "La tecnología china Juncao empodera a las mujeres de Fiyi",
+      "link": "https://spanish.news.cn/20261227/cfaa0527974d49a29a9e64881a5748f0/c.html"
     },
     {
-      "titulo": "Policía de China, Myanmar y Tailandia arresta a 478 sospechosos en operación contra fraude de telecomunicaciones",
-      "link": "20261226/c5ab96c494954ae29ff2aa62c67dda1c/c.html"
+      "titulo": "Nuevos motores de crecimiento impulsan ganancias industriales de China un 14,8% en primeros 11 meses de 2026",
+      "link": "20261227/501b24a261494a2c9d0ee12ec9421d00/c.html"
     }
   ],
   "RT en Español": [
     {
+      "titulo": "Putin: \"Confío en el presidente Trump. Espero que él también confíe en mí\"",
+      "link": "https://actualidad.rt.com/actualidad/644850-putin-confio-presidente-trump-esperar-confiar"
+    },
+    {
+      "titulo": "Rusia 'apaga las luces' para las tropas de Ucrania: ¿qué blancos alcanzó en su nuevo ataque?",
+      "link": "https://actualidad.rt.com/actualidad/644814-rusia-apaga-luces-tropas-ucrania"
+    },
+    {
+      "titulo": "La UE advierte a Serbia que no \"tolerará\" sus lazos con Rusia y Belgrado responde",
+      "link": "https://actualidad.rt.com/actualidad/644773-ue-advierte-serbia-tolerara-lazos-rusia"
+    },
+    {
+      "titulo": "Polonia está poniendo a prueba las líneas rojas de Rusia: ¿la respaldará la OTAN?",
+      "link": "https://actualidad.rt.com/actualidad/644806-polonia-poniendo-prueba-limites-rusia"
+    },
+    {
       "titulo": "China advierte de un \"caos\" global por acciones de EE.UU.",
       "link": "https://actualidad.rt.com/actualidad/644683-china-advierte-caos-global-acciones-eeuu"
-    },
-    {
-      "titulo": "VIDEO: Rusia lanza con éxito un potente cohete con un satélite militar",
-      "link": "https://actualidad.rt.com/actualidad/644705-video-rusia-lanzar-espacio-potente-cohete"
-    },
-    {
-      "titulo": "El frío que podría calentar las relaciones entre Rusia y EE.UU.",
-      "link": "https://actualidad.rt.com/actualidad/644592-deshielo-artico-potencial-alianza-dos-gigantes"
-    },
-    {
-      "titulo": "FOTOS: China refuerza su escudo láser contra drones con dos modernos sistemas",
-      "link": "https://actualidad.rt.com/actualidad/644655-china-revela-nuevo-escudo-laser-contra-drones"
-    },
-    {
-      "titulo": "¿Por qué uno de los principales aliados de EE.UU. busca protección en China?",
-      "link": "https://actualidad.rt.com/actualidad/644605-principales-aliados-eeuu-busca-proteccion-china"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Cuba afirma que jamás renunciará a ser un Estado soberano ni a promover la justicia social y equidad",
-      "link": "https://www.telesurtv.net/cuba-jamas-renunciara-estado-soberano-justicia-social-equidad/"
+      "titulo": "Académicos y autoridades de China condenan amenazas militares de EE.UU. contra Cuba",
+      "link": "https://www.telesurtv.net/academicos-china-condenan-amenazas-militares-eeuu-cuba/"
     },
     {
-      "titulo": "Cuba solicita la adhesión a periodistas y comunicadores contra agresión militar del Gobierno de EE.UU.",
-      "link": "https://www.telesurtv.net/cuba-solicita-adhesion-periodistas-comunicadores-agresion-militar-eeuu/"
+      "titulo": "Presidenta (E) de Venezuela Delcy Rodríguez encabeza entrega de viviendas desde La Guaira",
+      "link": "https://www.telesurtv.net/presidenta-e-venezuela-delcy-rodriguez-encabeza-entrega-viviendas/"
     },
     {
-      "titulo": "China alerta que nueva ley de EE.UU. desatará caos comercial global",
-      "link": "https://www.telesurtv.net/china-alerta-nueva-ley-ee-uu-desatara-caos-comercial-global/"
+      "titulo": "Programa BRICS diálogo dedica edición especial a la cooperación con Venezuela",
+      "link": "https://www.telesurtv.net/venezuela-brics-cooperacion-diversificacion-economica/"
     },
     {
-      "titulo": "Rusia reanuda operaciones en Ucrania tras el fin de la tregua navideña",
-      "link": "https://www.telesurtv.net/rusia-operaciones-ucrania-fin-tregua-navidena/"
+      "titulo": "Músico Roger Waters exige libertad del presidente de Venezuela Maduro y cesar asedio a Cuba",
+      "link": "https://www.telesurtv.net/roger-waters-libertad-maduro-asedio-a-cuba/"
     },
     {
-      "titulo": "Rusia defiende la soberanía tecnológica y acceso igualitario a la IA",
-      "link": "https://www.telesurtv.net/rusia-soberania-acceso-igualitario-ia/"
+      "titulo": "Protestas contra el Gobierno israelí dejan 31 policías heridos en Tel Aviv",
+      "link": "https://www.telesurtv.net/protestas-contra-gobierno-israeli-policias-heridos-tel-aviv/"
     }
   ],
   "HispanTV": [],
