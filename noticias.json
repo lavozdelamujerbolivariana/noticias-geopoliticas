@@ -45,6 +45,14 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "Jackson Chourio y Yorgelis Salazar, Atletas del Año 2026 en Venezuela",
+      "link": "https://www.correodelorinoco.gob.ve/jackson-chourio-y-yorgelis-salazar-atletas-ano-2026-en-venezuela/"
+    },
+    {
+      "titulo": "China exige ante la ONU que EEUU cese la violación de los derechos de Cuba",
+      "link": "https://www.correodelorinoco.gob.ve/china-exige-ante-onu-que-eeuu-cese-la-violacion-de-los-derechos-de-cuba/"
+    },
+    {
       "titulo": "Venezuela y Rusia fortalecen lazos con intercambio cultural por llegada del Año Nuevo 2027",
       "link": "https://www.correodelorinoco.gob.ve/venezuela-rusia-fortalecen-lazos-con-intercambio-cultural-por-llegada-del-ano-nuevo-2027/"
     },
@@ -55,17 +63,17 @@
     {
       "titulo": "Gobierno nacional entregó 166 viviendas en Yaracuy",
       "link": "https://www.correodelorinoco.gob.ve/gobierno-nacional-entrego-166-viviendas-en-yaracuy/"
-    },
-    {
-      "titulo": "Ministerio de Cultura invita a descargar aplicación «Leer con el Libertador»",
-      "link": "https://www.correodelorinoco.gob.ve/ministerio-cultura-invita-a-descargar-aplicacion-leer-con-el-libertador/"
-    },
-    {
-      "titulo": "Venezuela se proyecta como líder tecnológico de América Latina",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-proyecta-como-lider-tecnologico-de-america-latina/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "29/12/2026 11:06 AM\nGobierno Nacional activó cámaras de seguridad en 17 comunas de Barquisimeto",
+      "link": "https://mazo4f.com/gobierno-nacional-activo-camaras-de-seguridad-en-17-comunas-de-barquisimeto"
+    },
+    {
+      "titulo": "29/12/2026 10:26 AM\nGobierno del Distrito Capital entregó 12 compactadores para la recolección de desechos sólidos",
+      "link": "https://mazo4f.com/gobierno-del-distrito-capital-entrego-12-compactadores-para-la-recoleccion-de-desechos-solidos"
+    },
     {
       "titulo": "28/12/2026 01:35 PM\nPresidenta Rodríguez en mensaje de fin de año a FANB: Renacer de Venezuela seguirá llegando a su mesa en soberanía, dignidad y paz",
       "link": "https://mazo4f.com/presidenta-rodriguez-en-mensaje-de-fin-de-ano-a-fanb-renacer-de-venezuela-seguira-llegando-a-su-mesa-en-soberania-dignidad-y-paz"
@@ -77,39 +85,39 @@
     {
       "titulo": "24/12/2026 02:51 PM¡Píldoras del Mazo! Cabello: Mi cariño y respeto al Pueblo de Venezuela ¡Feliz Navidad!",
       "link": "https://mazo4f.com/pildoras-del-mazo-cabello-mi-carino-y-respeto-al-pueblo-de-venezuela-feliz-navidad"
-    },
-    {
-      "titulo": "27/12/2026 12:15 PM\nGobernación de Aragua entregó nuevo espacio cultural y recreativo en honor al cacao de Chuao",
-      "link": "https://mazo4f.com/gobernacion-de-aragua-entrego-nuevo-espacio-cultural-y-recreativo-en-honor-al-cacao-de-chuao"
-    },
-    {
-      "titulo": "27/12/2026 10:17 AM\nEfectivos del Sistema Nacional de Gestión de Riesgo controlaron y extinguieron siete incendios en Trujillo",
-      "link": "https://mazo4f.com/efectivos-del-sistema-nacional-de-gestion-de-riesgo-controlaron-y-extinguieron-siete-incendios-en-trujillo"
     }
   ],
   "VTV": [
     {
+      "titulo": "Refuerzo para el Sistema Eléctrico Nacional llega al estado Zulia (+fotos)",
+      "link": "https://vtv.com.ve/refuerzo-para-el-sistema-electrico-nacional-ya-llego-al-estado-zulia-fotos/"
+    },
+    {
+      "titulo": "Olimpiada Internacional de Nanotecnología 2026: ¿Cuántas medallas ganaron los Semilleros Científicos?",
+      "link": "https://vtv.com.ve/olimpiada-nanotecnologia-2026-medallas-ganaron-semilleros-cientificos-venezolanos/"
+    },
+    {
+      "titulo": "Venezuela consolida su liderazgo en medicina regenerativa con activación de Sala Blanca en el IVIC",
+      "link": "https://vtv.com.ve/venezuela-consolida-su-liderazgo-en-medicina-regenerativa-con-activacion-de-sala-blanca-en-el-ivic/"
+    },
+    {
+      "titulo": "Venezuela traza ruta 2027 del Plan Sueño Olímpico rumbo a Lima y Los Ángeles 2028",
+      "link": "https://vtv.com.ve/plan-sueno-olimpico-2027/"
+    },
+    {
       "titulo": "Venezuela encabeza ranking de proyección de crecimiento económico en Latinoamérica",
       "link": "https://vtv.com.ve/venezuela-ranking-proyeccion-crecimiento-economico-latinoamerica/"
-    },
-    {
-      "titulo": "NBA llegará a Venezuela de la mano de Greivis Vásquez",
-      "link": "https://vtv.com.ve/nba-llegara-venezuela-mano-greivis-vasquez/"
-    },
-    {
-      "titulo": "Néstor Bastidas: Plan Venezuela Renace impulsará inversiones en ecosocialismo y tecnología",
-      "link": "https://vtv.com.ve/nestorbastidas-plan-venezuela-renace-impulsara-inversiones-tecnologia/"
-    },
-    {
-      "titulo": "Día de los Santos Inocentes reafirma la vitalidad de las manifestaciones populares en Venezuela",
-      "link": "https://vtv.com.ve/dia-de-los-santos-inocentes-reafirma-la-vitalidad-de-las-manifestaciones-populares-en-venezuela/"
-    },
-    {
-      "titulo": "Gobierno nacional garantiza suministro de agua potable ante impacto de «El Niño»",
-      "link": "https://vtv.com.ve/gobierno-nacional-suministro-agua-impacto-nino/"
     }
   ],
   "RNV": [
+    {
+      "titulo": "Organización Farmundi envía 7,1 toneladas de medicamentos a Venezuela",
+      "link": "https://rnv.gob.ve/organizacion-farmundi-envia-71-toneladas-de-medicament/"
+    },
+    {
+      "titulo": "Venezuela encabeza proyecciones de crecimiento económico en Latinoamérica en 2026",
+      "link": "https://rnv.gob.ve/cepal-venezuela-lidera-crecimiento-economico-2026/"
+    },
     {
       "titulo": "62% del territorio nacional presenta déficit de lluvias por fenómeno El Niño",
       "link": "https://rnv.gob.ve/62-del-territorio-nacional-presenta-deficit-de-lluvias/"
@@ -121,36 +129,28 @@
     {
       "titulo": "Más del 80 % de los consejos comunales de Carabobo se renovaron en 2026",
       "link": "https://rnv.gob.ve/mas-80-consejos-comunales-carabobo-renovaron-2026/"
-    },
-    {
-      "titulo": "PSUV y comunas de Portuguesa sostienen encuentro de trabajo territorial",
-      "link": "https://rnv.gob.ve/psuv-comunas-portuguesa-encuentro-trabajo-territorial/"
-    },
-    {
-      "titulo": "Gobierno cubano denuncia ataque de EE.UU. contra instalación militar en La Habana",
-      "link": "https://rnv.gob.ve/cuba-denuncia-ataque-de-ee-uu-a-instalacion-en-la-habana/"
     }
   ],
   "Radio Mundial": [
     {
-      "titulo": "Comuna «Abriendo Brechas» impulsa entrega de obsequios en la parroquia Jacinto Plaza de Mérida",
-      "link": "comuna-abriendo-brechas-impulsa-entrega-de-obsequios-en-la-parroquia-jacinto-plaza-de-merida/"
+      "titulo": "CNAC, Cinemateca Nacional y Bolívar Films restauran cine venezolano",
+      "link": "cnac-cinemateca-bolivar-films-restauran-cine-venezolano/"
     },
     {
-      "titulo": "Sistema Público Nacional de Salud realizó 459.848 cirugías gratuitas en 2026",
-      "link": "sistema-publico-nacional-de-salud-realizo-459-848-cirugias-gratuitas-en-2026/"
+      "titulo": "Gobierno de Carabobo siembra 201 árboles por el bicentenario del Decreto de Chuquisaca",
+      "link": "gobierno-de-carabobo-siembra-201-arboles-por-el-bicentenario-del-decreto-de-chuquisaca/"
     },
     {
-      "titulo": "China, Rusia, Irán e India piden respetar soberanía de Cuba tras ataque",
-      "link": "china-rusia-iran-e-india-piden-respetar-soberania-de-cuba-tras-ataque/"
+      "titulo": "Comunas de Valencia celebran entrega de regalos en Bella Florida",
+      "link": "comunas-de-valencia-celebran-entrega-de-regalos-en-bella-florida/"
     },
     {
-      "titulo": "Planes Venezuela Renace y Dr. José Gregorio Hernández impulsan obras en el Hospital de Niños",
-      "link": "planes-venezuela-renace-y-dr-jose-gregorio-hernandez-impulsan-obras-en-el-hospital-de-ninos/"
+      "titulo": "CVG arriba a 66 años impulsando recuperación industrial y social",
+      "link": "cvg-66-aniversario-recuperacion-industrial-social/"
     },
     {
-      "titulo": "Presidente Díaz-Canel llama a la ONU a preservar la paz y denuncia ataque militar de EEUU contra Cuba",
-      "link": "presidente-diaz-canel-llama-a-la-onu-a-preservar-la-paz-y-denuncia-ataque-militar-de-eeuu-contra-cuba/"
+      "titulo": "Venezuela celebra el Día de los Santos Inocentes en diversas regiones del país",
+      "link": "venezuela-celebra-dia-santos-inocentes-diversas-regiones/"
     }
   ],
   "La Radio del Sur": [
@@ -199,24 +199,24 @@
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "China pone en marcha servicio de tren de alta velocidad sin paradas entre Shanghai y Beijing",
-      "link": "https://spanish.news.cn/20261228/0ffcbb37a55d440db19c0c0b89ed29b0/c.html"
+      "titulo": "Xi se reúne en Miami con presidente francés Macron",
+      "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
     },
     {
-      "titulo": "Comentario de Xinhua: La economía china está preparada para superar las adversidades",
-      "link": "20261228/fe1e3ed08ee44802bed24afb9782c575/c.html"
+      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
+      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
     },
     {
-      "titulo": "Máximo órgano legislativo de China examina proyecto de ley sobre inteligencia artificial",
-      "link": "20261228/5e042c97ec2347b2a491d382c48540b1/c.html"
+      "titulo": "La cultura detrás del mensaje de China en el G20",
+      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
     },
     {
-      "titulo": "China ajustará tasas arancelarias de importación y partidas arancelarias desde 2027",
-      "link": "20261228/9ed9ad1f3dc74d08939109e5335100ea/c.html"
+      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
+      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
     },
     {
-      "titulo": "China insta a EEUU a atender preocupaciones sobre legislación de control de exportaciones",
-      "link": "20261228/c015ec33a4b147eb813b9c564d11db9d/c.html"
+      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
+      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
     }
   ],
   "RT en Español": [
@@ -243,24 +243,24 @@
   ],
   "Telesur": [
     {
-      "titulo": "Presidente Díaz-Canel ratifica a Cuba como nación de paz",
-      "link": "https://www.telesurtv.net/diaz-canel-ratifica-cuba-nacion-de-paz/"
+      "titulo": "China ante la ONU: agresión de EE.UU. a Cuba constituye una amenaza para la paz",
+      "link": "https://www.telesurtv.net/china-onu-agresion-eeuu-constituye-amenaza-paz/"
     },
     {
-      "titulo": "ANP denuncia el asesinato de 110 palestinos bajo Gobierno de Eisenkot",
-      "link": "https://www.telesurtv.net/anp-denuncia-asesinato-palestinos-eisenkot/"
+      "titulo": "Jackson Chourio y Yorgelis Salazar, Atletas del Año 2026 en Venezuela",
+      "link": "https://www.telesurtv.net/jackson-chourio-yorgelis-salazar-atletas-2026/"
     },
     {
-      "titulo": "El ataque de Estados Unidos contra Cuba es un acto criminal de agresión contra un pueblo libre y soberano",
-      "link": "https://www.telesurtv.net/opinion/el-ataque-de-estados-unidos-contra-cuba-es-un-acto-criminal-de-agresion-contra-un-pueblo-libre-y-soberano/"
+      "titulo": "China exhortó a EE.UU. al cese de su ofensiva militar contra Cuba",
+      "link": "https://www.telesurtv.net/china-eeuu-cese-ofensiva-militar-contra-cuba/"
     },
     {
-      "titulo": "Cuba y el límite del derecho internacional: anatomía de un castigo colectivo",
-      "link": "https://www.telesurtv.net/opinion/cuba-y-el-limite-del-derecho-internacional-anatomia-de-un-castigo-colectivo/"
+      "titulo": "Efectos del fenómeno de El Niño se concentrarán en Venezuela durante el primer trimestre de 2027",
+      "link": "https://www.telesurtv.net/fenomeno-el-nino-venezuela-primer-trimestre-2027/"
     },
     {
-      "titulo": "La paciencia y el tiempo: cinco años de guerra en Europa Oriental",
-      "link": "https://www.telesurtv.net/opinion/la-paciencia-y-el-tiempo-cinco-anos-de-guerra-en-europa-oriental/"
+      "titulo": "Impunidad sin freno: Washington bombardea La Habana y desnuda su historial de crímenes",
+      "link": "https://www.telesurtv.net/blogs/impunidad-sin-freno-washington-bombardea-la-habana-y-desnuda-su-historial-de-crimenes/"
     }
   ],
   "HispanTV": [],
