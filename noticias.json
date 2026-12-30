@@ -45,6 +45,10 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "El papa León XIV expresó su «profunda preocupación»: Hace un llamado urgente por el pueblo cubano",
+      "link": "https://www.correodelorinoco.gob.ve/papa-leon-xiv-profunda-preocupacion-hace-un-llamado-urgente-por-el-pueblo-cubano/"
+    },
+    {
       "titulo": "Jackson Chourio y Yorgelis Salazar, Atletas del Año 2026 en Venezuela",
       "link": "https://www.correodelorinoco.gob.ve/jackson-chourio-y-yorgelis-salazar-atletas-ano-2026-en-venezuela/"
     },
@@ -59,13 +63,21 @@
     {
       "titulo": "Balance positivo: Deporte nacional tuvo un 2026 memorable",
       "link": "https://www.correodelorinoco.gob.ve/balance-positivo-deporte-nacional-2026-memorable/"
-    },
-    {
-      "titulo": "Gobierno nacional entregó 166 viviendas en Yaracuy",
-      "link": "https://www.correodelorinoco.gob.ve/gobierno-nacional-entrego-166-viviendas-en-yaracuy/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "30/12/2026 12:54 PM\nPresidenta Delcy Rodríguez anunció que Venezuela puso al día sus compromisos con CAF",
+      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-anuncio-que-venezuela-puso-al-dia-sus-compromisos-con-caf"
+    },
+    {
+      "titulo": "29/12/2026 11:02 PMPresidenta Rodríguez sobre aumento de la generación eléctrica: Buenas noticias para el Zulia y toda Venezuela",
+      "link": "https://mazo4f.com/presidenta-rodriguez-sobre-aumento-de-la-generacion-electrica-buenas-noticias-para-el-zulia-y-toda-venezuela"
+    },
+    {
+      "titulo": "29/12/2026 06:07 PMGobierno Nacional invierte en un sistema eléctrico robusto que hace frente al crecimiento económico del país",
+      "link": "https://mazo4f.com/gobierno-nacional-invierte-en-un-sistema-electrico-robusto-que-hace-frente-al-crecimiento-economico-del-pais"
+    },
     {
       "titulo": "29/12/2026 11:06 AM\nGobierno Nacional activó cámaras de seguridad en 17 comunas de Barquisimeto",
       "link": "https://mazo4f.com/gobierno-nacional-activo-camaras-de-seguridad-en-17-comunas-de-barquisimeto"
@@ -73,84 +85,72 @@
     {
       "titulo": "29/12/2026 10:26 AM\nGobierno del Distrito Capital entregó 12 compactadores para la recolección de desechos sólidos",
       "link": "https://mazo4f.com/gobierno-del-distrito-capital-entrego-12-compactadores-para-la-recoleccion-de-desechos-solidos"
-    },
-    {
-      "titulo": "28/12/2026 01:35 PM\nPresidenta Rodríguez en mensaje de fin de año a FANB: Renacer de Venezuela seguirá llegando a su mesa en soberanía, dignidad y paz",
-      "link": "https://mazo4f.com/presidenta-rodriguez-en-mensaje-de-fin-de-ano-a-fanb-renacer-de-venezuela-seguira-llegando-a-su-mesa-en-soberania-dignidad-y-paz"
-    },
-    {
-      "titulo": "24/12/2026 07:05 PMPresidenta Delcy Rodríguez ofreció un mensaje navideño al Pueblo: ¡Feliz Navidad, Venezuela!",
-      "link": "https://mazo4f.com/presidenta-delcy-rodriguez-ofrecio-un-mensaje-navideno-al-pueblo-feliz-navidad-venezuela"
-    },
-    {
-      "titulo": "24/12/2026 02:51 PM¡Píldoras del Mazo! Cabello: Mi cariño y respeto al Pueblo de Venezuela ¡Feliz Navidad!",
-      "link": "https://mazo4f.com/pildoras-del-mazo-cabello-mi-carino-y-respeto-al-pueblo-de-venezuela-feliz-navidad"
     }
   ],
   "VTV": [
     {
-      "titulo": "Refuerzo para el Sistema Eléctrico Nacional llega al estado Zulia (+fotos)",
-      "link": "https://vtv.com.ve/refuerzo-para-el-sistema-electrico-nacional-ya-llego-al-estado-zulia-fotos/"
+      "titulo": "Venezuela pone al día sus compromisos con la CAF y accederá al financiamiento multilateral",
+      "link": "https://vtv.com.ve/venezuela-compromisos-caf-accedera-financiamiento-multilateral/"
     },
     {
-      "titulo": "Olimpiada Internacional de Nanotecnología 2026: ¿Cuántas medallas ganaron los Semilleros Científicos?",
-      "link": "https://vtv.com.ve/olimpiada-nanotecnologia-2026-medallas-ganaron-semilleros-cientificos-venezolanos/"
+      "titulo": "Presidenta Rodríguez afirma que el 2027 marcará el rumbo del crecimiento en Venezuela",
+      "link": "https://vtv.com.ve/presidenta-rodriguez-afirma-marcara-rumbo-crecimiento-venezuela/"
     },
     {
-      "titulo": "Venezuela consolida su liderazgo en medicina regenerativa con activación de Sala Blanca en el IVIC",
-      "link": "https://vtv.com.ve/venezuela-consolida-su-liderazgo-en-medicina-regenerativa-con-activacion-de-sala-blanca-en-el-ivic/"
+      "titulo": "Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029",
+      "link": "https://vtv.com.ve/gobierno-nacional-tiene-proyectos-para-nuevas-lineas-de-transmision-en-2028-2029/"
     },
     {
-      "titulo": "Venezuela traza ruta 2027 del Plan Sueño Olímpico rumbo a Lima y Los Ángeles 2028",
-      "link": "https://vtv.com.ve/plan-sueno-olimpico-2027/"
+      "titulo": "Gobierno nacional desarrolla y atiende de manera prioritaria parque de generación eléctrica",
+      "link": "https://vtv.com.ve/gobierno-nacional-atiende-parque-generacion-electrica/"
     },
     {
-      "titulo": "Venezuela encabeza ranking de proyección de crecimiento económico en Latinoamérica",
-      "link": "https://vtv.com.ve/venezuela-ranking-proyeccion-crecimiento-economico-latinoamerica/"
+      "titulo": "Venezuela fortalece la vigilancia epidemiológica del virus de papiloma humano",
+      "link": "https://vtv.com.ve/venezuela-fortalece-vigilancia-epidemiologica-papiloma/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Organización Farmundi envía 7,1 toneladas de medicamentos a Venezuela",
-      "link": "https://rnv.gob.ve/organizacion-farmundi-envia-71-toneladas-de-medicament/"
+      "titulo": "Presidenta Delcy Rodríguez presenta avances del Sistema Eléctrico Nacional y proyecta recuperar 1.100 MW en 2027",
+      "link": "https://rnv.gob.ve/delcy-rodriguez-proyecta-1100-mw-sistema-electrico-2027/"
     },
     {
-      "titulo": "Venezuela encabeza proyecciones de crecimiento económico en Latinoamérica en 2026",
-      "link": "https://rnv.gob.ve/cepal-venezuela-lidera-crecimiento-economico-2026/"
+      "titulo": "Ministro Nelson Rodríguez destaca resiliencia, coraje y solidaridad del pueblo venezolano durante el 2026",
+      "link": "https://rnv.gob.ve/nelson-rodriguez-destaca-coraje-resiliencia-del-pueblo/"
     },
     {
-      "titulo": "62% del territorio nacional presenta déficit de lluvias por fenómeno El Niño",
-      "link": "https://rnv.gob.ve/62-del-territorio-nacional-presenta-deficit-de-lluvias/"
+      "titulo": "Jornada del Registro de Ciencia y Tecnología se realizará el 8 de enero en Aragua",
+      "link": "https://rnv.gob.ve/jornada-del-registro-de-ciencia-y-tecnologia-se-realiza/"
     },
     {
-      "titulo": "Venezuela proyecta activar nuevas rutas aéreas con Italia, México y EE. UU. en el primer trimestre de 2027",
-      "link": "https://rnv.gob.ve/venezuela-nuevas-rutas-aereas-italia-mexico-y-ee-uu/"
+      "titulo": "Gobierno Nacional recuperó 4 templos de Carabobo afectados por el doblete sísmico del 24 de junio",
+      "link": "https://rnv.gob.ve/gobierno-nacional-recupero-4-templos-de-carabobo/"
     },
     {
-      "titulo": "Más del 80 % de los consejos comunales de Carabobo se renovaron en 2026",
-      "link": "https://rnv.gob.ve/mas-80-consejos-comunales-carabobo-renovaron-2026/"
+      "titulo": "Venezuela encabeza el crecimiento del PIB en América Latina en 2026",
+      "link": "https://rnv.gob.ve/venezuela-encabeza-crecimiento-pib-america-latina/"
     }
   ],
   "Radio Mundial": [
     {
+      "titulo": "Venezuela regulariza compromisos con CAF y abre financiamiento para 2027",
+      "link": "venezuela-regulariza-compromisos-con-caf-y-abre-financiamiento-para-2027/"
+    },
+    {
+      "titulo": "Alcaldía de San Cristóbal refuerza aseo urbano y llama a conciencia ciudadana",
+      "link": "alcaldia-de-san-cristobal-refuerza-aseo-urbano-y-llama-a-conciencia-ciudadana/"
+    },
+    {
+      "titulo": "Misión Nevado celebra trece años de protección animal en Venezuela",
+      "link": "mision-nevado-celebra-trece-anos-de-proteccion-animal-en-venezuela/"
+    },
+    {
+      "titulo": "Agrupaciones zulianas de danza de Casa del Abuelo reciben aporte social",
+      "link": "agrupaciones-zulianas-de-danza-de-casa-del-abuelo-reciben-aporte-social/"
+    },
+    {
       "titulo": "CNAC, Cinemateca Nacional y Bolívar Films restauran cine venezolano",
       "link": "cnac-cinemateca-bolivar-films-restauran-cine-venezolano/"
-    },
-    {
-      "titulo": "Gobierno de Carabobo siembra 201 árboles por el bicentenario del Decreto de Chuquisaca",
-      "link": "gobierno-de-carabobo-siembra-201-arboles-por-el-bicentenario-del-decreto-de-chuquisaca/"
-    },
-    {
-      "titulo": "Comunas de Valencia celebran entrega de regalos en Bella Florida",
-      "link": "comunas-de-valencia-celebran-entrega-de-regalos-en-bella-florida/"
-    },
-    {
-      "titulo": "CVG arriba a 66 años impulsando recuperación industrial y social",
-      "link": "cvg-66-aniversario-recuperacion-industrial-social/"
-    },
-    {
-      "titulo": "Venezuela celebra el Día de los Santos Inocentes en diversas regiones del país",
-      "link": "venezuela-celebra-dia-santos-inocentes-diversas-regiones/"
     }
   ],
   "La Radio del Sur": [
@@ -199,68 +199,68 @@
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Xi se reúne en Miami con presidente francés Macron",
-      "link": "https://spanish.news.cn/20261215/ec07a8ba43634d6aba196d1fa7362825/c.html"
+      "titulo": "Momentos virales de \"China+\" en 2026",
+      "link": "20261230/ee4cbf6e296047c7af027162aaed79d1/c.html"
     },
     {
-      "titulo": "Perú declara emergencia sanitaria nacional ante fenómeno El Niño",
-      "link": "https://spanish.news.cn/20261215/b62d046e9919470c82a0cef1584873a0/c.html"
+      "titulo": "Mi posición no es una excepción, sino nuestra historia, dice presidenta mexicana al condenar ataque de EEUU a Cuba",
+      "link": "https://spanish.news.cn/20261230/188aaa930eac4e158b5bb52520c3cdde/c.html"
     },
     {
-      "titulo": "La cultura detrás del mensaje de China en el G20",
-      "link": "https://spanish.news.cn/20261214/31bec7ea561249e7bc7e8c073bf50f87/c.html"
+      "titulo": "Presidente chino Xi Jinping dará mensaje de Año Nuevo 2027",
+      "link": "20261230/ee2047d4e2c343c680587a289d24570b/c.html"
     },
     {
-      "titulo": "Xi insta a que China y Reino Unido aprovechen aún más el potencial de cooperación en finanzas, biomedicina, nuevas energías e inteligencia artificial",
-      "link": "20261215/defc41a1cb64450cb6fa3d6a84043255/c.html"
+      "titulo": "Primera ministra islandesa visitará China",
+      "link": "20261230/e865eb258e61449da4bea1028fd2f8a7/c.html"
     },
     {
-      "titulo": "Xi dice que China y Francia deben abordar conjuntamente retos globales como gobernanza de la IA, seguridad energética y cambio climático",
-      "link": "20261215/bcb8f05d43fc4153a9f9f3859135ee83/c.html"
+      "titulo": "China asigna fondos para actualización de equipos y recambio de bienes de consumo en 2027",
+      "link": "20261230/ca1da574781346488ccb4a0026b7e531/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "El presidente de Cuba desmiente a EE.UU. sobre un diálogo tras la agresión",
-      "link": "https://actualidad.rt.com/actualidad/645107-presidente-cuba-desmiente-eeuu-dialogo-agresion"
+      "titulo": "China advierte que el abuso de la fuerza sobre Cuba \"abrirá la caja de Pandora\"",
+      "link": "https://actualidad.rt.com/actualidad/645393-china-advierte-abuso-fuerza-cuba"
     },
     {
-      "titulo": "Rusia se solidariza con Cuba y condena categóricamente el ataque \"ilegal\" y \"no provocado\" de EE.UU.",
-      "link": "https://actualidad.rt.com/actualidad/644948-rusia-reacciona-ataque-estadounidense-cuba"
+      "titulo": "El papa León XIV hace un llamado urgente por el pueblo cubano",
+      "link": "https://actualidad.rt.com/actualidad/645403-urgente-llamamiento-papa-leon-cuba"
     },
     {
-      "titulo": "Zajárova ante el ataque \"ilegítimo\" de EE.UU.: \"Seguiremos ayudando al pueblo de Cuba y defendiendo sus intereses\"",
-      "link": "https://actualidad.rt.com/actualidad/645020-zajarova-ataque-ilegitimo-eeuu-cuba"
+      "titulo": "\"Nuevas victorias por la patria\": el firme mensaje de Año Nuevo del jefe de Defensa de Rusia a los militares",
+      "link": "https://actualidad.rt.com/actualidad/645459-tropas-rusia-logros-victorias-ministro"
     },
     {
-      "titulo": "Díaz-Canel: Gobierno de EE.UU. intenta arrastrar a su pueblo a una guerra sin justificación que provocará grandes pérdidas",
-      "link": "https://actualidad.rt.com/actualidad/645083-diaz-canel-gobierno-eeuu-intenta-guerra"
+      "titulo": "Rusia y Ucrania inician en Bielorrusia un canje masivo de prisioneros de guerra",
+      "link": "https://actualidad.rt.com/actualidad/645390-rusia-ucrania-realizan-bielorrusia-canje-masivo-prisioneros-guerra"
     },
     {
-      "titulo": "Rusia avanza hacia la soberanía aérea con vuelo exitoso de aviones de pasajeros 100 % nacionales",
-      "link": "https://actualidad.rt.com/actualidad/645031-rusia-avanza-soberania-aerea-superjet-ms21"
+      "titulo": "\"Mi alma gemela\": Mujer china elegiría a su amante de IA antes que a su esposo de hace 20 años (FOTOS)",
+      "link": "https://actualidad.rt.com/actualidad/645415-alma-gemela-mujer-amante-ia-esposo"
     }
   ],
   "Telesur": [
     {
+      "titulo": "Venezuela salda compromisos con el Banco de Desarrollo de América Latina",
+      "link": "https://www.telesurtv.net/venezuela-salda-compromisos-con-el-caf/"
+    },
+    {
+      "titulo": "Presidente Díaz-Canel reafirma que Cuba no se rendirá ante ningún imperio",
+      "link": "https://www.telesurtv.net/diaz-canel-cuba-no-se-rendira-ante-ningun-imperio/"
+    },
+    {
+      "titulo": "Cuba resalta aislamiento internacional de los EE.UU. en el seno del Consejo de Seguridad de la ONU",
+      "link": "https://www.telesurtv.net/cuba-resalta-aislamiento-internacional-de-los-ee-uu-en-el-seno-del-consejo-de-seguridad-de-la-onu/"
+    },
+    {
+      "titulo": "Venezuela consolida recuperación termoeléctrica y proyecta sumar 1.100 megavatios para inicios de 2027",
+      "link": "https://www.telesurtv.net/venezuela-recuperacion-termoelectrica/"
+    },
+    {
       "titulo": "China ante la ONU: agresión de EE.UU. a Cuba constituye una amenaza para la paz",
       "link": "https://www.telesurtv.net/china-onu-agresion-eeuu-constituye-amenaza-paz/"
-    },
-    {
-      "titulo": "Jackson Chourio y Yorgelis Salazar, Atletas del Año 2026 en Venezuela",
-      "link": "https://www.telesurtv.net/jackson-chourio-yorgelis-salazar-atletas-2026/"
-    },
-    {
-      "titulo": "China exhortó a EE.UU. al cese de su ofensiva militar contra Cuba",
-      "link": "https://www.telesurtv.net/china-eeuu-cese-ofensiva-militar-contra-cuba/"
-    },
-    {
-      "titulo": "Efectos del fenómeno de El Niño se concentrarán en Venezuela durante el primer trimestre de 2027",
-      "link": "https://www.telesurtv.net/fenomeno-el-nino-venezuela-primer-trimestre-2027/"
-    },
-    {
-      "titulo": "Impunidad sin freno: Washington bombardea La Habana y desnuda su historial de crímenes",
-      "link": "https://www.telesurtv.net/blogs/impunidad-sin-freno-washington-bombardea-la-habana-y-desnuda-su-historial-de-crimenes/"
     }
   ],
   "HispanTV": [],
