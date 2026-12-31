@@ -1,6 +1,10 @@
 {
   "Ministerio de Comunas": [
     {
+      "titulo": "Comuna de Macarao fortalece la unión campesina y el Poder Popular",
+      "link": "https://www.comunas.gob.ve/2026/12/31/comuna-de-macarao-fortalece-la-union-campesina-y-el-poder-popular/"
+    },
+    {
       "titulo": "Escuela Decolonial Comuna o Nada",
       "link": "https://www.comunas.gob.ve/decolonial/"
     },
@@ -15,10 +19,6 @@
     {
       "titulo": "MinComunas despliega a escala nacional entrega de pernil navideño a 8.200 trabajadores y unos 1.200 jubilados",
       "link": "https://www.comunas.gob.ve/2026/12/23/mincomunas-despliega-a-escala-nacional-entrega-de-pernil-navideno-a-8-200-trabajadores-y-unos-1-200-jubilados/"
-    },
-    {
-      "titulo": "Poder Popular Organizado de Mérida impulsa segundos proyectos comunitarios en 10 Comunas destacadas",
-      "link": "https://www.comunas.gob.ve/2026/12/23/poder-popular-organizado-de-merida-impulsa-segundos-proyectos-comunitarios-en-10-comunas-destacadas/"
     }
   ],
   "Mippci Medios Comunitarios": [
@@ -45,6 +45,14 @@
   ],
   "Correo del Orinoco": [
     {
+      "titulo": "La cifra más alta en siete años: Generación térmica en Venezuela alcanza 3.375 MW",
+      "link": "https://www.correodelorinoco.gob.ve/cifra-mas-alta-siete-anos-generacion-termica-en-venezuela-alcanza-3-375-mw/"
+    },
+    {
+      "titulo": "Denuncian ingreso de la policía colombiana al campus de la Universidad Nacional en Bogotá",
+      "link": "https://www.correodelorinoco.gob.ve/denuncian-ingreso-policia-colombiana-al-campus-de-la-universidad-nacional-en-bogota/"
+    },
+    {
       "titulo": "El papa León XIV expresó su «profunda preocupación»: Hace un llamado urgente por el pueblo cubano",
       "link": "https://www.correodelorinoco.gob.ve/papa-leon-xiv-profunda-preocupacion-hace-un-llamado-urgente-por-el-pueblo-cubano/"
     },
@@ -55,17 +63,13 @@
     {
       "titulo": "China exige ante la ONU que EEUU cese la violación de los derechos de Cuba",
       "link": "https://www.correodelorinoco.gob.ve/china-exige-ante-onu-que-eeuu-cese-la-violacion-de-los-derechos-de-cuba/"
-    },
-    {
-      "titulo": "Venezuela y Rusia fortalecen lazos con intercambio cultural por llegada del Año Nuevo 2027",
-      "link": "https://www.correodelorinoco.gob.ve/venezuela-rusia-fortalecen-lazos-con-intercambio-cultural-por-llegada-del-ano-nuevo-2027/"
-    },
-    {
-      "titulo": "Balance positivo: Deporte nacional tuvo un 2026 memorable",
-      "link": "https://www.correodelorinoco.gob.ve/balance-positivo-deporte-nacional-2026-memorable/"
     }
   ],
   "El Mazo Dando": [
+    {
+      "titulo": "31/12/2026 10:22 AM\nVenezuela, ONU y ONG revisan agenda para optimizar cooperación",
+      "link": "https://mazo4f.com/venezuela-onu-y-ong-revisan-agenda-para-optimizar-cooperacion"
+    },
     {
       "titulo": "30/12/2026 12:54 PM\nPresidenta Delcy Rodríguez anunció que Venezuela puso al día sus compromisos con CAF",
       "link": "https://mazo4f.com/presidenta-delcy-rodriguez-anuncio-que-venezuela-puso-al-dia-sus-compromisos-con-caf"
@@ -81,13 +85,21 @@
     {
       "titulo": "29/12/2026 11:06 AM\nGobierno Nacional activó cámaras de seguridad en 17 comunas de Barquisimeto",
       "link": "https://mazo4f.com/gobierno-nacional-activo-camaras-de-seguridad-en-17-comunas-de-barquisimeto"
-    },
-    {
-      "titulo": "29/12/2026 10:26 AM\nGobierno del Distrito Capital entregó 12 compactadores para la recolección de desechos sólidos",
-      "link": "https://mazo4f.com/gobierno-del-distrito-capital-entrego-12-compactadores-para-la-recoleccion-de-desechos-solidos"
     }
   ],
   "VTV": [
+    {
+      "titulo": "Venezuela incrementa producción nacional desde la perspectiva de una economía real",
+      "link": "https://vtv.com.ve/venezuela-incrementa-produccion-perspectiva-economia-real/"
+    },
+    {
+      "titulo": "Entregan rehabilitado el Muelle Internacional de Pampatar en la isla de Margarita",
+      "link": "https://vtv.com.ve/entregan-rehabilitado-muelle-internacional-de-pampatar-margarita/"
+    },
+    {
+      "titulo": "Ministro Garcés resalta crecimiento del sector transporte en Venezuela",
+      "link": "https://www.youtube.com/watch?v=eyY9r1bpOKU"
+    },
     {
       "titulo": "Venezuela pone al día sus compromisos con la CAF y accederá al financiamiento multilateral",
       "link": "https://vtv.com.ve/venezuela-compromisos-caf-accedera-financiamiento-multilateral/"
@@ -95,43 +107,43 @@
     {
       "titulo": "Presidenta Rodríguez afirma que el 2027 marcará el rumbo del crecimiento en Venezuela",
       "link": "https://vtv.com.ve/presidenta-rodriguez-afirma-marcara-rumbo-crecimiento-venezuela/"
-    },
-    {
-      "titulo": "Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029",
-      "link": "https://vtv.com.ve/gobierno-nacional-tiene-proyectos-para-nuevas-lineas-de-transmision-en-2028-2029/"
-    },
-    {
-      "titulo": "Gobierno nacional desarrolla y atiende de manera prioritaria parque de generación eléctrica",
-      "link": "https://vtv.com.ve/gobierno-nacional-atiende-parque-generacion-electrica/"
-    },
-    {
-      "titulo": "Venezuela fortalece la vigilancia epidemiológica del virus de papiloma humano",
-      "link": "https://vtv.com.ve/venezuela-fortalece-vigilancia-epidemiologica-papiloma/"
     }
   ],
   "RNV": [
     {
-      "titulo": "Presidenta Delcy Rodríguez presenta avances del Sistema Eléctrico Nacional y proyecta recuperar 1.100 MW en 2027",
-      "link": "https://rnv.gob.ve/delcy-rodriguez-proyecta-1100-mw-sistema-electrico-2027/"
+      "titulo": "CAF aprueba financiamiento de hasta 2.400 millones de dólares a Venezuela",
+      "link": "https://rnv.gob.ve/caf-aprueba-financiamiento-2-400-millones-a-venezuela/"
     },
     {
-      "titulo": "Ministro Nelson Rodríguez destaca resiliencia, coraje y solidaridad del pueblo venezolano durante el 2026",
-      "link": "https://rnv.gob.ve/nelson-rodriguez-destaca-coraje-resiliencia-del-pueblo/"
+      "titulo": "Venezuela pone al día sus compromisos con el Banco de Desarrollo de América Latina y el Caribe",
+      "link": "https://rnv.gob.ve/venezuela-pone-al-dia-sus-compromisos-con-el-banco-de-desarrollo-de-america-latina-y-el-caribe/"
     },
     {
-      "titulo": "Jornada del Registro de Ciencia y Tecnología se realizará el 8 de enero en Aragua",
-      "link": "https://rnv.gob.ve/jornada-del-registro-de-ciencia-y-tecnologia-se-realiza/"
+      "titulo": "Venezuela anuncia nuevas rutas aéreas hacia EEUU, Italia y México para 2027",
+      "link": "https://rnv.gob.ve/venezuela-abrira-rutas-aereas-a-eeuu-italia-y-mexico/"
     },
     {
-      "titulo": "Gobierno Nacional recuperó 4 templos de Carabobo afectados por el doblete sísmico del 24 de junio",
-      "link": "https://rnv.gob.ve/gobierno-nacional-recupero-4-templos-de-carabobo/"
+      "titulo": "Venezuela supera los 13.000 centros de salud activos",
+      "link": "https://rnv.gob.ve/venezuela-supera-los-13-000-centros-de-salud-activos/"
     },
     {
-      "titulo": "Venezuela encabeza el crecimiento del PIB en América Latina en 2026",
-      "link": "https://rnv.gob.ve/venezuela-encabeza-crecimiento-pib-america-latina/"
+      "titulo": "Instalan cámaras en comuna de Bolívar para seguridad de 2.000 viviendas",
+      "link": "https://rnv.gob.ve/instalan-camaras-en-comuna-de-bolivar-para-seguridad-de/"
     }
   ],
   "Radio Mundial": [
+    {
+      "titulo": "Segunda Consulta Popular impulsa la ejecución de 681 proyectos hídricos nacionales",
+      "link": "segunda-consulta-popular-impulsa-la-ejecucion-de-681-proyectos-hidricos-nacionales/"
+    },
+    {
+      "titulo": "Venezuela exportó 47 especies pesqueras y acuícolas a 29 países durante 2026",
+      "link": "venezuela-exporto-47-especies-pesqueras-acuicolas-29-paises/"
+    },
+    {
+      "titulo": "Pueblo del municipio Gómez repudia ataque contra Templo de Santa Ana",
+      "link": "pueblo-del-municipio-gomez-repudia-ataque-contra-templo-de-santa-ana/"
+    },
     {
       "titulo": "Venezuela regulariza compromisos con CAF y abre financiamiento para 2027",
       "link": "venezuela-regulariza-compromisos-con-caf-y-abre-financiamiento-para-2027/"
@@ -139,18 +151,6 @@
     {
       "titulo": "Alcaldía de San Cristóbal refuerza aseo urbano y llama a conciencia ciudadana",
       "link": "alcaldia-de-san-cristobal-refuerza-aseo-urbano-y-llama-a-conciencia-ciudadana/"
-    },
-    {
-      "titulo": "Misión Nevado celebra trece años de protección animal en Venezuela",
-      "link": "mision-nevado-celebra-trece-anos-de-proteccion-animal-en-venezuela/"
-    },
-    {
-      "titulo": "Agrupaciones zulianas de danza de Casa del Abuelo reciben aporte social",
-      "link": "agrupaciones-zulianas-de-danza-de-casa-del-abuelo-reciben-aporte-social/"
-    },
-    {
-      "titulo": "CNAC, Cinemateca Nacional y Bolívar Films restauran cine venezolano",
-      "link": "cnac-cinemateca-bolivar-films-restauran-cine-venezolano/"
     }
   ],
   "La Radio del Sur": [
@@ -199,68 +199,68 @@
   ],
   "Agencia Xinhua": [
     {
-      "titulo": "Momentos virales de \"China+\" en 2026",
-      "link": "20261230/ee4cbf6e296047c7af027162aaed79d1/c.html"
+      "titulo": "Presidente Xi Jinping da mensaje de felicitación del Año Nuevo 2027",
+      "link": "https://spanish.news.cn/20261231/85dd3e56a524432ebbe5356ec72a80f3/c.html"
     },
     {
-      "titulo": "Mi posición no es una excepción, sino nuestra historia, dice presidenta mexicana al condenar ataque de EEUU a Cuba",
-      "link": "https://spanish.news.cn/20261230/188aaa930eac4e158b5bb52520c3cdde/c.html"
+      "titulo": "Xi llama a unidad y trabajo duro para impulsar revitalización nacional",
+      "link": "https://spanish.news.cn/20261231/634929b96c144886b31aca0e379d7082/c.html"
     },
     {
-      "titulo": "Presidente chino Xi Jinping dará mensaje de Año Nuevo 2027",
-      "link": "20261230/ee2047d4e2c343c680587a289d24570b/c.html"
+      "titulo": "Texto íntegro: Mensaje de Felicitación del Año Nuevo 2027 del Presidente Xi Jinping",
+      "link": "20261231/4efd4f0f852d4c08a9b769a6795bd20f/c.html"
     },
     {
-      "titulo": "Primera ministra islandesa visitará China",
-      "link": "20261230/e865eb258e61449da4bea1028fd2f8a7/c.html"
+      "titulo": "Xi llama a unidad y trabajo duro para impulsar revitalización nacional",
+      "link": "20261231/634929b96c144886b31aca0e379d7082/c.html"
     },
     {
-      "titulo": "China asigna fondos para actualización de equipos y recambio de bienes de consumo en 2027",
-      "link": "20261230/ca1da574781346488ccb4a0026b7e531/c.html"
+      "titulo": "Máximo órgano legislativo de China celebrará su sesión anual el 5 de marzo",
+      "link": "20261231/7841cc48b71c4ea685d3004879e5d31a/c.html"
     }
   ],
   "RT en Español": [
     {
-      "titulo": "China advierte que el abuso de la fuerza sobre Cuba \"abrirá la caja de Pandora\"",
-      "link": "https://actualidad.rt.com/actualidad/645393-china-advierte-abuso-fuerza-cuba"
+      "titulo": "\"Este fue un año heroico\": Díaz-Canel agradece al pueblo cubano por  la resistencia ante el cerco de EE.UU.",
+      "link": "https://actualidad.rt.com/actualidad/645601-diaz-canel-agradece-pueblo-cubano-resistencia"
     },
     {
-      "titulo": "El papa León XIV hace un llamado urgente por el pueblo cubano",
-      "link": "https://actualidad.rt.com/actualidad/645403-urgente-llamamiento-papa-leon-cuba"
+      "titulo": "700 por 700: Rusia y Ucrania completan el segundo día del canje masivo de prisioneros",
+      "link": "https://actualidad.rt.com/actualidad/645549-700-700-rusia-ucrania-completan"
     },
     {
-      "titulo": "\"Nuevas victorias por la patria\": el firme mensaje de Año Nuevo del jefe de Defensa de Rusia a los militares",
-      "link": "https://actualidad.rt.com/actualidad/645459-tropas-rusia-logros-victorias-ministro"
+      "titulo": "China promete una \"respuesta firme\" ante cualquier obstáculo a su reunificación con Taiwán",
+      "link": "https://actualidad.rt.com/actualidad/645575-china-prometer-respuesta-firme-obstaculo"
     },
     {
-      "titulo": "Rusia y Ucrania inician en Bielorrusia un canje masivo de prisioneros de guerra",
-      "link": "https://actualidad.rt.com/actualidad/645390-rusia-ucrania-realizan-bielorrusia-canje-masivo-prisioneros-guerra"
+      "titulo": "Díaz-Canel felicita al \"mil veces heroico pueblo de Cuba\" con motivo del año nuevo",
+      "link": "https://actualidad.rt.com/actualidad/645584-diaz-canel-felicitar-mil-veces-cuba"
     },
     {
-      "titulo": "\"Mi alma gemela\": Mujer china elegiría a su amante de IA antes que a su esposo de hace 20 años (FOTOS)",
-      "link": "https://actualidad.rt.com/actualidad/645415-alma-gemela-mujer-amante-ia-esposo"
+      "titulo": "A unos -50 °C y con helado en Rusia: así celebran el Año Nuevo en una de las ciudades más frías del mundo",
+      "link": "https://actualidad.rt.com/actualidad/645627-helado-asi-celebran-rusia"
     }
   ],
   "Telesur": [
     {
-      "titulo": "Venezuela salda compromisos con el Banco de Desarrollo de América Latina",
-      "link": "https://www.telesurtv.net/venezuela-salda-compromisos-con-el-caf/"
+      "titulo": "Presidente Díaz-Canel exalta resiliencia del pueblo cubano frente a los desafíos",
+      "link": "https://www.telesurtv.net/diaz-canel-exalta-resiliencia-pueblo-cuba/"
     },
     {
-      "titulo": "Presidente Díaz-Canel reafirma que Cuba no se rendirá ante ningún imperio",
-      "link": "https://www.telesurtv.net/diaz-canel-cuba-no-se-rendira-ante-ningun-imperio/"
+      "titulo": "China y Rusia consolidan alianza estratégica tras récord comercial bilateral alcanzado en 2026",
+      "link": "https://www.telesurtv.net/china-rusia-alianza-record-comercial-2026/"
     },
     {
-      "titulo": "Cuba resalta aislamiento internacional de los EE.UU. en el seno del Consejo de Seguridad de la ONU",
-      "link": "https://www.telesurtv.net/cuba-resalta-aislamiento-internacional-de-los-ee-uu-en-el-seno-del-consejo-de-seguridad-de-la-onu/"
+      "titulo": "Panamá: expresidente Ricardo Martinelli recibe condena de 10 años en prisión por caso Odebrecht",
+      "link": "https://www.telesurtv.net/panama-ricardo-martinelli-prision-10anos-odebrecht/"
     },
     {
-      "titulo": "Venezuela consolida recuperación termoeléctrica y proyecta sumar 1.100 megavatios para inicios de 2027",
-      "link": "https://www.telesurtv.net/venezuela-recuperacion-termoelectrica/"
+      "titulo": "Ecuador: crece preocupación por la salud de exvicepresidente Jorge Glas",
+      "link": "https://www.telesurtv.net/ecuador-crece-preocupacion-salud-jorge-glas/"
     },
     {
-      "titulo": "China ante la ONU: agresión de EE.UU. a Cuba constituye una amenaza para la paz",
-      "link": "https://www.telesurtv.net/china-onu-agresion-eeuu-constituye-amenaza-paz/"
+      "titulo": "El ataque de Estados Unidos contra Cuba es un acto criminal de agresión contra un pueblo libre y soberano",
+      "link": "https://www.telesurtv.net/opinion/el-ataque-de-estados-unidos-contra-cuba-es-un-acto-criminal-de-agresion-contra-un-pueblo-libre-y-soberano/"
     }
   ],
   "HispanTV": [],
